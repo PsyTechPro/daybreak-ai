@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-11-29",
+    "articles": [
+      {
+        "title": "AI is tackling one of healthcare’s least glamorous problems: The staff rota",
+        "url": "https://www.cnbc.com/2026/11/29/ai-hospital-staff-scheduling-paperwork.html",
+        "source": "CNBC",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  {
     "date": "2026-11-28",
     "articles": [
       {
@@ -30,6 +41,18 @@
         "title": "Did AI just solve a century-old math problem? Mathematicians are trying to find out",
         "url": "https://www.npr.org/2026/11/28/nx-s1-6053019/did-ai-just-solve-a-century-old-math-problem-mathematicians-are-trying-to-find-out",
         "source": "NPR",
+        "date": "2026-11-28"
+      },
+      {
+        "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+        "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+        "source": "TechCrunch",
+        "date": "2026-11-28"
+      },
+      {
+        "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+        "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+        "source": "TechCrunch",
         "date": "2026-11-28"
       },
       {
@@ -4700,185 +4723,6 @@
         "url": "https://www.wired.com/story/uncanny-valley-podcast-how-a-contractors-claude-agent-got-into-the-pentagon/",
         "source": "Wired",
         "date": "2026-10-30"
-      }
-    ]
-  },
-  {
-    "date": "2026-10-29",
-    "articles": [
-      {
-        "title": "Google admits AI search makes less money, but it's fixing that with more ads",
-        "url": "https://arstechnica.com/gadgets/2026/10/google-admits-ai-search-makes-less-money-but-its-fixing-that-with-more-ads/",
-        "source": "Ars Technica",
-        "date": "2026-10-29"
-      },
-      {
-        "title": "AI is overwhelming and I’m doing it wrong",
-        "url": "https://www.bensbites.com/p/ai-is-overwhelming-and-im-doing-it",
-        "source": "Ben's Bites",
-        "date": "2026-10-29"
-      },
-      {
-        "title": "AI build-out hits snag as Google and Microsoft put off raising capex forecasts",
-        "url": "https://www.cnbc.com/2026/10/29/microsoft-google-ai-capex-estimates.html",
-        "source": "CNBC",
-        "date": "2026-10-29"
-      },
-      {
-        "title": "Alphabet drags on Nasdaq futures as the stock faces a record post-earnings loss",
-        "url": "https://www.cnbc.com/2026/10/29/alphabet-nasdaq-futures-record-post-earnings-loss.html",
-        "source": "CNBC",
-        "date": "2026-10-29"
-      },
-      {
-        "title": "Alphabet earnings miss reflects first real sign that AI is taking a bite out of search",
-        "url": "https://www.cnbc.com/2026/10/29/alphabet-google-search-ai-earnings.html",
-        "source": "CNBC",
-        "date": "2026-10-29"
-      },
-      {
-        "title": "Amazon AWS posts 39% revenue growth as cloud rivals also accelerate",
-        "url": "https://www.cnbc.com/2026/10/29/aws-q3-earnings-report-2026.html",
-        "source": "CNBC",
-        "date": "2026-10-29"
-      },
-      {
-        "title": "Jim Cramer says Microsoft is winning the AI spending battle — and Alphabet is paying the price",
-        "url": "https://www.cnbc.com/2026/10/29/cramer-microsoft-alphabet-ai-spending.html",
-        "source": "CNBC",
-        "date": "2026-10-29"
-      },
-      {
-        "title": "ServiceNow shares plunge 27% to worst day ever after earnings revive AI disruption fears",
-        "url": "https://www.cnbc.com/2026/10/29/servicenow-now-earnings-q3-2026.html",
-        "source": "CNBC",
-        "date": "2026-10-29"
-      },
-      {
-        "title": "U.S. worker job engagement hits lowest level since 2011, new Gallup poll finds",
-        "url": "https://www.cnbc.com/2026/10/29/us-employee-engagement-gallup-poll.html",
-        "source": "CNBC",
-        "date": "2026-10-29"
-      },
-      {
-        "title": "The Download: AI agent tracking and climate feedback loops",
-        "url": "https://www.technologyreview.com/2026/10/29/1147830/the-download-monitoring-ai-agents-climate-feedback-loops/",
-        "source": "MIT Technology Review",
-        "date": "2026-10-29"
-      },
-      {
-        "title": "We urgently need to monitor AI agents’ actions in real time",
-        "url": "https://www.technologyreview.com/2026/10/29/1147824/monitor-ai-agents-actions-real-time/",
-        "source": "MIT Technology Review",
-        "date": "2026-10-29"
-      },
-      {
-        "title": "Who benefits when massive AI data centers come to town?",
-        "url": "https://www.npr.org/2026/10/29/nx-s1-6022096/who-benefits-when-massive-ai-data-centers-come-to-town",
-        "source": "NPR",
-        "date": "2026-10-29"
-      },
-      {
-        "title": "AWS will be a $1T business, Jassy says — but first, it will spend big",
-        "url": "https://techcrunch.com/2026/10/29/aws-will-be-a-1t-business-jassy-says-but-first-it-will-spend-big/",
-        "source": "TechCrunch",
-        "date": "2026-10-29"
-      },
-      {
-        "title": "Amazon updates Alexa to help you manage shopping lists, subscriptions, and update delivery instructions",
-        "url": "https://techcrunch.com/2026/10/29/amazon-updates-alexa-to-help-you-manage-shopping-lists-subscriptions-and-update-delivery-instructions/",
-        "source": "TechCrunch",
-        "date": "2026-10-29"
-      },
-      {
-        "title": "As search traffic dries up, Reddit announces it’s shifting to a logged-in experience",
-        "url": "https://techcrunch.com/2026/10/29/as-search-traffic-dries-up-reddit-announces-its-shifting-to-a-logged-in-experience/",
-        "source": "TechCrunch",
-        "date": "2026-10-29"
-      },
-      {
-        "title": "Deepgram acquires Pipecat-maker Daily to bolster its voice AI infrastructure",
-        "url": "https://techcrunch.com/2026/10/29/deepgram-acquires-pipecat-maker-daily-to-bolster-its-voice-ai-infrastructure/",
-        "source": "TechCrunch",
-        "date": "2026-10-29"
-      },
-      {
-        "title": "Granola crunches up a dictation feature to compete with Wispr",
-        "url": "https://techcrunch.com/2026/10/29/granola-crunches-up-a-dictation-feature-to-compete-with-wispr/",
-        "source": "TechCrunch",
-        "date": "2026-10-29"
-      },
-      {
-        "title": "Meta quietly launches an AI fashion app called Style Sketch",
-        "url": "https://techcrunch.com/2026/10/29/meta-quietly-launches-an-ai-fashion-app-called-style-sketch/",
-        "source": "TechCrunch",
-        "date": "2026-10-29"
-      },
-      {
-        "title": "Mistral releases weights for its trillion-parameter AI model, targeting cybersecurity",
-        "url": "https://techcrunch.com/2026/10/29/mistral-releases-weights-for-its-trillion-parameter-ai-model-targeting-cybersecurity/",
-        "source": "TechCrunch",
-        "date": "2026-10-29"
-      },
-      {
-        "title": "OpenAI-backed Thrive Holdings acquires ADT",
-        "url": "https://techcrunch.com/2026/10/29/openai-backed-thrive-holdings-acquires-adt/",
-        "source": "TechCrunch",
-        "date": "2026-10-29"
-      },
-      {
-        "title": "Rivian expands joint venture with VW to include AI assistant",
-        "url": "https://techcrunch.com/2026/10/29/rivian-expands-joint-venture-with-vw-to-include-ai-assistant/",
-        "source": "TechCrunch",
-        "date": "2026-10-29"
-      },
-      {
-        "title": "US investigated Chinese spy plot aimed at Nvidia CEO",
-        "url": "https://techcrunch.com/2026/10/29/u-s-investigated-chinese-spy-plot-aimed-at-nvidia-ceo/",
-        "source": "TechCrunch",
-        "date": "2026-10-29"
-      },
-      {
-        "title": "AI has come for Arizona’s water",
-        "url": "https://www.theverge.com/cs/features/1016650/arizona-water-data-center-tsmc",
-        "source": "The Verge",
-        "date": "2026-10-29"
-      },
-      {
-        "title": "Anthropic’s business plan: Build God or die trying",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1021476/anthropic-s-1-compute-recursive",
-        "source": "The Verge",
-        "date": "2026-10-29"
-      },
-      {
-        "title": "This $149 digital candle uses AI to accurately simulate a flickering flame",
-        "url": "https://www.theverge.com/tech/1022113/kevin-bates-arduboy-digital-candle-ai-simulate-flame",
-        "source": "The Verge",
-        "date": "2026-10-29"
-      },
-      {
-        "title": "A Defense Contractor Gave Their Personal AI Agent Access to a Secure Pentagon System",
-        "url": "https://www.wired.com/story/a-defense-contractor-gave-their-personal-ai-agent-access-to-a-secure-pentagon-system/",
-        "source": "Wired",
-        "date": "2026-10-29"
-      },
-      {
-        "title": "An AI Breakthrough Has Made Decades of Computer Science Research ‘Irrelevant’",
-        "url": "https://www.wired.com/story/ai-made-decades-of-computer-science-research-irrelevant/",
-        "source": "Wired",
-        "date": "2026-10-29"
-      },
-      {
-        "title": "I Gave My Blood to the AI Death Clock",
-        "url": "https://www.wired.com/story/i-gave-an-ai-death-clock-my-blood/",
-        "source": "Wired",
-        "date": "2026-10-29"
-      },
-      {
-        "title": "Mistral Says Its AI Model ‘Le Chonk’ Has Leapfrogged China in the Open-Weight Race",
-        "url": "https://www.wired.com/story/mistral-says-le-chonk-surpasses-chinese-models-cybersecurity/",
-        "source": "Wired",
-        "date": "2026-10-29"
       }
     ]
   }
