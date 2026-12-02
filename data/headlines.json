@@ -1,10 +1,285 @@
 [
   {
+    "date": "2026-12-01",
+    "articles": [
+      {
+        "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+        "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+        "source": "Ars Technica",
+        "date": "2026-12-01"
+      },
+      {
+        "title": "Anthropic says it has found theoretical weaknesses in encryption technology",
+        "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
+        "source": "BBC",
+        "date": "2026-12-01"
+      },
+      {
+        "title": "Canada warns some public websites may go offline after AI cyber threats",
+        "url": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC",
+        "date": "2026-12-01"
+      },
+      {
+        "title": "Tech Life",
+        "url": "https://www.bbc.co.uk/sounds/play/w3ct8jyy?at_medium=RSS&at_campaign=rss",
+        "source": "BBC",
+        "date": "2026-12-01"
+      },
+      {
+        "title": "How do you know what to ask AI",
+        "url": "https://www.bensbites.com/p/how-do-you-know-what-to-ask-ai",
+        "source": "Ben's Bites",
+        "date": "2026-12-01"
+      },
+      {
+        "title": "Anthropic says it found theoretical way to crack internet encryption",
+        "url": "https://www.cbsnews.com/news/anthropic-claude-theoretical-encryption-crack-internet-security/",
+        "source": "CBS News",
+        "date": "2026-12-01"
+      },
+      {
+        "title": "Amazon releases open-weight AI model as potential China crackdown looms",
+        "url": "https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html",
+        "source": "CNBC",
+        "date": "2026-12-01"
+      },
+      {
+        "title": "Anthropic says cryptography standards are vulnerable, but it poses no immediate threat",
+        "url": "https://www.cnbc.com/2026/12/01/anthropic-ai-math-security-shortcut.html",
+        "source": "CNBC",
+        "date": "2026-12-01"
+      },
+      {
+        "title": "Cerebras stock soars 17% on Nvidia AI inference partnership",
+        "url": "https://www.cnbc.com/2026/12/01/cerebras-stock-nvidia-partnership.html",
+        "source": "CNBC",
+        "date": "2026-12-01"
+      },
+      {
+        "title": "House passes BAAJA permitting bill sought by energy, tech sectors",
+        "url": "https://www.cnbc.com/2026/12/01/baaja-permitting-bill-house-vote-trump.html",
+        "source": "CNBC",
+        "date": "2026-12-01"
+      },
+      {
+        "title": "Investors await Huang's hearing with stock futures cautiously higher",
+        "url": "https://www.cnbc.com/2026/12/01/investors-await-huangs-hearing-with-stock-futures-cautiously-higher.html",
+        "source": "CNBC",
+        "date": "2026-12-01"
+      },
+      {
+        "title": "Meta’s Muse Charm will cost $299 as company tests whether consumers want AI hardware",
+        "url": "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html",
+        "source": "CNBC",
+        "date": "2026-12-01"
+      },
+      {
+        "title": "Okta sinks 8% as Q3 earnings beat but guidance comes in light",
+        "url": "https://www.cnbc.com/2026/12/01/okta-okta-earnings-q3-2027-.html",
+        "source": "CNBC",
+        "date": "2026-12-01"
+      },
+      {
+        "title": "SpaceX, CoreWeave tap structured deals as AI financing shifts beyond bonds",
+        "url": "https://www.cnbc.com/2026/12/01/spacex-coreweave-ai-financing.html",
+        "source": "CNBC",
+        "date": "2026-12-01"
+      },
+      {
+        "title": "U.S. warns new Chinese rules pose 'heightened risks' for businesses",
+        "url": "https://www.cnbc.com/2026/11/30/trump-china-business-risks-nvidia.html",
+        "source": "CNBC",
+        "date": "2026-12-01"
+      },
+      {
+        "title": "Xpeng says its own chip now powers every car it sells — and eyes sales to rival robot, EV makers",
+        "url": "https://www.cnbc.com/2026/12/01/xpeng-turing-ai-chip-sales.html",
+        "source": "CNBC",
+        "date": "2026-12-01"
+      },
+      {
+        "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+        "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+        "source": "MIT Technology Review",
+        "date": "2026-12-01"
+      },
+      {
+        "title": "Building the next cognitive network",
+        "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+        "source": "MIT Technology Review",
+        "date": "2026-12-01"
+      },
+      {
+        "title": "Raising the stakes for enterprise networks with AI modernization",
+        "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+        "source": "MIT Technology Review",
+        "date": "2026-12-01"
+      },
+      {
+        "title": "Securing the enterprise with AI detection and response",
+        "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+        "source": "MIT Technology Review",
+        "date": "2026-12-01"
+      },
+      {
+        "title": "The Download: AI’s impacts on cryptography and medicine",
+        "url": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/",
+        "source": "MIT Technology Review",
+        "date": "2026-12-01"
+      },
+      {
+        "title": "Canadian government detects suspected AI-assisted cyberattack",
+        "url": "https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack",
+        "source": "NPR",
+        "date": "2026-12-01"
+      },
+      {
+        "title": "AI data startup Eon raises $250M at $7B valuation",
+        "url": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/",
+        "source": "TechCrunch",
+        "date": "2026-12-01"
+      },
+      {
+        "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+        "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+        "source": "TechCrunch",
+        "date": "2026-12-01"
+      },
+      {
+        "title": "Canada may take some public services offline following AI-powered hacks on government departments",
+        "url": "https://techcrunch.com/2026/12/01/canada-may-take-some-public-services-offline-following-ai-powered-hacks-on-government-departments/",
+        "source": "TechCrunch",
+        "date": "2026-12-01"
+      },
+      {
+        "title": "Google expands its tools for publishers as search traffic dries up",
+        "url": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
+        "source": "TechCrunch",
+        "date": "2026-12-01"
+      },
+      {
+        "title": "Huang defends China chip strategy, denies national security violations",
+        "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
+        "source": "TechCrunch",
+        "date": "2026-12-01"
+      },
+      {
+        "title": "Meta’s Muse Charm is officially on sale",
+        "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
+        "source": "TechCrunch",
+        "date": "2026-12-01"
+      },
+      {
+        "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+        "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+        "source": "TechCrunch",
+        "date": "2026-12-01"
+      },
+      {
+        "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+        "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+        "source": "TechCrunch",
+        "date": "2026-12-01"
+      },
+      {
+        "title": "There’s a lot of open-source robotics data all of a sudden",
+        "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+        "source": "TechCrunch",
+        "date": "2026-12-01"
+      },
+      {
+        "title": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
+        "url": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
+        "source": "TechCrunch",
+        "date": "2026-12-01"
+      },
+      {
+        "title": "You can now use Claude by talking to your Apple Watch",
+        "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+        "source": "TechCrunch",
+        "date": "2026-12-01"
+      },
+      {
+        "title": "Anthropic seemed poised to end privacy — then its research dropped",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+        "source": "The Verge",
+        "date": "2026-12-01"
+      },
+      {
+        "title": "Congress passed a giant infrastructure bill",
+        "url": "https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers",
+        "source": "The Verge",
+        "date": "2026-12-01"
+      },
+      {
+        "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
+        "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
+        "source": "The Verge",
+        "date": "2026-12-01"
+      },
+      {
+        "title": "Google will allow you to opt out of AI training without losing your search history",
+        "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+        "source": "The Verge",
+        "date": "2026-12-01"
+      },
+      {
+        "title": "Jensen Huang’s congressional gauntlet is just getting started",
+        "url": "https://www.theverge.com/policy/1048479/nvidia-ceo-jensen-huang-capitol-hill",
+        "source": "The Verge",
+        "date": "2026-12-01"
+      },
+      {
+        "title": "Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date",
+        "url": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
+        "source": "Wired",
+        "date": "2026-12-01"
+      },
+      {
+        "title": "The Inside Story of How ‘Blade Runner 2099’ Re-Creates One of Sci-Fi’s Most Iconic Worlds",
+        "url": "https://www.wired.com/story/blade-runner-2099-behind-the-scenes/",
+        "source": "Wired",
+        "date": "2026-12-01"
+      },
+      {
+        "title": "YouTube Used AI to Make Your Year-End Recap Extremely Personal",
+        "url": "https://www.wired.com/story/youtube-year-end-recaps-generative-ai/",
+        "source": "Wired",
+        "date": "2026-12-01"
+      },
+      {
+        "title": "‘Get a Grip!’ David Fincher, Alanis Morissette, and Margaret Atwood Piss Off Their Fans With AI",
+        "url": "https://www.wired.com/story/major-artists-and-creatives-are-pissing-off-fans-with-ai/",
+        "source": "Wired",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  {
     "date": "2026-11-30",
     "articles": [
       {
+        "title": "Amazon takes another shot at productivity software, this time with AI agents",
+        "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+        "source": "Ars Technica",
+        "date": "2026-11-30"
+      },
+      {
         "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
         "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+        "source": "Ars Technica",
+        "date": "2026-11-30"
+      },
+      {
+        "title": "China’s new export rules may block US access to robotics hardware",
+        "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
+        "source": "Ars Technica",
+        "date": "2026-11-30"
+      },
+      {
+        "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
+        "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
         "source": "Ars Technica",
         "date": "2026-11-30"
       },
@@ -102,6 +377,12 @@
         "title": "The Download: AI’s prediction revolution and Starlink’s Iran controversy",
         "url": "https://www.technologyreview.com/2026/11/30/1150009/the-download-ai-prediction-revolution-starlink-iran/",
         "source": "MIT Technology Review",
+        "date": "2026-11-30"
+      },
+      {
+        "title": "Anthropic has found a theoretical way to crack advanced encryption",
+        "url": "https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption",
+        "source": "NPR",
         "date": "2026-11-30"
       },
       {
@@ -4521,148 +4802,6 @@
         "url": "https://www.wired.com/story/when-you-should-and-shouldnt-use-ai-to-search-the-web/",
         "source": "Wired",
         "date": "2026-11-02"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-01",
-    "articles": [
-      {
-        "title": "These firms you've never heard of are feeding fears the AI bubble could burst",
-        "url": "https://www.bbc.co.uk/news/articles/cje36degrgv5o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC",
-        "date": "2026-11-01"
-      },
-      {
-        "title": "Companies promised AI gains — here's how the payoff showed up in earnings",
-        "url": "https://www.cnbc.com/2026/11/01/ai-investments-company-earnings.html",
-        "source": "CNBC",
-        "date": "2026-11-01"
-      },
-      {
-        "title": "For JPMorgan, Amazon, fighting AI bots like Meta Muse may not be a winning long-term strategy",
-        "url": "https://www.cnbc.com/2026/11/01/jpmorgan-amazon-ai-agents-meta-muse.html",
-        "source": "CNBC",
-        "date": "2026-11-01"
-      },
-      {
-        "title": "Why AI is boosting Meta's ad business while hurting Google search",
-        "url": "https://www.cnbc.com/2026/11/01/ai-meta-ads-google-search.html",
-        "source": "CNBC",
-        "date": "2026-11-01"
-      },
-      {
-        "title": "Microsoft AI beats doctors in simulated diagnosis test",
-        "url": "https://www.foxnews.com/tech/microsoft-ai-beats-doctors-simulated-diagnosis-test",
-        "source": "Fox News",
-        "date": "2026-11-01"
-      },
-      {
-        "title": "AI can make tech CEOs’ lives easier. What about everyone else?",
-        "url": "https://techcrunch.com/2026/11/01/ai-can-make-tech-ceos-lives-easier-what-about-everyone-else/",
-        "source": "TechCrunch",
-        "date": "2026-11-01"
-      },
-      {
-        "title": "Data centers are now a midterm issue, even in Brooklyn",
-        "url": "https://techcrunch.com/2026/10/31/data-centers-are-now-a-midterm-issue-even-in-brooklyn/",
-        "source": "TechCrunch",
-        "date": "2026-11-01"
-      },
-      {
-        "title": "OpenAI might rebrand its data centers as ‘AI compute campuses’",
-        "url": "https://techcrunch.com/2026/11/01/openai-might-rebrand-its-data-centers-as-ai-compute-campuses/",
-        "source": "TechCrunch",
-        "date": "2026-11-01"
-      },
-      {
-        "title": "TechCrunch Mobility: A new, bigger AV boom is here",
-        "url": "https://techcrunch.com/2026/11/01/techcrunch-mobility-a-new-bigger-av-boom-is-here/",
-        "source": "TechCrunch",
-        "date": "2026-11-01"
-      },
-      {
-        "title": "Chatbots Are Leading Hikers Astray, With Dangerous Consequences",
-        "url": "https://www.wired.com/story/chatbots-are-leading-hikers-astray-with-dangerous-consequences/",
-        "source": "Wired",
-        "date": "2026-11-01"
-      }
-    ]
-  },
-  {
-    "date": "2026-10-31",
-    "articles": [
-      {
-        "title": "Humans are still doing the work behind some AI agents",
-        "url": "https://www.cnbc.com/2026/10/31/ai-agents-humans-dazzle-duckbill-meta.html",
-        "source": "CNBC",
-        "date": "2026-10-31"
-      },
-      {
-        "title": "OpenAI pares fundraising goal, now seeking up to $20 billion in latest round",
-        "url": "https://www.cnbc.com/2026/10/31/openai-fundraising-20-billion-valuation.html",
-        "source": "CNBC",
-        "date": "2026-10-31"
-      },
-      {
-        "title": "Stocks started the week with promise but ended in despair. Our take on the big reversal",
-        "url": "https://www.cnbc.com/investingclub/2026/10/31/stocks-started-the-week-with-promise-but-ended-in-despair.html",
-        "source": "CNBC",
-        "date": "2026-10-31"
-      },
-      {
-        "title": "Your writing was flagged as AI. What does that actually mean?",
-        "url": "https://www.npr.org/2026/10/31/nx-s1-5963520/ai-writing-detectors-pangram",
-        "source": "NPR",
-        "date": "2026-10-31"
-      },
-      {
-        "title": "Apple CEO says the company doesn’t ‘want to ship AI for AI’s sake’",
-        "url": "https://techcrunch.com/2026/10/31/apple-ceo-says-the-company-doesnt-want-to-ship-ai-for-ais-sake/",
-        "source": "TechCrunch",
-        "date": "2026-10-31"
-      },
-      {
-        "title": "Judge allows NAACP lawsuit over xAI data center pollution to move forward",
-        "url": "https://techcrunch.com/2026/10/31/judge-allows-naacp-lawsuit-over-xai-data-center-pollution-to-move-forward/",
-        "source": "TechCrunch",
-        "date": "2026-10-31"
-      },
-      {
-        "title": "Nvidia weighs playing the cosigner for Nscale’s AI data center in West Virginia",
-        "url": "https://techcrunch.com/2026/10/30/nvidia-weighs-playing-the-cosigner-for-nscales-ai-data-center-in-west-virginia/",
-        "source": "TechCrunch",
-        "date": "2026-10-31"
-      },
-      {
-        "title": "OpenAI reportedly lowers funding target for new round",
-        "url": "https://techcrunch.com/2026/10/31/openai-reportedly-lowers-funding-target-for-new-round/",
-        "source": "TechCrunch",
-        "date": "2026-10-31"
-      },
-      {
-        "title": "I built an AI Tamagotchi before Meta could",
-        "url": "https://www.theverge.com/gadgets/1013375/muse-charm-gadgets-preview-waveshare-esp32-claude-vibe-code",
-        "source": "The Verge",
-        "date": "2026-10-31"
-      },
-      {
-        "title": "An AI Agent Injected Drugs Into a Live Mouse’s Brain",
-        "url": "https://www.wired.com/story/an-ai-agent-did-brain-surgery-on-live-mouse/",
-        "source": "Wired",
-        "date": "2026-10-31"
-      },
-      {
-        "title": "Meta’s Muse Could Upend All Kinds of Businesses. It Hasn’t Yet",
-        "url": "https://www.wired.com/story/metas-muse-could-upend-all-kinds-of-businesses-it-hasnt-yet/",
-        "source": "Wired",
-        "date": "2026-10-31"
-      },
-      {
-        "title": "Spooky New Infostealer Malware Uses AI to ‘Autodox’ Victims",
-        "url": "https://www.wired.com/story/kernel-panic-volta-autodoxer-ai-infostealer-malware/",
-        "source": "Wired",
-        "date": "2026-10-31"
       }
     ]
   }
