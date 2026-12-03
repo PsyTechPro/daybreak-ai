@@ -1,5 +1,171 @@
 [
   {
+    "date": "2026-12-03",
+    "articles": [
+      {
+        "title": "Tech companies issue urgent call for advanced security over AI threat",
+        "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+        "source": "BBC",
+        "date": "2026-12-03"
+      },
+      {
+        "title": "Read Nvidia CEO Jensen Huang's opening statement to the Senate Thursday",
+        "url": "https://www.cbsnews.com/news/nvidia-ceo-jensen-huang-opening-statement-senate-banking-committee/",
+        "source": "CBS News",
+        "date": "2026-12-03"
+      },
+      {
+        "title": "Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms",
+        "url": "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html",
+        "source": "CNBC",
+        "date": "2026-12-03"
+      },
+      {
+        "title": "Nvidia lawyer Teter testified suspected Chinese spy asked CEO Jensen Huang for job: Meeks",
+        "url": "https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html",
+        "source": "CNBC",
+        "date": "2026-12-03"
+      },
+      {
+        "title": "AI legal startup Manifest buys a boutique law firm, launching what could be a bigger roll-up trend",
+        "url": "https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/",
+        "source": "TechCrunch",
+        "date": "2026-12-03"
+      },
+      {
+        "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+        "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+        "source": "TechCrunch",
+        "date": "2026-12-03"
+      },
+      {
+        "title": "Meta Quest Promo Codes and Coupons for December 2026",
+        "url": "https://www.wired.com/story/meta-quest-promo-code/",
+        "source": "Wired",
+        "date": "2026-12-03"
+      },
+      {
+        "title": "New Human Rights Complaint Targets OpenAI’s Emissions",
+        "url": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
+        "source": "Wired",
+        "date": "2026-12-03"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "articles": [
+      {
+        "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+        "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
+        "source": "Ars Technica",
+        "date": "2026-12-02"
+      },
+      {
+        "title": "Canada warns some public websites may go offline after AI cyber threats",
+        "url": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC",
+        "date": "2026-12-02"
+      },
+      {
+        "title": "Institute unsure AI-assisted mathematician can claim $1m prize",
+        "url": "https://www.bbc.co.uk/news/articles/c6wy0pe2g1jdo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC",
+        "date": "2026-12-02"
+      },
+      {
+        "title": "2026 CNBC CFO Summit takeaways: The outlook for AI, the economy and U.S. policy",
+        "url": "https://www.cnbc.com/2026/12/02/cnbc-cfo-summit-2026-live-updates.html",
+        "source": "CNBC",
+        "date": "2026-12-02"
+      },
+      {
+        "title": "NSA urges faster encryption upgrades as AI discovery raises security risks",
+        "url": "https://www.cnbc.com/2026/12/02/nsa-post-quantum-cryptography-ai-risk.html",
+        "source": "CNBC",
+        "date": "2026-12-02"
+      },
+      {
+        "title": "Snowflake pops 10% on Q3 revenue beat, strong forecast",
+        "url": "https://www.cnbc.com/2026/12/02/snowflake-snow-q3-earnings-report-2027.html",
+        "source": "CNBC",
+        "date": "2026-12-02"
+      },
+      {
+        "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
+        "url": "https://www.technologyreview.com/2026/12/02/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
+        "source": "MIT Technology Review",
+        "date": "2026-12-02"
+      },
+      {
+        "title": "Why Nvidia's AI chips matter to China's military, according to an expert",
+        "url": "https://www.npr.org/2026/12/02/nx-s1-6060252/nvidia-ai-chips-china-military-national-security",
+        "source": "NPR",
+        "date": "2026-12-02"
+      },
+      {
+        "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+        "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+        "source": "TechCrunch",
+        "date": "2026-12-02"
+      },
+      {
+        "title": "AWS is making Anthropic Claude available on-premises for the first time",
+        "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+        "source": "TechCrunch",
+        "date": "2026-12-02"
+      },
+      {
+        "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+        "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+        "source": "TechCrunch",
+        "date": "2026-12-02"
+      },
+      {
+        "title": "Instagram cracks down on undisclosed realistic AI-generated content",
+        "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+        "source": "TechCrunch",
+        "date": "2026-12-02"
+      },
+      {
+        "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+        "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+        "source": "TechCrunch",
+        "date": "2026-12-02"
+      },
+      {
+        "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+        "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+        "source": "TechCrunch",
+        "date": "2026-12-02"
+      },
+      {
+        "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+        "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+        "source": "The Verge",
+        "date": "2026-12-02"
+      },
+      {
+        "title": "AI Has So Many Problems. Local AI Might Solve Them All",
+        "url": "https://www.wired.com/story/ai-has-so-many-problems-local-ai-might-solve-them-all/",
+        "source": "Wired",
+        "date": "2026-12-02"
+      },
+      {
+        "title": "Don’t Panic: AI Is Still Too Lazy to Improve Itself (For Now)",
+        "url": "https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now/",
+        "source": "Wired",
+        "date": "2026-12-02"
+      },
+      {
+        "title": "Popular Deepfake ‘Nudify’ Apps Are Still Available in Europe Despite Ban",
+        "url": "https://www.wired.com/story/deepfake-nude-ban-in-europe-not-working/",
+        "source": "Wired",
+        "date": "2026-12-02"
+      }
+    ]
+  },
+  {
     "date": "2026-12-01",
     "articles": [
       {
@@ -131,6 +297,12 @@
       {
         "title": "Canadian government detects suspected AI-assisted cyberattack",
         "url": "https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack",
+        "source": "NPR",
+        "date": "2026-12-01"
+      },
+      {
+        "title": "Lawmakers describe 'willful blindness' by Nvidia's Huang about national security",
+        "url": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings",
         "source": "NPR",
         "date": "2026-12-01"
       },
@@ -4653,155 +4825,6 @@
         "url": "https://www.wired.com/story/the-big-interview-podcast-nyc-mayor-zohran-mamdani/",
         "source": "Wired",
         "date": "2026-11-03"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-02",
-    "articles": [
-      {
-        "title": "Claude’s new rules against game cloning won’t stop the AI copying boom",
-        "url": "https://arstechnica.com/ai/2026/11/claudes-new-rules-against-game-cloning-wont-stop-the-ai-copying-boom/",
-        "source": "Ars Technica",
-        "date": "2026-11-02"
-      },
-      {
-        "title": "Anthropic reports $17 billion in Q3 revenue, purchase commitments of $895.4 billion in revised S-1",
-        "url": "https://www.cnbc.com/2026/11/02/anthropic-ant-s-1-quarter-financials.html",
-        "source": "CNBC",
-        "date": "2026-11-02"
-      },
-      {
-        "title": "Apple earnings live updates: New CEO John Ternus faces first Wall Street test",
-        "url": "https://www.cnbc.com/2026/11/02/apple-aapl-q4-2026-earnings-live-updates.html",
-        "source": "CNBC",
-        "date": "2026-11-02"
-      },
-      {
-        "title": "Marvell CEO touts 'enormous' opportunity in massive AI connectivity bet on Lumentum",
-        "url": "https://www.cnbc.com/2026/11/02/marvell-lumentum-ai-deal.html",
-        "source": "CNBC",
-        "date": "2026-11-02"
-      },
-      {
-        "title": "OpenAI deepens Abu Dhabi foothold as Sam Altman inks deals spanning energy, government and investment",
-        "url": "https://www.cnbc.com/2026/11/02/openai-abu-dhabi-ai-deals.html",
-        "source": "CNBC",
-        "date": "2026-11-02"
-      },
-      {
-        "title": "Sam Altman makes surprise South Korea visit as OpenAI builds on chip partnerships",
-        "url": "https://www.cnbc.com/2026/11/02/openai-sam-altman-samsung-sk-south-korea.html",
-        "source": "CNBC",
-        "date": "2026-11-02"
-      },
-      {
-        "title": "South Korea targets 'world's highest performance' sovereign AI model in record new budget",
-        "url": "https://www.cnbc.com/2026/11/02/south-korea-ai-spending-budget.html",
-        "source": "CNBC",
-        "date": "2026-11-02"
-      },
-      {
-        "title": "ChatGPT now lets you lock private chats with a PIN",
-        "url": "https://www.foxnews.com/tech/chatgpt-lets-lock-private-chats-pin",
-        "source": "Fox News",
-        "date": "2026-11-02"
-      },
-      {
-        "title": "Raising the quality of insights in agentic analytics",
-        "url": "https://www.technologyreview.com/2026/11/02/1147660/raising-the-quality-of-insights-in-agentic-analytics/",
-        "source": "MIT Technology Review",
-        "date": "2026-11-02"
-      },
-      {
-        "title": "Stop counting tokens, start counting what ships",
-        "url": "https://www.technologyreview.com/2026/11/02/1147702/stop-counting-tokens-start-counting-what-ships/",
-        "source": "MIT Technology Review",
-        "date": "2026-11-02"
-      },
-      {
-        "title": "AI chatbots are becoming political advisers. Their answers can mislead voters",
-        "url": "https://www.npr.org/2026/11/02/nx-s1-6025407/chatbots-midterms-voting-advice",
-        "source": "NPR",
-        "date": "2026-11-02"
-      },
-      {
-        "title": "How former Yahoo CEO Marissa Mayer sees AI assistants fitting into busy women's lives",
-        "url": "https://www.npr.org/2026/11/02/nx-s1-6022451/how-former-yahoo-ceo-marissa-mayer-sees-ai-assistants-fitting-into-busy-womens-lives",
-        "source": "NPR",
-        "date": "2026-11-02"
-      },
-      {
-        "title": "42AI comes out of stealth with $62.5M and a world model that can ‘predict human behavior’",
-        "url": "https://techcrunch.com/2026/11/02/42ai-comes-out-of-stealth-with-62-5m-and-a-world-model-that-can-predict-human-behavior/",
-        "source": "TechCrunch",
-        "date": "2026-11-02"
-      },
-      {
-        "title": "Anthropic warns that it’s very close to RSI capability, aka self-building AI",
-        "url": "https://techcrunch.com/2026/11/02/anthropic-warns-that-its-very-close-to-rsi-capability-aka-self-building-ai/",
-        "source": "TechCrunch",
-        "date": "2026-11-02"
-      },
-      {
-        "title": "Elon Musk throttles Grok Bot limits due to ‘unsustainably high’ costs",
-        "url": "https://techcrunch.com/2026/11/02/elon-musk-throttles-grok-bot-limits-due-to-unsustainably-high-costs/",
-        "source": "TechCrunch",
-        "date": "2026-11-02"
-      },
-      {
-        "title": "New York Times and other outlets sue web browser Brave over alleged content scraping",
-        "url": "https://techcrunch.com/2026/11/02/new-york-times-and-other-outlets-sue-web-browser-brave-over-alleged-content-scraping/",
-        "source": "TechCrunch",
-        "date": "2026-11-02"
-      },
-      {
-        "title": "Omen AI adds liquid know-how in $16 million Aquatic Labs acquisition",
-        "url": "https://techcrunch.com/2026/11/02/omen-ai-adds-liquid-know-how-in-16-million-aquatic-labs-acquisition/",
-        "source": "TechCrunch",
-        "date": "2026-11-02"
-      },
-      {
-        "title": "OpenAI is finally merging ChatGPT’s chat and Work tabs",
-        "url": "https://techcrunch.com/2026/11/02/openai-is-finally-merging-chatgpts-chat-and-work-tabs/",
-        "source": "TechCrunch",
-        "date": "2026-11-02"
-      },
-      {
-        "title": "Readwise takes on Amazon’s Kindle and Goodreads with its new app for book lovers",
-        "url": "https://techcrunch.com/2026/11/02/readwise-takes-on-amazons-kindle-and-goodreads-with-its-new-app-for-book-lovers/",
-        "source": "TechCrunch",
-        "date": "2026-11-02"
-      },
-      {
-        "title": "Trajectory raises $45M to make AI model training accessible to nontechnical experts",
-        "url": "https://techcrunch.com/2026/11/02/trajectory-raises-45m-to-make-ai-model-training-accessible-to-nontechnical-experts/",
-        "source": "TechCrunch",
-        "date": "2026-11-02"
-      },
-      {
-        "title": "Best Dyson Vacuum Deals (2026): Dyson Spot+Scrub Ai, Dyson V16 Piston Animal",
-        "url": "https://www.wired.com/story/dyson-vacuum-deals-nov-2026/",
-        "source": "Wired",
-        "date": "2026-11-02"
-      },
-      {
-        "title": "Hundreds of Mundane AI Apps Are Hiding Sexually Abusive Deepfake Features",
-        "url": "https://www.wired.com/story/hundreds-of-mundane-ai-apps-are-hiding-abusive-deepfake-features/",
-        "source": "Wired",
-        "date": "2026-11-02"
-      },
-      {
-        "title": "Want to Sign With a Hollywood Agent? Start Making Fun of AI",
-        "url": "https://www.wired.com/story/comedians-making-fun-of-ai/",
-        "source": "Wired",
-        "date": "2026-11-02"
-      },
-      {
-        "title": "When You Should—and Shouldn’t—Use AI to Search the Web",
-        "url": "https://www.wired.com/story/when-you-should-and-shouldnt-use-ai-to-search-the-web/",
-        "source": "Wired",
-        "date": "2026-11-02"
       }
     ]
   }
