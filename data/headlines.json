@@ -1,7 +1,150 @@
 [
   {
+    "date": "2026-12-04",
+    "articles": [
+      {
+        "title": "Bitcoin hits two-year low over AI encryption fears",
+        "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
+        "source": "BBC",
+        "date": "2026-12-04"
+      },
+      {
+        "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+        "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC",
+        "date": "2026-12-04"
+      },
+      {
+        "title": "Tech giants agree to 10 rules for AI development after meeting with the King",
+        "url": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC",
+        "date": "2026-12-04"
+      },
+      {
+        "title": "AI, quantum computing and encryption security explained",
+        "url": "https://www.cnbc.com/2026/12/03/ai-quantum-encryption-security.html",
+        "source": "CNBC",
+        "date": "2026-12-04"
+      },
+      {
+        "title": "Anthropic to join Nasdaq-100 Index under fast-entry rules for newly listed companies",
+        "url": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html",
+        "source": "CNBC",
+        "date": "2026-12-04"
+      },
+      {
+        "title": "Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms",
+        "url": "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html",
+        "source": "CNBC",
+        "date": "2026-12-04"
+      },
+      {
+        "title": "Jensen Huang testimony recap: Nvidia CEO’s grilling marks beginning of Congress inquiry",
+        "url": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html",
+        "source": "CNBC",
+        "date": "2026-12-04"
+      },
+      {
+        "title": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
+        "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
+        "source": "CNBC",
+        "date": "2026-12-04"
+      },
+      {
+        "title": "The cyber industry’s 'open secret': AI attacks are overwhelming the firms meant to stop them",
+        "url": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html",
+        "source": "CNBC",
+        "date": "2026-12-04"
+      },
+      {
+        "title": "World economy’s ‘buffers wearing thin’ as OECD warns AI sell-off could hamper global growth",
+        "url": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
+        "source": "CNBC",
+        "date": "2026-12-04"
+      },
+      {
+        "title": "SOUND OFF: Bill Gates' AI warnings spark big reaction",
+        "url": "https://www.foxnews.com/tech/sound-off-bill-gates-ai-warnings-spark-big-reaction",
+        "source": "Fox News",
+        "date": "2026-12-04"
+      },
+      {
+        "title": "Here’s how AI is hijacking the drug industry from the inside",
+        "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+        "source": "MIT Technology Review",
+        "date": "2026-12-04"
+      },
+      {
+        "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
+        "url": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
+        "source": "MIT Technology Review",
+        "date": "2026-12-04"
+      },
+      {
+        "title": "AI agents can save you money — but this is what you have to give up",
+        "url": "https://www.npr.org/2026/12/04/nx-s1-6037745/ai-agents-chatbots-muse-shopping",
+        "source": "NPR",
+        "date": "2026-12-04"
+      },
+      {
+        "title": "NSA says AI labs have discovered vulnerabilities in encryption tools",
+        "url": "https://www.npr.org/2026/12/04/nx-s1-6064015/nsa-says-ai-labs-have-discovered-vulnerabilities-in-encryption-tools",
+        "source": "NPR",
+        "date": "2026-12-04"
+      },
+      {
+        "title": "Professor discusses the efforts underway to prepare for AI that can crack encryptions",
+        "url": "https://www.npr.org/2026/12/04/nx-s1-6063612/professor-discusses-the-efforts-underway-to-prepare-for-ai-that-can-crack-encryptions",
+        "source": "NPR",
+        "date": "2026-12-04"
+      },
+      {
+        "title": "T. Rowe Price raises $880M for late-stage startups",
+        "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
+        "source": "TechCrunch",
+        "date": "2026-12-04"
+      },
+      {
+        "title": "The biggest obstacle to runaway AI is paying for compute",
+        "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+        "source": "TechCrunch",
+        "date": "2026-12-04"
+      },
+      {
+        "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+        "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+        "source": "The Verge",
+        "date": "2026-12-04"
+      },
+      {
+        "title": "DoorDash systems were hacked using ‘automated AI tools’",
+        "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+        "source": "The Verge",
+        "date": "2026-12-04"
+      },
+      {
+        "title": "AI Kids Toys Are Close to Extinction This Christmas",
+        "url": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/",
+        "source": "Wired",
+        "date": "2026-12-04"
+      },
+      {
+        "title": "AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI",
+        "url": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/",
+        "source": "Wired",
+        "date": "2026-12-04"
+      }
+    ]
+  },
+  {
     "date": "2026-12-03",
     "articles": [
+      {
+        "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+        "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+        "source": "Ars Technica",
+        "date": "2026-12-03"
+      },
       {
         "title": "Tech companies issue urgent call for advanced security over AI threat",
         "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
@@ -15,8 +158,38 @@
         "date": "2026-12-03"
       },
       {
+        "title": "AI shopping agents surge in popularity, but Black Friday sales were largely a dud",
+        "url": "https://www.cnbc.com/2026/12/03/black-friday-ai-agent-sales.html",
+        "source": "CNBC",
+        "date": "2026-12-03"
+      },
+      {
+        "title": "Amazon’s open-weight AI debut, Nvidia’s Nemotron update mark U.S. bid to attract developers",
+        "url": "https://www.cnbc.com/2026/12/04/aws-nvidia-open-weight-ai.html",
+        "source": "CNBC",
+        "date": "2026-12-03"
+      },
+      {
+        "title": "Anthropic rises 8%, closing above $111.50 debut price",
+        "url": "https://www.cnbc.com/2026/12/03/anthropic-rises-8percent-closing-above-111point50-debut-price-.html",
+        "source": "CNBC",
+        "date": "2026-12-03"
+      },
+      {
+        "title": "Bessent says Europe is doing ‘nothing’ on AI. This French minister spells out why he’s wrong",
+        "url": "https://www.cnbc.com/2026/12/03/roland-lescure-bessent-europe-ai.html",
+        "source": "CNBC",
+        "date": "2026-12-03"
+      },
+      {
         "title": "Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms",
         "url": "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html",
+        "source": "CNBC",
+        "date": "2026-12-03"
+      },
+      {
+        "title": "Microsoft’s 60,000-worker buyout offer deadline is near. Corporate America is watching closely",
+        "url": "https://www.cnbc.com/2026/12/03/microsoft-buyout-ai-jobs-workforce.html",
         "source": "CNBC",
         "date": "2026-12-03"
       },
@@ -24,6 +197,36 @@
         "title": "Nvidia lawyer Teter testified suspected Chinese spy asked CEO Jensen Huang for job: Meeks",
         "url": "https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html",
         "source": "CNBC",
+        "date": "2026-12-03"
+      },
+      {
+        "title": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
+        "url": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
+        "source": "CNBC",
+        "date": "2026-12-03"
+      },
+      {
+        "title": "Building for two complementary modes of AI work",
+        "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+        "source": "MIT Technology Review",
+        "date": "2026-12-03"
+      },
+      {
+        "title": "Rethinking governance for AI at scale",
+        "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+        "source": "MIT Technology Review",
+        "date": "2026-12-03"
+      },
+      {
+        "title": "Nvidia CEO Jensen Huang testifies to Senate committee",
+        "url": "https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing",
+        "source": "NPR",
+        "date": "2026-12-03"
+      },
+      {
+        "title": "What we learned from Nvidia CEO Jensen Huang's Senate testimony",
+        "url": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony",
+        "source": "NPR",
         "date": "2026-12-03"
       },
       {
@@ -39,6 +242,42 @@
         "date": "2026-12-03"
       },
       {
+        "title": "The most important indicator in AI hasn’t turned red yet",
+        "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+        "source": "TechCrunch",
+        "date": "2026-12-03"
+      },
+      {
+        "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+        "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+        "source": "TechCrunch",
+        "date": "2026-12-03"
+      },
+      {
+        "title": "Rumors of the encryption AI apocalypse keep coming",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+        "source": "The Verge",
+        "date": "2026-12-03"
+      },
+      {
+        "title": "Silicon Valley, is this your king?",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+        "source": "The Verge",
+        "date": "2026-12-03"
+      },
+      {
+        "title": "How to Understand the NSA’s and Big Tech’s AI Encryption Warnings",
+        "url": "https://www.wired.com/story/all-hands-on-deck-how-to-understand-the-nsas-and-big-techs-encryption-warnings/",
+        "source": "Wired",
+        "date": "2026-12-03"
+      },
+      {
+        "title": "Jensen Huang’s ‘I Don’t Recall’ Testimony",
+        "url": "https://www.wired.com/story/uncanny-valley-podcast-jensen-huangs-i-dont-recall-testimony/",
+        "source": "Wired",
+        "date": "2026-12-03"
+      },
+      {
         "title": "Meta Quest Promo Codes and Coupons for December 2026",
         "url": "https://www.wired.com/story/meta-quest-promo-code/",
         "source": "Wired",
@@ -47,6 +286,18 @@
       {
         "title": "New Human Rights Complaint Targets OpenAI’s Emissions",
         "url": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
+        "source": "Wired",
+        "date": "2026-12-03"
+      },
+      {
+        "title": "That Dystopian AI Breakup Service Is Actually a Marketing Stunt",
+        "url": "https://www.wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt/",
+        "source": "Wired",
+        "date": "2026-12-03"
+      },
+      {
+        "title": "‘Do Not Ignore This’: Tech Giants Sound Urgent Alarm on New Threats to Encryption",
+        "url": "https://www.wired.com/story/openai-and-anthropic-among-those-to-sound-big-alarm-over-global-cyber-security/",
         "source": "Wired",
         "date": "2026-12-03"
       }
@@ -4616,215 +4867,6 @@
         "url": "https://www.wired.com/story/uk-officials-said-ai-would-add-400-billion-to-the-economy-that-figure-mainly-came-from-google/",
         "source": "Wired",
         "date": "2026-11-04"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-03",
-    "articles": [
-      {
-        "title": "Google will let schools skip AI tools, but they have to give up search, too",
-        "url": "https://arstechnica.com/ai/2026/11/google-will-let-schools-skip-ai-tools-but-they-have-to-give-up-search-too/",
-        "source": "Ars Technica",
-        "date": "2026-11-03"
-      },
-      {
-        "title": "NYT demands Brave shut down its paywall blocker and end deals with AI firms",
-        "url": "https://arstechnica.com/tech-policy/2026/11/nyt-demands-brave-shut-down-its-paywall-blocker-and-end-deals-with-ai-firms/",
-        "source": "Ars Technica",
-        "date": "2026-11-03"
-      },
-      {
-        "title": "Google will block search access for schools that ban AI use",
-        "url": "https://www.cbsnews.com/news/google-search-access-schools-ai-tools/",
-        "source": "CBS News",
-        "date": "2026-11-03"
-      },
-      {
-        "title": "AI-generated 'slopaganda' in political ads puts internet platforms on alert",
-        "url": "https://www.cnbc.com/2026/11/03/ai-generated-slopaganda-in-political-ads-puts-platforms-on-alert.html",
-        "source": "CNBC",
-        "date": "2026-11-03"
-      },
-      {
-        "title": "Apple warns of risks related to AI agents behaving in 'unintended or unpredictable' ways",
-        "url": "https://www.cnbc.com/2026/11/03/apple-warns-of-ai-agents-behave-in-unintended-or-unpredictable-ways.html",
-        "source": "CNBC",
-        "date": "2026-11-03"
-      },
-      {
-        "title": "Apple's stock drops on weak margin forecast in Ternus’ first earnings report",
-        "url": "https://www.cnbc.com/2026/11/02/apple-aapl-q4-2026-earnings-live-updates.html",
-        "source": "CNBC",
-        "date": "2026-11-03"
-      },
-      {
-        "title": "Binance co-CEO Richard Teng says hackers used fake job interviews, AI tool to steal $6.3 billion in crypto",
-        "url": "https://www.cnbc.com/2026/11/03/binance-co-ceo-teng-says-hackers-used-fake-job-interviews-to-steal-6point3-billion-in-crypto.html",
-        "source": "CNBC",
-        "date": "2026-11-03"
-      },
-      {
-        "title": "Blackstone president calls for more equity to fund AI buildout as debt risks mount",
-        "url": "https://www.cnbc.com/2026/11/03/equity-ai-debt-blackstone-pimco-financing.html",
-        "source": "CNBC",
-        "date": "2026-11-03"
-      },
-      {
-        "title": "Brookfield plans for a $27 billion AI data center at UK power station",
-        "url": "https://www.cnbc.com/2026/11/03/brookfield-ai-data-center-yorkshire-drax.html",
-        "source": "CNBC",
-        "date": "2026-11-03"
-      },
-      {
-        "title": "CrowdStrike launches AI kill switch that it says can stop internal agents that go rogue",
-        "url": "https://www.cnbc.com/2026/11/03/crowdstrike-ai-kill-switch-rogue-agents.html",
-        "source": "CNBC",
-        "date": "2026-11-03"
-      },
-      {
-        "title": "CrowdStrike's new kill switch can stop rogue AI agents in their tracks, CEO says",
-        "url": "https://www.cnbc.com/2026/11/03/crowdstrikes-new-kill-switch-can-stop-rogue-ai-agents-in-their-tracks-ceo-says.html",
-        "source": "CNBC",
-        "date": "2026-11-03"
-      },
-      {
-        "title": "Jim Cramer likes CrowdStrike's new 'AI kill switch' and the cyber stock",
-        "url": "https://www.cnbc.com/investingclub/2026/11/03/jim-cramer-likes-crowdstrikes-new-ai-kill-switch-and-the-cyber-stock.html",
-        "source": "CNBC",
-        "date": "2026-11-03"
-      },
-      {
-        "title": "Meta seeks to raise up to $25 billion in debt sale as AI spending jumps",
-        "url": "https://www.cnbc.com/2026/11/03/meta-bond-sale-ai-funding.html",
-        "source": "CNBC",
-        "date": "2026-11-03"
-      },
-      {
-        "title": "OpenAI hires former U.S. Army Secretary Dan Driscoll for national security role",
-        "url": "https://www.cnbc.com/2026/11/03/openai-hires-dan-driscoll-national-security.html",
-        "source": "CNBC",
-        "date": "2026-11-03"
-      },
-      {
-        "title": "Here’s who is falling in line for Trump’s “Super Intelligence” loyalty test",
-        "url": "https://www.technologyreview.com/2026/11/02/1147932/heres-who-is-falling-in-line-for-trumps-super-intelligence-loyalty-test/",
-        "source": "MIT Technology Review",
-        "date": "2026-11-03"
-      },
-      {
-        "title": "How “reverse game theory” could keep AI agents in check",
-        "url": "https://www.technologyreview.com/2026/11/03/1147934/reverse-game-theory-mechanism-design-ai-alignment/",
-        "source": "MIT Technology Review",
-        "date": "2026-11-03"
-      },
-      {
-        "title": "The Download: controlling AI agents and “Super Intelligence” loyalty tests",
-        "url": "https://www.technologyreview.com/2026/11/03/1147940/the-download-controlling-ai-agents-trump-super-intelligence/",
-        "source": "MIT Technology Review",
-        "date": "2026-11-03"
-      },
-      {
-        "title": "AI inference startup Fal doubles its valuation to $16B as demand surges",
-        "url": "https://techcrunch.com/2026/11/03/ai-inference-startup-fal-doubles-its-valuation-to-16b-as-demand-surges/",
-        "source": "TechCrunch",
-        "date": "2026-11-03"
-      },
-      {
-        "title": "Anthropic is still grappling with the economics of compute",
-        "url": "https://techcrunch.com/2026/11/03/anthropic-is-still-grappling-with-the-economics-of-compute/",
-        "source": "TechCrunch",
-        "date": "2026-11-03"
-      },
-      {
-        "title": "Anthropic is working on a system to prove AI models’ identity",
-        "url": "https://techcrunch.com/2026/11/03/anthropic-is-working-on-a-system-to-prove-ai-models-identity/",
-        "source": "TechCrunch",
-        "date": "2026-11-03"
-      },
-      {
-        "title": "Apple Watch’s AI features for rewinding and recapping conversations begin beta testing",
-        "url": "https://techcrunch.com/2026/11/02/apple-watchs-ai-features-for-rewinding-and-recapping-conversations-begin-beta-testing/",
-        "source": "TechCrunch",
-        "date": "2026-11-03"
-      },
-      {
-        "title": "Apple may try to increase revenue by doing…something with third-party AI apps",
-        "url": "https://techcrunch.com/2026/11/02/apple-may-try-to-increase-revenue-by-doing-something-with-third-party-ai-apps/",
-        "source": "TechCrunch",
-        "date": "2026-11-03"
-      },
-      {
-        "title": "CrowdStrike to shell out nearly $500M for 2 AI security startups as the market for securing agents takes off",
-        "url": "https://techcrunch.com/2026/11/03/crowdstrike-to-shell-out-nearly-500m-for-2-ai-security-startups-as-the-market-for-securing-agents-takes-off/",
-        "source": "TechCrunch",
-        "date": "2026-11-03"
-      },
-      {
-        "title": "Google takes Dreambeans to India in bid to bring AI-generated personal stories to the masses",
-        "url": "https://techcrunch.com/2026/11/02/google-takes-dreambeans-to-india-in-bid-to-bring-ai-generated-personal-stories-to-the-masses/",
-        "source": "TechCrunch",
-        "date": "2026-11-03"
-      },
-      {
-        "title": "Google will let schools disable its AI tools, but not without sacrificing Search",
-        "url": "https://techcrunch.com/2026/11/03/google-will-let-schools-disable-its-ai-tools-but-not-without-sacrificing-search/",
-        "source": "TechCrunch",
-        "date": "2026-11-03"
-      },
-      {
-        "title": "Netflix’s new AI Discover tab helps you find something to watch based on your mood",
-        "url": "https://techcrunch.com/2026/11/03/netflixs-new-ai-discover-tab-helps-you-find-something-to-watch-based-on-your-mood/",
-        "source": "TechCrunch",
-        "date": "2026-11-03"
-      },
-      {
-        "title": "Reddit tests ads in search results as traffic declines and growth concerns mount",
-        "url": "https://techcrunch.com/2026/11/03/reddit-tests-ads-in-search-results-as-traffic-declines-and-growth-concerns-mount/",
-        "source": "TechCrunch",
-        "date": "2026-11-03"
-      },
-      {
-        "title": "Ted Schlein’s Ballistic Ventures seeks $490M for new funds amid AI-driven cybersecurity boom",
-        "url": "https://techcrunch.com/2026/11/03/ted-schleins-ballistic-ventures-seeks-490m-for-new-funds-amid-ai-driven-cybersecurity-boom/",
-        "source": "TechCrunch",
-        "date": "2026-11-03"
-      },
-      {
-        "title": "Ukraine’s new pocket-sized gadget turns Russian drones’ cameras against them",
-        "url": "https://techcrunch.com/2026/11/02/ukraines-new-pocket-sized-gadget-turns-russian-drones-cameras-against-them/",
-        "source": "TechCrunch",
-        "date": "2026-11-03"
-      },
-      {
-        "title": "Y Combinator’s Garry Tan uses AI agents so much, he spends up to $200K a year on tokens",
-        "url": "https://techcrunch.com/2026/11/02/y-combinators-garry-tan-uses-ai-agents-so-much-he-spends-up-to-200k-a-year-on-tokens/",
-        "source": "TechCrunch",
-        "date": "2026-11-03"
-      },
-      {
-        "title": "Yvonne Bajela is bringing $17M in fresh capital to Europe’s startup scene",
-        "url": "https://techcrunch.com/2026/11/03/yvonne-bajela-is-bringing-17m-in-fresh-capital-to-europes-startup-scene/",
-        "source": "TechCrunch",
-        "date": "2026-11-03"
-      },
-      {
-        "title": "Please stop asking me when the AI bubble will pop",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1025826/ai-bubble-pimco-apollo-bonds",
-        "source": "The Verge",
-        "date": "2026-11-03"
-      },
-      {
-        "title": "Here’s Why You Shouldn’t Use AI to Vote",
-        "url": "https://www.wired.com/story/heres-why-you-shouldnt-use-ai-to-vote/",
-        "source": "Wired",
-        "date": "2026-11-03"
-      },
-      {
-        "title": "‘Our Risk, Their Reward’: Zohran Mamdani on AI and Data Centers",
-        "url": "https://www.wired.com/story/the-big-interview-podcast-nyc-mayor-zohran-mamdani/",
-        "source": "Wired",
-        "date": "2026-11-03"
       }
     ]
   }
