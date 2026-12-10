@@ -1,5 +1,208 @@
 [
   {
+    "date": "2026-12-10",
+    "articles": [
+      {
+        "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
+        "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
+        "source": "Ars Technica",
+        "date": "2026-12-10"
+      },
+      {
+        "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
+        "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
+        "source": "Ars Technica",
+        "date": "2026-12-10"
+      },
+      {
+        "title": "AI firms want Australia to change copyright laws - artists are crying foul",
+        "url": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
+        "source": "BBC",
+        "date": "2026-12-10"
+      },
+      {
+        "title": "ChatGPT spots man is having stroke in chat about tech support",
+        "url": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC",
+        "date": "2026-12-10"
+      },
+      {
+        "title": "AI agents could soon work, earn money and operate without a boss",
+        "url": "https://www.cbsnews.com/news/dawn-song-self-sovereign-agents-earn-money/",
+        "source": "CBS News",
+        "date": "2026-12-10"
+      },
+      {
+        "title": "AI hurts the economy by taking over entry-level jobs, analysis finds",
+        "url": "https://www.cbsnews.com/news/entry-level-job-losses-ai-economy-implan/",
+        "source": "CBS News",
+        "date": "2026-12-10"
+      },
+      {
+        "title": "Suspected AI cyberattacks hit state unemployment websites",
+        "url": "https://www.cbsnews.com/news/outages-hit-multiple-state-unemployment-websites/",
+        "source": "CBS News",
+        "date": "2026-12-10"
+      },
+      {
+        "title": "'Machine-speed’ defense: FBI warns hackers can strike in under three hours as AI speeds up attacks",
+        "url": "https://www.cnbc.com/2026/12/09/fbi-ai-cyberattacks-machine-speed.html",
+        "source": "CNBC",
+        "date": "2026-12-10"
+      },
+      {
+        "title": "Chip export control bills in peril as House fails to advance defense authorization measure",
+        "url": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html",
+        "source": "CNBC",
+        "date": "2026-12-10"
+      },
+      {
+        "title": "Scared of getting fired by AI? In Europe, it could soon be banned",
+        "url": "https://www.cnbc.com/2026/12/10/eu-ban-ai-algorithm-firing-workers.html",
+        "source": "CNBC",
+        "date": "2026-12-10"
+      },
+      {
+        "title": "TSMC’s November sales jump as AI chip demand stays strong",
+        "url": "https://www.cnbc.com/2026/12/10/tsmcs-trade-surge-november.html",
+        "source": "CNBC",
+        "date": "2026-12-10"
+      },
+      {
+        "title": "AI robot brain can handle more than 40 household tasks",
+        "url": "https://www.foxnews.com/tech/ai-robot-brain-handle-40-household-tasks",
+        "source": "Fox News",
+        "date": "2026-12-10"
+      },
+      {
+        "title": "Fox News AI Newsletter: Quantum threat rising",
+        "url": "https://www.foxnews.com/tech/ai-newsletter-quantum-threat-rising",
+        "source": "Fox News",
+        "date": "2026-12-10"
+      },
+      {
+        "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
+        "url": "https://www.technologyreview.com/2026/12/10/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
+        "source": "MIT Technology Review",
+        "date": "2026-12-10"
+      },
+      {
+        "title": "The Download: An AI doomsday forecast and the end of gas stations",
+        "url": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/",
+        "source": "MIT Technology Review",
+        "date": "2026-12-10"
+      },
+      {
+        "title": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise",
+        "url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/",
+        "source": "TechCrunch",
+        "date": "2026-12-10"
+      },
+      {
+        "title": "Gemini in Chrome can now automatically apply saved AI skills",
+        "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+        "source": "TechCrunch",
+        "date": "2026-12-10"
+      },
+      {
+        "title": "Google engineer resigns over ‘reckless pace of AI development’",
+        "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+        "source": "TechCrunch",
+        "date": "2026-12-10"
+      },
+      {
+        "title": "Instinct brings its AI agent to Google Messages with RCS support",
+        "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+        "source": "TechCrunch",
+        "date": "2026-12-10"
+      },
+      {
+        "title": "Meta adds paid plan to Edits with more storage and higher AI limits",
+        "url": "https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/",
+        "source": "TechCrunch",
+        "date": "2026-12-10"
+      },
+      {
+        "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+        "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+        "source": "TechCrunch",
+        "date": "2026-12-10"
+      },
+      {
+        "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+        "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+        "source": "TechCrunch",
+        "date": "2026-12-10"
+      },
+      {
+        "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
+        "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+        "source": "TechCrunch",
+        "date": "2026-12-10"
+      },
+      {
+        "title": "Tesla Supercharging veterans raise $20M to power EVs, robotaxis, and AI data centers",
+        "url": "https://techcrunch.com/2026/12/10/tesla-supercharging-veterans-raise-20m-to-power-evs-robotaxis-and-ai/",
+        "source": "TechCrunch",
+        "date": "2026-12-10"
+      },
+      {
+        "title": "Cryptography for normies",
+        "url": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
+        "source": "The Verge",
+        "date": "2026-12-10"
+      },
+      {
+        "title": "Google’s new Gemini transcription models are built right into the app",
+        "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+        "source": "The Verge",
+        "date": "2026-12-10"
+      },
+      {
+        "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+        "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+        "source": "The Verge",
+        "date": "2026-12-10"
+      },
+      {
+        "title": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
+        "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+        "source": "The Verge",
+        "date": "2026-12-10"
+      },
+      {
+        "title": "AI Startups Are Racing to Build a ‘Harness’ for Your Creative Apps",
+        "url": "https://www.wired.com/story/flora-ai-ivy-agent/",
+        "source": "Wired",
+        "date": "2026-12-10"
+      },
+      {
+        "title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
+        "url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
+        "source": "Wired",
+        "date": "2026-12-10"
+      },
+      {
+        "title": "Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans",
+        "url": "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/",
+        "source": "Wired",
+        "date": "2026-12-10"
+      },
+      {
+        "title": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
+        "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
+        "source": "Wired",
+        "date": "2026-12-10"
+      },
+      {
+        "title": "Warby Parker and Gentle Monster Intelligent Eyewear Review: Google Lens on Your Face",
+        "url": "https://www.wired.com/review/warby-parker-and-gentle-monster-intelligent-eyewear-samsung-google/",
+        "source": "Wired",
+        "date": "2026-12-10"
+      }
+    ]
+  },
+  {
     "date": "2026-12-09",
     "articles": [
       {
@@ -119,6 +322,12 @@
       {
         "title": "How ChatGPT helped Canadian school shooter plan an attack and avoid detection",
         "url": "https://www.npr.org/2026/12/08/nx-s1-6069908/openai-chatgpt-tumbler-ridge-mass-shooting",
+        "source": "NPR",
+        "date": "2026-12-09"
+      },
+      {
+        "title": "Nvidia cuts Jensen Huang's pay to $1 after affair and return to AI chipmaker",
+        "url": "https://www.npr.org/2026/12/09/nx-s1-6071012/nvidia-jensen-huang-salary",
         "source": "NPR",
         "date": "2026-12-09"
       },
@@ -4844,167 +5053,6 @@
         "url": "https://www.wired.com/story/kora-new-linux-based-desktop-operating-system-is-built-for-ai-nerds/",
         "source": "Wired",
         "date": "2026-11-10"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-09",
-    "articles": [
-      {
-        "title": "A Sam Altman parody offers an amusing lesson in memory management",
-        "url": "https://arstechnica.com/gadgets/2026/11/a-sam-altman-parody-offers-an-amusing-lesson-in-memory-management/",
-        "source": "Ars Technica",
-        "date": "2026-11-09"
-      },
-      {
-        "title": "Claude Code is accidentally exposing secrets all over GitHub",
-        "url": "https://arstechnica.com/ai/2026/11/claude-code-settings-files-expose-thousands-of-secrets-on-github/",
-        "source": "Ars Technica",
-        "date": "2026-11-09"
-      },
-      {
-        "title": "SpaceX now fundamentally an \"infrastructure company,\" senior official says",
-        "url": "https://arstechnica.com/space/2026/11/spacex-now-fundamentally-an-infrastructure-company-senior-official-says/",
-        "source": "Ars Technica",
-        "date": "2026-11-09"
-      },
-      {
-        "title": "Google faces mounting backlash for controversial AI school policy",
-        "url": "https://www.cbsnews.com/news/ed-markey-google-ai-search-schools/",
-        "source": "CBS News",
-        "date": "2026-11-09"
-      },
-      {
-        "title": "Is It Too Late to Save Humans from AI? With Bill Gates",
-        "url": "https://www.cbsnews.com/video/is-it-too-late-to-save-humans-from-ai-with-bill-gates/",
-        "source": "CBS News",
-        "date": "2026-11-09"
-      },
-      {
-        "title": "Nvidia probing CEO after he admitted to affair with alleged Chinese spy",
-        "url": "https://www.cbsnews.com/video/nvidia-probing-ceo-after-admitted-affair-alleged-chinese-spy/",
-        "source": "CBS News",
-        "date": "2026-11-09"
-      },
-      {
-        "title": "Amazon's Astro home robot has fans but looks destined for the 'trash heap.' Why it's trying again",
-        "url": "https://www.cnbc.com/2026/11/08/amazon-home-robot-fauna-sprout.html",
-        "source": "CNBC",
-        "date": "2026-11-09"
-      },
-      {
-        "title": "America's newest small business owners with no employees are off to a hot start in AI era",
-        "url": "https://www.cnbc.com/2026/11/07/americas-new-no-employee-small-business-owners-start-hot-in-ai-era.html",
-        "source": "CNBC",
-        "date": "2026-11-09"
-      },
-      {
-        "title": "Anthropic releases first frontier models since Amodei's call for slowdown as IPO buzz builds",
-        "url": "https://www.cnbc.com/2026/11/09/anthropic-claude-fable-5-2-mythos-5-2.html",
-        "source": "CNBC",
-        "date": "2026-11-09"
-      },
-      {
-        "title": "Goldman CEO Solomon says AI financing remains strong despite market jitters",
-        "url": "https://www.cnbc.com/2026/11/09/goldman-ceo-ai-financing-market.html",
-        "source": "CNBC",
-        "date": "2026-11-09"
-      },
-      {
-        "title": "Jim Cramer says Anthropic's IPO could make or break the AI trade. Here's why",
-        "url": "https://www.cnbc.com/2026/11/09/anthropic-ipo-ai-trade-jim-cramer.html",
-        "source": "CNBC",
-        "date": "2026-11-09"
-      },
-      {
-        "title": "New AI malware ranks victims by how much they're worth",
-        "url": "https://www.foxnews.com/tech/new-ai-malware-ranks-victims-how-much-theyre-worth",
-        "source": "Fox News",
-        "date": "2026-11-09"
-      },
-      {
-        "title": "Innovating with AI in the special chemicals industry",
-        "url": "https://www.technologyreview.com/2026/11/09/1147654/innovating-with-ai-in-the-special-chemicals-industry/",
-        "source": "MIT Technology Review",
-        "date": "2026-11-09"
-      },
-      {
-        "title": "Nancy Pelosi’s replacement is ready to regulate AI",
-        "url": "https://www.technologyreview.com/2026/11/09/1148182/nancy-pelosis-replacement-is-ready-to-regulate-ai/",
-        "source": "MIT Technology Review",
-        "date": "2026-11-09"
-      },
-      {
-        "title": "The Download: empty AI climate claims, and an Nvidia investigation",
-        "url": "https://www.technologyreview.com/2026/11/09/1148176/the-download-empty-ai-climate-claims-and-an-nvidia-investigation/",
-        "source": "MIT Technology Review",
-        "date": "2026-11-09"
-      },
-      {
-        "title": "The backlash about data centers might really just be about electricity",
-        "url": "https://www.technologyreview.com/2026/11/09/1148194/the-backlash-about-data-centers-might-really-just-be-about-electricity/",
-        "source": "MIT Technology Review",
-        "date": "2026-11-09"
-      },
-      {
-        "title": "The climate case for AI has not been made",
-        "url": "https://www.technologyreview.com/2026/11/09/1148166/the-climate-case-for-ai-has-not-been-made/",
-        "source": "MIT Technology Review",
-        "date": "2026-11-09"
-      },
-      {
-        "title": "Why a South Korean city is turning to a U.S. college to outsmart AI?",
-        "url": "https://www.npr.org/2026/11/09/g-s1-151519/why-a-south-korean-city-is-turning-to-a-u-s-college-to-outsmart-ai",
-        "source": "NPR",
-        "date": "2026-11-09"
-      },
-      {
-        "title": "Jensen Huang pulls out of ElevenLabs Summit amid Nvidia controversy",
-        "url": "https://techcrunch.com/2026/11/09/jensen-huang-pulls-out-of-elevenlabs-summit-amid-nvidia-controversy/",
-        "source": "TechCrunch",
-        "date": "2026-11-09"
-      },
-      {
-        "title": "Medium’s new TK app brings AI assistance directly into the writing process",
-        "url": "https://techcrunch.com/2026/11/09/mediums-new-tk-app-brings-ai-assistance-directly-into-the-writing-process/",
-        "source": "TechCrunch",
-        "date": "2026-11-09"
-      },
-      {
-        "title": "Meta expands Instagram’s AI age-guessing tech globally",
-        "url": "https://techcrunch.com/2026/11/09/meta-expands-instagrams-ai-age-guessing-tech-globally/",
-        "source": "TechCrunch",
-        "date": "2026-11-09"
-      },
-      {
-        "title": "Waymo robotaxis kept illegally passing school buses after software fix, feds say",
-        "url": "https://techcrunch.com/2026/11/09/waymo-robotaxis-kept-illegally-passing-school-buses-after-software-fix-feds-say/",
-        "source": "TechCrunch",
-        "date": "2026-11-09"
-      },
-      {
-        "title": "Disney and Adobe are building generative AI tools together",
-        "url": "https://www.theverge.com/tech/1029773/disney-adobe-generative-ai-partnership",
-        "source": "The Verge",
-        "date": "2026-11-09"
-      },
-      {
-        "title": "Trump’s 60 Minutes interview touched on AI safety, threat to arrest an AI exec",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1029802/trump-60-minutes-ai",
-        "source": "The Verge",
-        "date": "2026-11-09"
-      },
-      {
-        "title": "Authors Can Defend Against AI Allegations With ‘Paper Trail’ Tools. Is It Enough?",
-        "url": "https://www.wired.com/story/authors-can-defend-against-ai-allegations-with-paper-trail-tools/",
-        "source": "Wired",
-        "date": "2026-11-09"
-      },
-      {
-        "title": "I Let Pangram Loose on My Gmail Inbox. Here’s How Much AI It Found",
-        "url": "https://www.wired.com/story/i-let-pangram-loose-on-my-gmail-inbox-heres-how-much-ai-it-found/",
-        "source": "Wired",
-        "date": "2026-11-09"
       }
     ]
   }
