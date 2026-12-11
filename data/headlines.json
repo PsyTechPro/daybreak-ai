@@ -1,5 +1,142 @@
 [
   {
+    "date": "2026-12-11",
+    "articles": [
+      {
+        "title": "Ars is looking to hire a senior AI reporter—apply if that's you!",
+        "url": "https://arstechnica.com/staff/2026/12/ars-is-looking-to-hire-a-senior-ai-reporter-apply-if-thats-you/",
+        "source": "Ars Technica",
+        "date": "2026-12-11"
+      },
+      {
+        "title": "myQ revises terms of service after seeking “irrevocable” rights to users’ footage",
+        "url": "https://arstechnica.com/gadgets/2026/12/myq-revises-terms-of-service-after-seeking-irrevocable-rights-to-users-footage/",
+        "source": "Ars Technica",
+        "date": "2026-12-11"
+      },
+      {
+        "title": "Flaws exposed by an 'ethical hacker' highlight increasingly fragile-looking cyber systems",
+        "url": "https://www.bbc.co.uk/news/articles/c6gm3dmwye4yo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC",
+        "date": "2026-12-11"
+      },
+      {
+        "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
+        "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC",
+        "date": "2026-12-11"
+      },
+      {
+        "title": "Who is Time Person of The Year Dario Amodei?",
+        "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC",
+        "date": "2026-12-11"
+      },
+      {
+        "title": "AI debates debunked",
+        "url": "https://www.bensbites.com/p/ai-debates-debunked",
+        "source": "Ben's Bites",
+        "date": "2026-12-11"
+      },
+      {
+        "title": "5 reasons investors are freaking out about AI and fleeing stocks",
+        "url": "https://www.cbsnews.com/news/ai-data-center-financing-fears-fed-rates-nscale/",
+        "source": "CBS News",
+        "date": "2026-12-11"
+      },
+      {
+        "title": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
+        "url": "https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html",
+        "source": "CNBC",
+        "date": "2026-12-11"
+      },
+      {
+        "title": "Forward-deployed engineers: The six-figure AI job companies can’t fill",
+        "url": "https://www.cnbc.com/2026/12/11/forward-deployed-engineer-ai-jobs.html",
+        "source": "CNBC",
+        "date": "2026-12-11"
+      },
+      {
+        "title": "Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for financing",
+        "url": "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html",
+        "source": "CNBC",
+        "date": "2026-12-11"
+      },
+      {
+        "title": "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model",
+        "url": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html",
+        "source": "CNBC",
+        "date": "2026-12-11"
+      },
+      {
+        "title": "Quantumania: How quantum computers work and why they could threaten digital security",
+        "url": "https://www.cnbc.com/2026/12/11/quantum-computing-digital-security-threat.html",
+        "source": "CNBC",
+        "date": "2026-12-11"
+      },
+      {
+        "title": "Tech sell-off hits global stocks and oil plunges to multi-month lows",
+        "url": "https://www.cnbc.com/2026/12/11/briefing-room-tech-selloff-stocks.html",
+        "source": "CNBC",
+        "date": "2026-12-11"
+      },
+      {
+        "title": "Google AI helps fight resistant cancer cells in lab",
+        "url": "https://www.foxnews.com/tech/google-ai-helps-fight-resistant-cancer-cells-lab",
+        "source": "Fox News",
+        "date": "2026-12-11"
+      },
+      {
+        "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
+        "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
+        "source": "MIT Technology Review",
+        "date": "2026-12-11"
+      },
+      {
+        "title": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
+        "url": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
+        "source": "MIT Technology Review",
+        "date": "2026-12-11"
+      },
+      {
+        "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+        "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+        "source": "TechCrunch",
+        "date": "2026-12-11"
+      },
+      {
+        "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
+        "url": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/",
+        "source": "TechCrunch",
+        "date": "2026-12-11"
+      },
+      {
+        "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+        "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+        "source": "TechCrunch",
+        "date": "2026-12-11"
+      },
+      {
+        "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+        "source": "The Verge",
+        "date": "2026-12-11"
+      },
+      {
+        "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+        "source": "The Verge",
+        "date": "2026-12-11"
+      },
+      {
+        "title": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle",
+        "url": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/",
+        "source": "Wired",
+        "date": "2026-12-11"
+      }
+    ]
+  },
+  {
     "date": "2026-12-10",
     "articles": [
       {
@@ -4742,317 +4879,6 @@
         "url": "https://www.wired.com/story/i-trained-a-microduck-to-be-my-cats-butler/",
         "source": "Wired",
         "date": "2026-11-11"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-10",
-    "articles": [
-      {
-        "title": "DeepMind reveals Gemini Robotics 2.5 and open safety benchmark \"ASIMOV-jailbreak\"",
-        "url": "https://arstechnica.com/google/2026/11/deepmind-reveals-gemini-robotics-2-5-and-open-safety-benchmark-asimov-jailbreak/",
-        "source": "Ars Technica",
-        "date": "2026-11-10"
-      },
-      {
-        "title": "Grok Build coding agent leaks oodles of confidential info, some belonging to SpaceXSI",
-        "url": "https://arstechnica.com/security/2026/11/grok-build-coding-agent-leaks-oodles-of-confidential-info-some-belonging-to-spacexsi/",
-        "source": "Ars Technica",
-        "date": "2026-11-10"
-      },
-      {
-        "title": "Pixel phones getting new icon styles, Create My Widget, and more in November Pixel Drop",
-        "url": "https://arstechnica.com/gadgets/2026/11/november-pixel-drop-brings-gemini-intelligence-to-pixel-10-family/",
-        "source": "Ars Technica",
-        "date": "2026-11-10"
-      },
-      {
-        "title": "Ring cameras go mobile as Amazon debuts AI-powered security drone and robot",
-        "url": "https://arstechnica.com/ai/2026/11/ring-cameras-go-mobile-as-amazon-debuts-ai-powered-security-drone-and-robot/",
-        "source": "Ars Technica",
-        "date": "2026-11-10"
-      },
-      {
-        "title": "Ukraine’s fiber-optic drones get squeezed by AI data center demand",
-        "url": "https://arstechnica.com/gadgets/2026/11/ukraines-fiber-optic-drones-get-squeezed-by-ai-data-center-demand/",
-        "source": "Ars Technica",
-        "date": "2026-11-10"
-      },
-      {
-        "title": "What happens to mathematics when AI becomes an oracle?",
-        "url": "https://arstechnica.com/science/2026/11/what-happens-to-mathematics-when-ai-becames-an-oracle/",
-        "source": "Ars Technica",
-        "date": "2026-11-10"
-      },
-      {
-        "title": "Anthropic heads for lower than expected $1.3 trillion valuation in stock market debut",
-        "url": "https://www.bbc.co.uk/news/articles/crpdgd723x2zo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC",
-        "date": "2026-11-10"
-      },
-      {
-        "title": "Australia considers criminal penalties for rogue AI in wake of OpenAI hack",
-        "url": "https://www.bbc.co.uk/news/articles/cmp3g37l566po?at_medium=RSS&at_campaign=rss",
-        "source": "BBC",
-        "date": "2026-11-10"
-      },
-      {
-        "title": "Anthropic sets IPO price range of $70 to $78, looks to start trading  Nov. 19, sources say",
-        "url": "https://www.cnbc.com/2026/11/10/anthropic-sets-price-range-of-70-to-78-in-upcoming-ipo.html",
-        "source": "CNBC",
-        "date": "2026-11-10"
-      },
-      {
-        "title": "CoreWeave beats on revenue and lifts guidance, easing AI slowdown concerns",
-        "url": "https://www.cnbc.com/2026/11/10/coreweave-crwv-q3-earnings-report-2026.html",
-        "source": "CNBC",
-        "date": "2026-11-10"
-      },
-      {
-        "title": "CoreWeave earnings put debt-fueled AI build-out under scrutiny",
-        "url": "https://www.cnbc.com/2026/11/10/coreweave-earnings-preview-debt-capex.html",
-        "source": "CNBC",
-        "date": "2026-11-10"
-      },
-      {
-        "title": "Jim Cramer says Anthropic's explosive growth could justify a record-breaking IPO",
-        "url": "https://www.cnbc.com/2026/11/10/anthropic-ipo-revenue-growth-cramer.html",
-        "source": "CNBC",
-        "date": "2026-11-10"
-      },
-      {
-        "title": "Op-ed: In Nvidia CEO Jensen Huang's alleged China spy scandal, there's plenty of blame to go around",
-        "url": "https://www.cnbc.com/2026/11/10/nvidia-ceo-jensen-huang-china-spy-scandal.html",
-        "source": "CNBC",
-        "date": "2026-11-10"
-      },
-      {
-        "title": "AI phishing scams turn your social posts against you",
-        "url": "https://www.foxnews.com/tech/ai-phishing-scams-turn-your-social-posts-against-you",
-        "source": "Fox News",
-        "date": "2026-11-10"
-      },
-      {
-        "title": "Is AI deciding who's dangerous in Michigan prisons?",
-        "url": "https://www.foxnews.com/tech/ai-deciding-whos-dangerous-michigan-prisons",
-        "source": "Fox News",
-        "date": "2026-11-10"
-      },
-      {
-        "title": "The Download: Pelosi’s successor targets AI and data centers face power woes",
-        "url": "https://www.technologyreview.com/2026/11/10/1148150/the-download-pelosi-successor-ai-regulation-data-center-backlash/",
-        "source": "MIT Technology Review",
-        "date": "2026-11-10"
-      },
-      {
-        "title": "Testing the new generation of AI-enabled fire-extinguishing drones",
-        "url": "https://www.npr.org/2026/11/10/nx-s1-6030962/testing-the-new-generation-of-ai-enabled-fire-extinguishing-drones",
-        "source": "NPR",
-        "date": "2026-11-10"
-      },
-      {
-        "title": "Adobe brings AI agents and new creative tools to Photoshop, Premiere, and Firefly",
-        "url": "https://techcrunch.com/2026/11/10/adobe-adds-more-ai-to-its-products-and-launches-an-mcp/",
-        "source": "TechCrunch",
-        "date": "2026-11-10"
-      },
-      {
-        "title": "After challenging Google’s Android with Cyanogen, its co-founder takes aim at Windows for AI era",
-        "url": "https://techcrunch.com/2026/11/10/after-challenging-googles-android-with-cyanogen-its-co-founder-takes-aim-at-windows-for-ai-era/",
-        "source": "TechCrunch",
-        "date": "2026-11-10"
-      },
-      {
-        "title": "All 7 Anthropic founders will each cash out about $250M in IPO",
-        "url": "https://techcrunch.com/2026/11/10/all-7-anthropic-founders-will-each-cash-out-about-250m-in-ipo/",
-        "source": "TechCrunch",
-        "date": "2026-11-10"
-      },
-      {
-        "title": "Anthropic launches Claude Meetings to turn workplace discussions into plans and tasks",
-        "url": "https://techcrunch.com/2026/11/10/anthropic-launches-claude-meetings-to-turn-workplace-discussions-into-plans-and-tasks/",
-        "source": "TechCrunch",
-        "date": "2026-11-10"
-      },
-      {
-        "title": "Anthropic reportedly plans to move forward with IPO plans",
-        "url": "https://techcrunch.com/2026/11/09/anthropic-reportedly-plans-to-move-forward-with-ipo-plans/",
-        "source": "TechCrunch",
-        "date": "2026-11-10"
-      },
-      {
-        "title": "Anthropic sets IPO price range of $70 to $78 per share to reach an implied valuation of $1.404 trillion",
-        "url": "https://techcrunch.com/2026/11/10/anthropic-sets-ipo-price-range-of-70-to-78-per-share-to-reach-an-implied-valuation-of-1-404-trillion/",
-        "source": "TechCrunch",
-        "date": "2026-11-10"
-      },
-      {
-        "title": "Cyberattacks threaten to make open-source AI a little less open, Hugging Face exec warns",
-        "url": "https://techcrunch.com/2026/11/10/cyberattacks-threaten-to-make-open-source-ai-a-little-less-open-hugging-face-exec-warns/",
-        "source": "TechCrunch",
-        "date": "2026-11-10"
-      },
-      {
-        "title": "Google broadens its AI hardware portfolio with two new specialized chips",
-        "url": "https://techcrunch.com/2026/11/10/google-broadens-its-ai-hardware-portfolio-with-two-new-specialized-chips/",
-        "source": "TechCrunch",
-        "date": "2026-11-10"
-      },
-      {
-        "title": "Meta’s AI agent Muse lands on Apple Watch and Android Wear OS",
-        "url": "https://techcrunch.com/2026/11/10/metas-ai-agent-muse-lands-on-apple-watch-and-wear-os/",
-        "source": "TechCrunch",
-        "date": "2026-11-10"
-      },
-      {
-        "title": "New WhatsApp head wants to make the app easier to use, give its AI more chops",
-        "url": "https://techcrunch.com/2026/11/10/new-whatsapp-head-wants-to-make-the-app-easier-to-use-give-its-ai-more-chops/",
-        "source": "TechCrunch",
-        "date": "2026-11-10"
-      },
-      {
-        "title": "Nvidia CEO Jensen Huang’s affair with alleged Chinese spy: a timeline",
-        "url": "https://techcrunch.com/2026/11/10/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-        "source": "TechCrunch",
-        "date": "2026-11-10"
-      },
-      {
-        "title": "OpenAI acquires Odessia, travel startup created by Sonder founder",
-        "url": "https://techcrunch.com/2026/11/10/openai-acquires-odessia-travel-startup-created-by-sonder-founder/",
-        "source": "TechCrunch",
-        "date": "2026-11-10"
-      },
-      {
-        "title": "OpenAI rolls out new business profiles, making ChatGPT just a little bit more like Google",
-        "url": "https://techcrunch.com/2026/11/10/openai-rolls-out-new-business-profiles-making-chatgpt-just-a-little-bit-more-like-google/",
-        "source": "TechCrunch",
-        "date": "2026-11-10"
-      },
-      {
-        "title": "OpenAI, Anthropic face new oversight as New York’s AI safety law takes effect",
-        "url": "https://techcrunch.com/2026/11/10/openai-anthropic-face-new-oversight-as-new-yorks-ai-safety-law-takes-effect/",
-        "source": "TechCrunch",
-        "date": "2026-11-10"
-      },
-      {
-        "title": "Otter AI can now follow conversations across 30+ languages",
-        "url": "https://techcrunch.com/2026/11/09/otter-ai-can-now-follow-conversations-across-30-languages/",
-        "source": "TechCrunch",
-        "date": "2026-11-10"
-      },
-      {
-        "title": "Oura to acquire AI-native primary care startup Counsel Health for $625M",
-        "url": "https://techcrunch.com/2026/11/10/oura-to-acquire-ai-native-primary-care-startup-counsel-health-for-625m/",
-        "source": "TechCrunch",
-        "date": "2026-11-10"
-      },
-      {
-        "title": "PSI is trying to make a business out of AI-driven scientific discovery",
-        "url": "https://techcrunch.com/2026/11/10/psi-is-trying-to-make-a-business-out-of-ai-driven-scientific-discovery/",
-        "source": "TechCrunch",
-        "date": "2026-11-10"
-      },
-      {
-        "title": "Proximal Ventures raises debut fund to back startups bringing AI to drug development",
-        "url": "https://techcrunch.com/2026/11/10/proximal-ventures-raises-debut-fund-to-back-startups-bringing-ai-to-drug-development/",
-        "source": "TechCrunch",
-        "date": "2026-11-10"
-      },
-      {
-        "title": "Reddit is turning user conversations into AI-powered product reviews",
-        "url": "https://techcrunch.com/2026/11/10/reddit-is-turning-user-conversations-into-ai-powered-product-reviews/",
-        "source": "TechCrunch",
-        "date": "2026-11-10"
-      },
-      {
-        "title": "Ring, known for its doorbell cameras, launches a home security drone and an enterprise security robot",
-        "url": "https://techcrunch.com/2026/11/10/ring-known-for-its-doorbell-cameras-launches-a-home-security-drone-and-an-enterprise-security-robot/",
-        "source": "TechCrunch",
-        "date": "2026-11-10"
-      },
-      {
-        "title": "Spotify’s AI DJ gets new voices, personalities, and an option for less chatter",
-        "url": "https://techcrunch.com/2026/11/10/spotifys-ai-dj-gets-new-voices-personalities-and-an-option-for-less-chatter/",
-        "source": "TechCrunch",
-        "date": "2026-11-10"
-      },
-      {
-        "title": "Sundrop turns your endless baby photos into recaps, time lapses, and more — without AI",
-        "url": "https://techcrunch.com/2026/11/10/sundrop-turns-your-endless-baby-photos-into-recaps-time-lapses-and-more-without-ai/",
-        "source": "TechCrunch",
-        "date": "2026-11-10"
-      },
-      {
-        "title": "Adobe is going all in on agentic AI",
-        "url": "https://www.theverge.com/tech/1030593/adobe-max-ai-agents-mcp-firefly-assistant-updates",
-        "source": "The Verge",
-        "date": "2026-11-10"
-      },
-      {
-        "title": "Amazon turned its Alexa robot into a Ring security patrol bot",
-        "url": "https://www.theverge.com/tech/1030282/amazon-ring-robotics-rover-cam-4k-security-business",
-        "source": "The Verge",
-        "date": "2026-11-10"
-      },
-      {
-        "title": "Anthropic targets $1.4 trillion IPO",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1030703/anthropic-ipo-1-4-trillion",
-        "source": "The Verge",
-        "date": "2026-11-10"
-      },
-      {
-        "title": "Hands-on with Ring’s new AI drone camera for your home",
-        "url": "https://www.theverge.com/tech/1030601/ring-drone-cam-hands-on-price-release-date-ai-pilot",
-        "source": "The Verge",
-        "date": "2026-11-10"
-      },
-      {
-        "title": "Oura is acquiring medical AI chatbot startup Counsel Health",
-        "url": "https://www.theverge.com/gadgets/1031284/oura-counsel-health-acquisition",
-        "source": "The Verge",
-        "date": "2026-11-10"
-      },
-      {
-        "title": "Photoshop, Lightroom, and Premiere are making it easier to remove things",
-        "url": "https://www.theverge.com/tech/1030653/adobe-max-2026-photoshop-premiere-removal-updates",
-        "source": "The Verge",
-        "date": "2026-11-10"
-      },
-      {
-        "title": "A New AI Tool From Google DeepMind Proved the Signal Protocol Is Secure",
-        "url": "https://www.wired.com/story/a-new-ai-tool-from-google-deepmind-formally-verified-the-signal-protocol/",
-        "source": "Wired",
-        "date": "2026-11-10"
-      },
-      {
-        "title": "Jensen Huang’s Troubles Leave the AI Industry Reeling",
-        "url": "https://www.wired.com/story/jensen-huangs-troubles-leaves-the-ai-industry-reeling/",
-        "source": "Wired",
-        "date": "2026-11-10"
-      },
-      {
-        "title": "Ring’s Indoor Drone Camera Is Back—and Now Powered by AI",
-        "url": "https://www.wired.com/story/ring-robotics-drone-cam-rover-cam/",
-        "source": "Wired",
-        "date": "2026-11-10"
-      },
-      {
-        "title": "Tear Down Those Guardrails! Meet the Renegades Freeing Chatbots From Corporate Enslavers",
-        "url": "https://www.wired.com/story/tear-down-those-guardrails-meet-the-renegades-freeing-chatbots-from-corporate-enslavers/",
-        "source": "Wired",
-        "date": "2026-11-10"
-      },
-      {
-        "title": "The AI Safety Debate Has Lost the Plot. We Asked 10 Experts What the Real Nightmares Are",
-        "url": "https://www.wired.com/story/the-ai-safety-debate-has-lost-the-plot-we-asked-10-experts-what-the-real-nightmares-are/",
-        "source": "Wired",
-        "date": "2026-11-10"
-      },
-      {
-        "title": "This New Linux-Based Desktop Operating System Is Built for AI Nerds",
-        "url": "https://www.wired.com/story/kora-new-linux-based-desktop-operating-system-is-built-for-ai-nerds/",
-        "source": "Wired",
-        "date": "2026-11-10"
       }
     ]
   }
