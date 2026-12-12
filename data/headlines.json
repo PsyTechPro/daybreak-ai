@@ -1,5 +1,82 @@
 [
   {
+    "date": "2026-12-12",
+    "articles": [
+      {
+        "title": "Anthropic's Amodei: I don't want to train Claude to take away your agency",
+        "url": "https://www.cbsnews.com/news/anthropics-dario-amodei-claude-60-minutes-preview/",
+        "source": "CBS News",
+        "date": "2026-12-12"
+      },
+      {
+        "title": "Amazon’s Fauna wants to build ‘robots for everyone.’ Its humanoids still have a way to go",
+        "url": "https://www.cnbc.com/2026/12/12/amazons-fauna-is-building-robots-for-everyone-its-still-early.html",
+        "source": "CNBC",
+        "date": "2026-12-12"
+      },
+      {
+        "title": "Europe is betting on homegrown energy startups to power its AI ambitions",
+        "url": "https://www.cnbc.com/2026/12/12/-europe-energy-startups-ai-power-demand.html",
+        "source": "CNBC",
+        "date": "2026-12-12"
+      },
+      {
+        "title": "How AI could affect your holiday return refunds",
+        "url": "https://www.foxnews.com/tech/how-ai-could-affect-holiday-return-refunds",
+        "source": "Fox News",
+        "date": "2026-12-12"
+      },
+      {
+        "title": "Hackers target state services like payroll and unemployment as AI exposes flaws",
+        "url": "https://www.npr.org/2026/12/12/nx-s1-6073189/hackers-target-state-services-like-payroll-and-unemployment-as-ai-exposes-flaws",
+        "source": "NPR",
+        "date": "2026-12-12"
+      },
+      {
+        "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+        "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+        "source": "TechCrunch",
+        "date": "2026-12-12"
+      },
+      {
+        "title": "OpenAI reportedly sees major revenue slowdown",
+        "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+        "source": "TechCrunch",
+        "date": "2026-12-12"
+      },
+      {
+        "title": "AI fan films have none of their low-budget predecessors’ human charm",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+        "source": "The Verge",
+        "date": "2026-12-12"
+      },
+      {
+        "title": "OpenAI’s new water and power numbers are missing the big picture",
+        "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+        "source": "The Verge",
+        "date": "2026-12-12"
+      },
+      {
+        "title": "Researchers derailed AI cyberattacks with video games",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+        "source": "The Verge",
+        "date": "2026-12-12"
+      },
+      {
+        "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
+        "url": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
+        "source": "Wired",
+        "date": "2026-12-12"
+      },
+      {
+        "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
+        "url": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
+        "source": "Wired",
+        "date": "2026-12-12"
+      }
+    ]
+  },
+  {
     "date": "2026-12-11",
     "articles": [
       {
@@ -4706,179 +4783,6 @@
         "url": "https://www.wired.com/story/who-is-colette-kress-the-woman-who-could-succeed-jensen-huang/",
         "source": "Wired",
         "date": "2026-11-12"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-11",
-    "articles": [
-      {
-        "title": "Big Walk used AI to fix a bug. Now the indie gaming world is having a reckoning.",
-        "url": "https://arstechnica.com/gaming/2026/11/big-walk-used-ai-to-fix-a-bug-now-the-indie-gaming-world-is-having-a-reckoning/",
-        "source": "Ars Technica",
-        "date": "2026-11-11"
-      },
-      {
-        "title": "Google DeepMind just mathematically verified key parts of Signal",
-        "url": "https://arstechnica.com/ai/2026/11/signals-encryption-just-passed-an-ai-powered-mathematical-checkup/",
-        "source": "Ars Technica",
-        "date": "2026-11-11"
-      },
-      {
-        "title": "Taiwan’s chipmaking giant TSMC to invest $1B in Anthropic, OpenAI",
-        "url": "https://arstechnica.com/ai/2026/11/taiwans-chipmaking-giant-tsmc-to-invest-1b-in-anthropic-openai/",
-        "source": "Ars Technica",
-        "date": "2026-11-11"
-      },
-      {
-        "title": "New Indian mega library rocked by scandal over 'AI-generated books'",
-        "url": "https://www.bbc.co.uk/news/articles/c54gne3plvrxo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC",
-        "date": "2026-11-11"
-      },
-      {
-        "title": "Inside a data center built pre-AI boom, and how it's benefitted a community",
-        "url": "https://www.cbsnews.com/video/inside-a-data-center-built-pre-ai-boom-and-how-its-benefitted-a-community/",
-        "source": "CBS News",
-        "date": "2026-11-11"
-      },
-      {
-        "title": "Microsoft data center brings \"a kind of boom\" amid AI pushback",
-        "url": "https://www.cbsnews.com/news/microsoft-data-center-quincy-ai-pushback/",
-        "source": "CBS News",
-        "date": "2026-11-11"
-      },
-      {
-        "title": "Anthropic opens Australian retail IPO offering as AI scrutiny intensifies",
-        "url": "https://www.cnbc.com/2026/11/11/anthopic-australian-retail-ipo-offering-.html",
-        "source": "CNBC",
-        "date": "2026-11-11"
-      },
-      {
-        "title": "CoreWeave stock pops 12% after outlook raise eases AI slowdown concerns",
-        "url": "https://www.cnbc.com/2026/11/11/coreweave-crwv-outlook-earnings-ai.html",
-        "source": "CNBC",
-        "date": "2026-11-11"
-      },
-      {
-        "title": "Jim Cramer: This is the bet you're making if you buy the Anthropic IPO",
-        "url": "https://www.cnbc.com/2026/11/11/anthropic-ipo-profit-computing-commitments.html",
-        "source": "CNBC",
-        "date": "2026-11-11"
-      },
-      {
-        "title": "Stick with high-quality AI bonds as debt worries persist, says Morgan Stanley",
-        "url": "https://www.cnbc.com/2026/11/11/morgan-stanley-ai-bonds-hyperscalers-credit.html",
-        "source": "CNBC",
-        "date": "2026-11-11"
-      },
-      {
-        "title": "U.S., China should ‘harbor no illusions’ as they cooperate, compete on AI, Bessent says",
-        "url": "https://www.cnbc.com/2026/11/11/trump-xi-summit-ai-nvidia-.html",
-        "source": "CNBC",
-        "date": "2026-11-11"
-      },
-      {
-        "title": "Instagram's AI may catch teens lying about their age",
-        "url": "https://www.foxnews.com/tech/instagrams-ai-may-catch-teens-lying-about-age",
-        "source": "Fox News",
-        "date": "2026-11-11"
-      },
-      {
-        "title": "The Download: preserving minds and weighing open AI risks",
-        "url": "https://www.technologyreview.com/2026/11/11/1148424/the-download-preserving-minds-open-ai-risks/",
-        "source": "MIT Technology Review",
-        "date": "2026-11-11"
-      },
-      {
-        "title": "Swatters are using AI voices to deceive 911 dispatchers, and it's only getting worse",
-        "url": "https://www.npr.org/2026/11/11/nx-s1-6034449/ai-911-calls-swatting",
-        "source": "NPR",
-        "date": "2026-11-11"
-      },
-      {
-        "title": "CoreWeave turns to customer prepayments, shorter contracts to fund AI growth",
-        "url": "https://techcrunch.com/2026/11/11/coreweave-turns-to-customer-prepayments-shorter-contracts-to-fund-ai-growth/",
-        "source": "TechCrunch",
-        "date": "2026-11-11"
-      },
-      {
-        "title": "Databricks’ new AI agent tells CEO Ali Ghodsi the unvarnished truth",
-        "url": "https://techcrunch.com/2026/11/11/databricks-new-ai-agent-tells-ceo-ali-ghodsi-the-unvarnished-truth/",
-        "source": "TechCrunch",
-        "date": "2026-11-11"
-      },
-      {
-        "title": "OpenAI’s quarterly revenue reportedly crosses $10B for the first time",
-        "url": "https://techcrunch.com/2026/11/11/openais-quarterly-revenue-reportedly-crosses-10b-for-the-first-time/",
-        "source": "TechCrunch",
-        "date": "2026-11-11"
-      },
-      {
-        "title": "Plurai wants to help AI agents work better using the same approach that helped get self-driving cars to roads",
-        "url": "https://techcrunch.com/2026/11/11/plurai-wants-to-help-ai-agents-work-better-using-the-same-approach-that-helped-get-self-driving-cars-to-roads/",
-        "source": "TechCrunch",
-        "date": "2026-11-11"
-      },
-      {
-        "title": "Siri co-founder backs Helix for its voice ID tech",
-        "url": "https://techcrunch.com/2026/11/11/siri-co-founder-backs-helix-for-its-voice-id-tech/",
-        "source": "TechCrunch",
-        "date": "2026-11-11"
-      },
-      {
-        "title": "Why the data center you dread might never even be built",
-        "url": "https://techcrunch.com/video/why-the-data-center-you-dread-might-never-even-be-built/",
-        "source": "TechCrunch",
-        "date": "2026-11-11"
-      },
-      {
-        "title": "With $720M round, Britain’s Fractile gets a leg up in the race for AI chips",
-        "url": "https://techcrunch.com/2026/11/11/with-720m-round-britains-fractile-gets-a-leg-up-in-the-race-for-ai-chips/",
-        "source": "TechCrunch",
-        "date": "2026-11-11"
-      },
-      {
-        "title": "Adobe’s AI experiments let you walk around in photos and interview your characters",
-        "url": "https://www.theverge.com/tech/1031505/adobe-max-2026-sneaks-experiments-ai",
-        "source": "The Verge",
-        "date": "2026-11-11"
-      },
-      {
-        "title": "Microsoft’s DLSS competitor is out for the Xbox Ally X and works in handheld mode",
-        "url": "https://www.theverge.com/tech/1031446/microsoft-automatic-super-resolution-auto-sr-upscaling",
-        "source": "The Verge",
-        "date": "2026-11-11"
-      },
-      {
-        "title": "Serve Robotics wants to democratize sidewalk delivery robots",
-        "url": "https://www.theverge.com/transportation/1030902/serve-robotics-open-developer-api-sidewalk-delivery",
-        "source": "The Verge",
-        "date": "2026-11-11"
-      },
-      {
-        "title": "A 13-Year-Old Asked AI About Suicide on Her School Laptop. It Didn’t Get Flagged for Weeks",
-        "url": "https://www.wired.com/story/teen-girl-asked-gemini-about-suicide-for-months-until-it-was-flagged/",
-        "source": "Wired",
-        "date": "2026-11-11"
-      },
-      {
-        "title": "A Startup Wants to Fight AI Bioweapons With AI",
-        "url": "https://www.wired.com/story/startup-fights-ai-bioweapons-with-ai/",
-        "source": "Wired",
-        "date": "2026-11-11"
-      },
-      {
-        "title": "China’s Nvidia Honeypot Isn’t Surprising. Jensen Huang Fell for It Anyway",
-        "url": "https://www.wired.com/story/chinas-nvidia-honeypot-isnt-surprising-jensen-huang-fell-for-it-anyway/",
-        "source": "Wired",
-        "date": "2026-11-11"
-      },
-      {
-        "title": "I Saw the Future of Robotics in a Virtual Duck That Chases My Cat",
-        "url": "https://www.wired.com/story/i-trained-a-microduck-to-be-my-cats-butler/",
-        "source": "Wired",
-        "date": "2026-11-11"
       }
     ]
   }
