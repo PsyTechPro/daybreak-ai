@@ -1,5 +1,64 @@
 [
   {
+    "date": "2026-12-13",
+    "articles": [
+      {
+        "title": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
+        "url": "https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html",
+        "source": "CNBC",
+        "date": "2026-12-13"
+      },
+      {
+        "title": "What is neuralese? Why Microsoft is worried about how AI agents communicate",
+        "url": "https://www.cnbc.com/2026/12/13/neuralese-microsoft-ai-safety-warning.html",
+        "source": "CNBC",
+        "date": "2026-12-13"
+      },
+      {
+        "title": "AI photo matching reunites lost cat after 8 days",
+        "url": "https://www.foxnews.com/tech/ai-photo-matching-reunites-lost-cat-8-days",
+        "source": "Fox News",
+        "date": "2026-12-13"
+      },
+      {
+        "title": "AI agents are inventing their own languages. Should humans worry?",
+        "url": "https://www.npr.org/2026/12/13/nx-s1-6071948/ai-agents-are-inventing-their-own-languages-should-humans-worry",
+        "source": "NPR",
+        "date": "2026-12-13"
+      },
+      {
+        "title": "Claude users’ biggest request is AI safety",
+        "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+        "source": "TechCrunch",
+        "date": "2026-12-13"
+      },
+      {
+        "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+        "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+        "source": "TechCrunch",
+        "date": "2026-12-13"
+      },
+      {
+        "title": "TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off",
+        "url": "https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/",
+        "source": "TechCrunch",
+        "date": "2026-12-13"
+      },
+      {
+        "title": "There’s more to the AI viking slop that’s circulating the internet",
+        "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+        "source": "TechCrunch",
+        "date": "2026-12-13"
+      },
+      {
+        "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
+        "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
+        "source": "Wired",
+        "date": "2026-12-13"
+      }
+    ]
+  },
+  {
     "date": "2026-12-12",
     "articles": [
       {
@@ -4550,239 +4609,6 @@
         "url": "https://www.wired.com/story/black-roles-are-disappearing-in-hollywood-this-startup-is-using-ai-microdramas-to-fight-back/",
         "source": "Wired",
         "date": "2026-11-13"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-12",
-    "articles": [
-      {
-        "title": "FAA expands AI advice to manage air traffic congestion across entire US airspace",
-        "url": "https://arstechnica.com/ai/2026/11/faa-expands-ai-advice-to-manage-air-traffic-congestion-across-entire-us-airspace/",
-        "source": "Ars Technica",
-        "date": "2026-11-12"
-      },
-      {
-        "title": "Google faces calls for AI moratoriums in schools after Gemini pilot backlash",
-        "url": "https://arstechnica.com/tech-policy/2026/11/families-fight-to-keep-googles-disturbing-ai-off-school-issued-chromebooks/",
-        "source": "Ars Technica",
-        "date": "2026-11-12"
-      },
-      {
-        "title": "Google pushes privacy angle as Gemini-powered smartglasses debut starting at $395",
-        "url": "https://arstechnica.com/google/2026/11/google-pushes-privacy-angle-as-gemini-powered-smartglasses-debut-starting-at-395/",
-        "source": "Ars Technica",
-        "date": "2026-11-12"
-      },
-      {
-        "title": "Google rolls out Gemini 4 Hydrogen, finally replacing 3.8 Flash",
-        "url": "https://arstechnica.com/google/2026/11/google-rolls-out-gemini-4-hydrogen-finally-replacing-3-8-flash/",
-        "source": "Ars Technica",
-        "date": "2026-11-12"
-      },
-      {
-        "title": "The Elder Scrolls' most obscure adventure gets a 4K PC makeover",
-        "url": "https://arstechnica.com/gaming/2026/11/the-elder-scrolls-most-obscure-adventure-gets-a-4k-pc-makeover/",
-        "source": "Ars Technica",
-        "date": "2026-11-12"
-      },
-      {
-        "title": "How AI visionary Jensen Huang was undone by his own bad decisions",
-        "url": "https://www.bbc.co.uk/news/articles/cq5y13819gpjo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC",
-        "date": "2026-11-12"
-      },
-      {
-        "title": "Nvidia's CEO was the rock star of AI before his dramatic unravelling",
-        "url": "https://www.bbc.co.uk/news/articles/cmze750zg0jeo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC",
-        "date": "2026-11-12"
-      },
-      {
-        "title": "To the man with AI, everything looks like a task",
-        "url": "https://www.bensbites.com/p/to-the-man-with-ai-everything-looks",
-        "source": "Ben's Bites",
-        "date": "2026-11-12"
-      },
-      {
-        "title": "Did Jensen Huang Just Destroy America's AI Advantage?",
-        "url": "https://www.cbsnews.com/video/did-jensen-huang-just-destroy-americas-ai-advantage-great-question/",
-        "source": "CBS News",
-        "date": "2026-11-12"
-      },
-      {
-        "title": "Major AI developers can't control their own tech, lawsuit alleges",
-        "url": "https://www.cbsnews.com/news/advocacy-groups-sue-ai-companies/",
-        "source": "CBS News",
-        "date": "2026-11-12"
-      },
-      {
-        "title": "While many Americans resist, China embraces AI data center boom",
-        "url": "https://www.cbsnews.com/news/china-ai-data-center-boom-as-us-tech-firms-face-resistance/",
-        "source": "CBS News",
-        "date": "2026-11-12"
-      },
-      {
-        "title": "AI is coming for consulting’s billable hours — and its graduate pipeline",
-        "url": "https://www.cnbc.com/2026/11/12/ai-consulting-billable-hours-graduate-hiring.html",
-        "source": "CNBC",
-        "date": "2026-11-12"
-      },
-      {
-        "title": "Jensen Huang affair in DC: Resignation calls and moves to tighten Nvidia China exports",
-        "url": "https://www.cnbc.com/2026/11/11/nvidia-jensen-huang-congress-resign-ai-chips.html",
-        "source": "CNBC",
-        "date": "2026-11-12"
-      },
-      {
-        "title": "Jensen Huang's affair with alleged spy revives push to tighten China chip curbs ahead of Trump-Xi summit",
-        "url": "https://www.cnbc.com/2026/11/12/nvidia-trump-jensen-chip-export-controls-china-xi-.html",
-        "source": "CNBC",
-        "date": "2026-11-12"
-      },
-      {
-        "title": "Jensen Huang's exit from Nvidia raises critical questions about the future of AI",
-        "url": "https://www.cnbc.com/2026/11/12/jensen-huangs-exit-from-nvidia-raises-questions-about-future-of-ai.html",
-        "source": "CNBC",
-        "date": "2026-11-12"
-      },
-      {
-        "title": "Jim Cramer has three lingering questions about Anthropic ahead of its historic IPO",
-        "url": "https://www.cnbc.com/2026/11/12/anthropic-ipo-cramer-pricing-growth-ai-safety.html",
-        "source": "CNBC",
-        "date": "2026-11-12"
-      },
-      {
-        "title": "Nvidia CEO Jensen Huang steps down amid alleged spy scandal",
-        "url": "https://www.npr.org/2026/11/12/nx-s1-6037833/jensen-huang-nvidia-stepped-down",
-        "source": "NPR",
-        "date": "2026-11-12"
-      },
-      {
-        "title": "Cyberattack on Fireworks AI allowed hackers to access Notion customers’ chat transcripts",
-        "url": "https://techcrunch.com/2026/11/12/cyberattack-on-fireworks-ai-allowed-hackers-to-access-notion-customers-chat-transcripts/",
-        "source": "TechCrunch",
-        "date": "2026-11-12"
-      },
-      {
-        "title": "Five ways Jensen Huang’s ouster from Nvidia could damage the AI industry",
-        "url": "https://techcrunch.com/2026/11/12/five-ways-jensen-huangs-ouster-from-nvidia-could-damage-the-ai-industry/",
-        "source": "TechCrunch",
-        "date": "2026-11-12"
-      },
-      {
-        "title": "Google’s latest Search upgrade promises better answers to your most complicated questions",
-        "url": "https://techcrunch.com/2026/11/12/googles-latest-search-upgrade-promises-better-answers-to-your-most-complicated-questions/",
-        "source": "TechCrunch",
-        "date": "2026-11-12"
-      },
-      {
-        "title": "Hugging Face CEO vows to keep fighting for open source AI after Jensen Huang’s exit",
-        "url": "https://techcrunch.com/2026/11/12/hugging-face-ceo-vows-to-keep-fighting-for-open-source-ai-after-jensen-huangs-exit/",
-        "source": "TechCrunch",
-        "date": "2026-11-12"
-      },
-      {
-        "title": "Jensen Huang’s exit puts Nvidia’s support for open source in question",
-        "url": "https://techcrunch.com/2026/11/12/jensen-huangs-exit-puts-nvidias-support-for-open-source-in-question/",
-        "source": "TechCrunch",
-        "date": "2026-11-12"
-      },
-      {
-        "title": "Muse can now place calls to US businesses — if you pay",
-        "url": "https://techcrunch.com/2026/11/12/muse-can-now-place-calls-to-u-s-businesses-if-you-pay/",
-        "source": "TechCrunch",
-        "date": "2026-11-12"
-      },
-      {
-        "title": "Nebius tests the neocloud playbook with $40 billion in planned spending",
-        "url": "https://techcrunch.com/2026/11/12/nebius-tests-the-neocloud-playbook-with-40-billion-in-planned-spending/",
-        "source": "TechCrunch",
-        "date": "2026-11-12"
-      },
-      {
-        "title": "Nectar launches an AI agent to automate creator discovery and outreach for brands",
-        "url": "https://techcrunch.com/2026/11/12/nectar-launches-an-ai-agent-to-automate-creator-discovery-and-outreach-for-brands/",
-        "source": "TechCrunch",
-        "date": "2026-11-12"
-      },
-      {
-        "title": "Nine Korean startups vie for a spot in Disrupt 2027’s Startup Battlefield 200 competition",
-        "url": "https://techcrunch.com/2026/11/12/nine-korean-startups-vie-for-a-spot-in-disrupt-2027s-startup-battlefield-200-competition/",
-        "source": "TechCrunch",
-        "date": "2026-11-12"
-      },
-      {
-        "title": "Norwest pushes deeper into AI with new $4B fund",
-        "url": "https://techcrunch.com/2026/11/12/norwest-pushes-deeper-into-ai-with-new-4b-fund/",
-        "source": "TechCrunch",
-        "date": "2026-11-12"
-      },
-      {
-        "title": "Phota Labs uses AI to turn everyday photos into professional-looking shots",
-        "url": "https://techcrunch.com/2026/11/12/phota-labs-uses-ai-to-turn-everyday-photos-into-professional-looking-shots/",
-        "source": "TechCrunch",
-        "date": "2026-11-12"
-      },
-      {
-        "title": "SoftBank’s billion-dollar loss may have put a cap on AI’s natural gas ambitions",
-        "url": "https://techcrunch.com/2026/11/12/softbanks-billion-dollar-loss-may-have-put-a-cap-on-ais-natural-gas-ambitions/",
-        "source": "TechCrunch",
-        "date": "2026-11-12"
-      },
-      {
-        "title": "The unfolding Jensen Huang scandal: a timeline",
-        "url": "https://techcrunch.com/2026/11/12/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-        "source": "TechCrunch",
-        "date": "2026-11-12"
-      },
-      {
-        "title": "United Airlines blocks AI agents from booking flights, citing cybersecurity risks",
-        "url": "https://techcrunch.com/2026/11/12/united-airlines-blocks-ai-agents-from-booking-flights-citing-cybersecurity-risks/",
-        "source": "TechCrunch",
-        "date": "2026-11-12"
-      },
-      {
-        "title": "Apple’s HomeView is my new favorite smart display — but not my daughter’s",
-        "url": "https://www.theverge.com/tech/1031726/apple-homeview-review-smart-display-homekit",
-        "source": "The Verge",
-        "date": "2026-11-12"
-      },
-      {
-        "title": "I tried Google’s AI glasses and Meta’s finally got real competition",
-        "url": "https://www.theverge.com/tech/1031647/google-android-xr-warby-parker-gentle-monster-hands-on",
-        "source": "The Verge",
-        "date": "2026-11-12"
-      },
-      {
-        "title": "Ring confirms its camera drone won’t have manual controls after crashing on CBS News",
-        "url": "https://www.theverge.com/tech/1031817/ring-drone-cam-manual-flight-controls",
-        "source": "The Verge",
-        "date": "2026-11-12"
-      },
-      {
-        "title": "Google DeepMind Staff Tap the UK Government to Escalate Their Unionization Fight",
-        "url": "https://www.wired.com/story/google-deepmind-staff-escalate-their-union-fight/",
-        "source": "Wired",
-        "date": "2026-11-12"
-      },
-      {
-        "title": "Jensen Huang Is Out. Will Nvidia’s Rivals Cash In?",
-        "url": "https://www.wired.com/story/uncanny-valley-podcast-jensen-huang-is-out-will-nvidias-rivals-cash-in/",
-        "source": "Wired",
-        "date": "2026-11-12"
-      },
-      {
-        "title": "Jensen Huang’s $470 Billion Affair",
-        "url": "https://www.wired.com/story/uncanny-valley-podcast-jensen-huangs-dollar470-billion-affair/",
-        "source": "Wired",
-        "date": "2026-11-12"
-      },
-      {
-        "title": "Meet Colette Kress, Nvidia’s New Interim CEO",
-        "url": "https://www.wired.com/story/who-is-colette-kress-the-woman-who-could-succeed-jensen-huang/",
-        "source": "Wired",
-        "date": "2026-11-12"
       }
     ]
   }
