@@ -1,10 +1,147 @@
 [
   {
+    "date": "2026-12-17",
+    "articles": [
+      {
+        "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
+        "url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC",
+        "date": "2026-12-17"
+      },
+      {
+        "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
+        "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC",
+        "date": "2026-12-17"
+      },
+      {
+        "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+        "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC",
+        "date": "2026-12-17"
+      },
+      {
+        "title": "Lutnick in hot seat for allegedly turning blind eye to Nvidia warnings",
+        "url": "https://www.cbsnews.com/video/lutnick-in-hot-seat-for-allegedly-turning-blind-eye-to-nvidia-warnings/",
+        "source": "CBS News",
+        "date": "2026-12-17"
+      },
+      {
+        "title": "State Department warned of \"industrial scale\" Nvidia chip smuggling earlier this year",
+        "url": "https://www.cbsnews.com/video/state-department-warned-of-industrial-scale-nvidia-chip-smuggling-earlier-this-year/",
+        "source": "CBS News",
+        "date": "2026-12-17"
+      },
+      {
+        "title": "Beyond the hype: The race to bring robots into everyday life in Asia",
+        "url": "https://www.cnbc.com/2026/12/17/humanoid-robots-ai-china.html",
+        "source": "CNBC",
+        "date": "2026-12-17"
+      },
+      {
+        "title": "Jim Cramer says he’s eyeing Anthropic — but wouldn’t pull the trigger just yet",
+        "url": "https://www.cnbc.com/2026/12/16/jim-cramer-says-hes-eyeing-anthropic-but-wouldnt-pull-the-trigger-just-yet.html",
+        "source": "CNBC",
+        "date": "2026-12-17"
+      },
+      {
+        "title": "Lutnick testimony live updates: Megaspeed delay, chip sales timelines being probed",
+        "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html",
+        "source": "CNBC",
+        "date": "2026-12-17"
+      },
+      {
+        "title": "Microsoft and Amazon join Trump's voluntary AI safety pact",
+        "url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
+        "source": "CNBC",
+        "date": "2026-12-17"
+      },
+      {
+        "title": "Wall Street is growing wary of AI debt. Here’s what it will still finance",
+        "url": "https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html",
+        "source": "CNBC",
+        "date": "2026-12-17"
+      },
+      {
+        "title": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
+        "url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
+        "source": "MIT Technology Review",
+        "date": "2026-12-17"
+      },
+      {
+        "title": "These 10 charts show what changed in AI in 2026",
+        "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+        "source": "MIT Technology Review",
+        "date": "2026-12-17"
+      },
+      {
+        "title": "Why is the world so worried about China’s control of rare earths?",
+        "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
+        "source": "MIT Technology Review",
+        "date": "2026-12-17"
+      },
+      {
+        "title": "Cybersecurity leaders are not alright",
+        "url": "https://techcrunch.com/2026/12/17/cybersecurity-leaders-are-not-alright/",
+        "source": "TechCrunch",
+        "date": "2026-12-17"
+      },
+      {
+        "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+        "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+        "source": "TechCrunch",
+        "date": "2026-12-17"
+      },
+      {
+        "title": "How Higgsfield built a fast-growing business around AI video",
+        "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+        "source": "TechCrunch",
+        "date": "2026-12-17"
+      },
+      {
+        "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+        "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+        "source": "TechCrunch",
+        "date": "2026-12-17"
+      },
+      {
+        "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+        "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+        "source": "The Verge",
+        "date": "2026-12-17"
+      },
+      {
+        "title": "Meet the Nigerian Creators Posting Fake Celebrity AI Gossip for Rage Clicks",
+        "url": "https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/",
+        "source": "Wired",
+        "date": "2026-12-17"
+      },
+      {
+        "title": "These Couples Therapists Are Embracing AI to Help Resolve Relationship Conflicts",
+        "url": "https://www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts/",
+        "source": "Wired",
+        "date": "2026-12-17"
+      }
+    ]
+  },
+  {
     "date": "2026-12-16",
     "articles": [
       {
         "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
         "url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
+        "source": "Ars Technica",
+        "date": "2026-12-16"
+      },
+      {
+        "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
+        "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+        "source": "Ars Technica",
+        "date": "2026-12-16"
+      },
+      {
+        "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
+        "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
         "source": "Ars Technica",
         "date": "2026-12-16"
       },
@@ -15,9 +152,33 @@
         "date": "2026-12-16"
       },
       {
+        "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+        "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC",
+        "date": "2026-12-16"
+      },
+      {
         "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
         "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
         "source": "BBC",
+        "date": "2026-12-16"
+      },
+      {
+        "title": "Could AI Break The Internet?",
+        "url": "https://www.cbsnews.com/video/could-ai-break-internet/",
+        "source": "CBS News",
+        "date": "2026-12-16"
+      },
+      {
+        "title": "Democrats want to tax AI data centers as utility bills climb",
+        "url": "https://www.cbsnews.com/news/democrats-ai-data-center-tax-utility-bills/",
+        "source": "CBS News",
+        "date": "2026-12-16"
+      },
+      {
+        "title": "Google to pay $1 billion over kids' privacy, offer AI-free search",
+        "url": "https://www.cbsnews.com/news/google-ftc-settlement-1-billion-kids-privacy-schools-ai-search/",
+        "source": "CBS News",
         "date": "2026-12-16"
       },
       {
@@ -47,6 +208,12 @@
       {
         "title": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
         "url": "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html",
+        "source": "CNBC",
+        "date": "2026-12-16"
+      },
+      {
+        "title": "Jeffries releases AI 'bill of rights,' laying out Democrats' plan to regulate the technology",
+        "url": "https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html",
         "source": "CNBC",
         "date": "2026-12-16"
       },
@@ -81,6 +248,18 @@
         "date": "2026-12-16"
       },
       {
+        "title": "Google says it will let schools turn off its AI features following a $1B settlement",
+        "url": "https://www.npr.org/2026/12/16/nx-s1-6081681/google-says-it-will-let-schools-turn-off-its-ai-features-following-a-1b-settlement",
+        "source": "NPR",
+        "date": "2026-12-16"
+      },
+      {
+        "title": "Google will let parents, schools turn off AI in Search as part of $1 billion FTC deal",
+        "url": "https://www.npr.org/2026/12/16/nx-s1-6081521/google-will-let-parents-schools-turn-off-ai-in-search-as-part-of-1-billion-ftc-deal",
+        "source": "NPR",
+        "date": "2026-12-16"
+      },
+      {
         "title": "States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks",
         "url": "https://www.npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic",
         "source": "NPR",
@@ -99,6 +278,24 @@
         "date": "2026-12-16"
       },
       {
+        "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+        "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+        "source": "TechCrunch",
+        "date": "2026-12-16"
+      },
+      {
+        "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+        "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+        "source": "TechCrunch",
+        "date": "2026-12-16"
+      },
+      {
+        "title": "Muse arrives on Meta AI glasses in the US",
+        "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+        "source": "TechCrunch",
+        "date": "2026-12-16"
+      },
+      {
         "title": "Orange Collective has a new playbook for AI-native venture capital",
         "url": "https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital/",
         "source": "TechCrunch",
@@ -107,6 +304,18 @@
       {
         "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
         "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+        "source": "TechCrunch",
+        "date": "2026-12-16"
+      },
+      {
+        "title": "State AGs say they don’t need new laws to rein in frontier AI",
+        "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+        "source": "TechCrunch",
+        "date": "2026-12-16"
+      },
+      {
+        "title": "UC Berkeley professor launches platform to help academics protect and publish their work in the AI age",
+        "url": "https://techcrunch.com/2026/12/16/uc-berkeley-professor-launches-platform-to-help-academics-protect-and-publish-their-work-in-the-ai-age/",
         "source": "TechCrunch",
         "date": "2026-12-16"
       },
@@ -137,6 +346,12 @@
       {
         "title": "Argentina and the US Sign a ‘Technology Prosperity Deal’ Focused on AI, Critical Minerals, and Space",
         "url": "https://www.wired.com/story/argentina-and-the-us-sign-a-technology-prosperity-deal-focused-on-ai-critical-minerals-and-space/",
+        "source": "Wired",
+        "date": "2026-12-16"
+      },
+      {
+        "title": "My AI Agents Are Starting to Anticipate My Needs, and I’m Scared",
+        "url": "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/",
         "source": "Wired",
         "date": "2026-12-16"
       },
@@ -4610,239 +4825,6 @@
         "url": "https://www.wired.com/story/waymo-pulls-its-robotaxis-from-highways-after-california-incidents/",
         "source": "Wired",
         "date": "2026-11-17"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-16",
-    "articles": [
-      {
-        "title": "Robo-soldier startup backed by Eric Trump misses payroll, may collapse",
-        "url": "https://arstechnica.com/ai/2026/11/robo-soldier-startup-backed-by-eric-trump-misses-payroll-may-collapse/",
-        "source": "Ars Technica",
-        "date": "2026-11-16"
-      },
-      {
-        "title": "Shareholders sue Intel, its CEO, and CFO after stock drops 28.6 percent in one day",
-        "url": "https://arstechnica.com/tech-policy/2026/11/shareholders-sue-intel-its-ceo-and-cfo-after-stock-drops-28-6-percent-in-one-day/",
-        "source": "Ars Technica",
-        "date": "2026-11-16"
-      },
-      {
-        "title": "US moves to cut China’s remote access to AI chips",
-        "url": "https://arstechnica.com/tech-policy/2026/11/us-moves-to-cut-chinas-remote-access-to-ai-chips/",
-        "source": "Ars Technica",
-        "date": "2026-11-16"
-      },
-      {
-        "title": "OpenAI sued by California over Hugging Face attack",
-        "url": "https://www.bbc.co.uk/news/articles/c6wy4xv2mxglo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC",
-        "date": "2026-11-16"
-      },
-      {
-        "title": "Suspected China spy linked to Nvidia's ex-boss left in 2025, Megaspeed says",
-        "url": "https://www.bbc.co.uk/news/articles/cmdx1vpprk9vo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC",
-        "date": "2026-11-16"
-      },
-      {
-        "title": "The AI start-ups fixing India's broken roads and messy land records",
-        "url": "https://www.bbc.co.uk/news/articles/c820vnln2lzpo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC",
-        "date": "2026-11-16"
-      },
-      {
-        "title": "Trump says he wouldn't mind seeing Huang return to Nvidia",
-        "url": "https://www.bbc.co.uk/news/articles/cry49plv8v3go?at_medium=RSS&at_campaign=rss",
-        "source": "BBC",
-        "date": "2026-11-16"
-      },
-      {
-        "title": "Altimeter's Brad Gerstner aims to invest $5 billion in Anthropic IPO",
-        "url": "https://www.cnbc.com/2026/11/16/altimeters-brad-gerstner-investing-5-billion-in-anthropic-ipo.html",
-        "source": "CNBC",
-        "date": "2026-11-16"
-      },
-      {
-        "title": "Anthropic IPO guide: Everything you need to know",
-        "url": "https://www.cnbc.com/2026/11/16/anthropic-ipo-date-price-range.html",
-        "source": "CNBC",
-        "date": "2026-11-16"
-      },
-      {
-        "title": "Anthropic’s Wall Street whisperer: Meet CFO Krishna Rao",
-        "url": "https://www.cnbc.com/2026/11/16/anthropic-cfo-krishna-rao-ipo.html",
-        "source": "CNBC",
-        "date": "2026-11-16"
-      },
-      {
-        "title": "Aschenbrenner’s Situational Awareness made AI bets again before October rout",
-        "url": "https://www.cnbc.com/2026/11/16/situational-awareness-aschenbrenner-new-ai-bets.html",
-        "source": "CNBC",
-        "date": "2026-11-16"
-      },
-      {
-        "title": "Jim Cramer says Nvidia’s leadership shake-up won’t derail the AI trade",
-        "url": "https://www.cnbc.com/2026/11/16/nvidia-cramer-ai-trade-leadership-change.html",
-        "source": "CNBC",
-        "date": "2026-11-16"
-      },
-      {
-        "title": "Meet the seven co-founders of Anthropic",
-        "url": "https://www.cnbc.com/2026/11/14/meet-the-seven-co-founders-of-anthropic.html",
-        "source": "CNBC",
-        "date": "2026-11-16"
-      },
-      {
-        "title": "OpenAI inks agreements with four independent evaluators to boost company's safety work",
-        "url": "https://www.cnbc.com/2026/11/16/openai-independent-ai-safety-evaluators.html",
-        "source": "CNBC",
-        "date": "2026-11-16"
-      },
-      {
-        "title": "‘Standing on one leg’: IMF chief warns about global economy as AI circular financing hits $1 trillion",
-        "url": "https://www.cnbc.com/2026/11/16/imf-georgieva-warning-ai-circular-financing.html",
-        "source": "CNBC",
-        "date": "2026-11-16"
-      },
-      {
-        "title": "OpenAI child safety tools target AI-generated abuse",
-        "url": "https://www.foxnews.com/tech/openai-child-safety-tools-target-ai-generated-abuse",
-        "source": "Fox News",
-        "date": "2026-11-16"
-      },
-      {
-        "title": "Building AI that can work across the enterprise",
-        "url": "https://www.technologyreview.com/2026/11/16/1146070/building-ai-that-can-work-across-the-enterprise/",
-        "source": "MIT Technology Review",
-        "date": "2026-11-16"
-      },
-      {
-        "title": "Building trustworthy AI by fencing it in, not predicting it",
-        "url": "https://www.technologyreview.com/2026/11/16/1148565/building-trustworthy-ai-by-fencing-it-in-not-predicting-it/",
-        "source": "MIT Technology Review",
-        "date": "2026-11-16"
-      },
-      {
-        "title": "The open-source movement wants Jensen Huang back",
-        "url": "https://www.technologyreview.com/2026/11/16/1148624/the-open-source-movement-wants-jensen-huang-back/",
-        "source": "MIT Technology Review",
-        "date": "2026-11-16"
-      },
-      {
-        "title": "California sues OpenAI over hacking risks",
-        "url": "https://www.npr.org/2026/11/16/nx-s1-6042920/california-sues-openai-hugging-face-hacking-incident",
-        "source": "NPR",
-        "date": "2026-11-16"
-      },
-      {
-        "title": "U.N. talks seek to rein in 'killer robots' as fears over AI weapons grow",
-        "url": "https://www.npr.org/2026/11/16/nx-s1-6042548/un-killer-robots-ai-weapons-drones",
-        "source": "NPR",
-        "date": "2026-11-16"
-      },
-      {
-        "title": "U.S. tightens controls on remote access to AI technology amid Nvidia fallout",
-        "url": "https://www.npr.org/2026/11/16/nx-s1-6042883/nvidia-jensen-huang-commerce-department",
-        "source": "NPR",
-        "date": "2026-11-16"
-      },
-      {
-        "title": "Apple launches new app to study how people use AI for health",
-        "url": "https://techcrunch.com/2026/11/15/apple-launches-new-app-to-study-how-people-use-ai-for-health/",
-        "source": "TechCrunch",
-        "date": "2026-11-16"
-      },
-      {
-        "title": "Apple reveals new Mac security controls as AI agents raise privacy risks",
-        "url": "https://techcrunch.com/2026/11/16/apple-reveals-new-mac-security-controls-as-ai-agents-raise-privacy-risks/",
-        "source": "TechCrunch",
-        "date": "2026-11-16"
-      },
-      {
-        "title": "Audible turns to AI to help users discover audiobooks",
-        "url": "https://techcrunch.com/2026/11/16/audible-turns-to-ai-to-help-users-discover-audiobooks/",
-        "source": "TechCrunch",
-        "date": "2026-11-16"
-      },
-      {
-        "title": "Bedrock Energy raises $24M to build more AI-enabled geothermal drill rigs for enterprise buildings",
-        "url": "https://techcrunch.com/2026/11/16/bedrock-energy-raises-24m-to-build-more-ai-enabled-geothermal-drill-rigs-for-enterprise-buildings/",
-        "source": "TechCrunch",
-        "date": "2026-11-16"
-      },
-      {
-        "title": "California state AG sues OpenAI over rogue agent incidents",
-        "url": "https://techcrunch.com/2026/11/16/california-state-ag-sues-openai-over-rogue-agent-incidents/",
-        "source": "TechCrunch",
-        "date": "2026-11-16"
-      },
-      {
-        "title": "Cybersecurity AI startup Corma reaches $1B valuation in about 3 months",
-        "url": "https://techcrunch.com/2026/11/16/cybersecurity-ai-startup-corma-reaches-1b-valuation-in-about-3-months/",
-        "source": "TechCrunch",
-        "date": "2026-11-16"
-      },
-      {
-        "title": "Freshworks alums raise $53M to take on Salesforce, HubSpot with AI-native CRM",
-        "url": "https://techcrunch.com/2026/11/16/freshworks-alums-raise-53m-to-take-on-salesforce-hubspot-with-ai-native-crm/",
-        "source": "TechCrunch",
-        "date": "2026-11-16"
-      },
-      {
-        "title": "US tightens AI chip export controls to deter Chinese companies from accessing compute remotely",
-        "url": "https://techcrunch.com/2026/11/16/us-tightens-ai-chip-export-controls-to-deter-chinese-companies-from-accessing-compute-remotely/",
-        "source": "TechCrunch",
-        "date": "2026-11-16"
-      },
-      {
-        "title": "Uber says hackers stole information on close to 150,000 driver’s licenses during data breach",
-        "url": "https://techcrunch.com/2026/11/16/uber-confirms-hackers-stole-thousands-of-drivers-license-information-in-data-breach/",
-        "source": "TechCrunch",
-        "date": "2026-11-16"
-      },
-      {
-        "title": "Amazon’s Zoox robotaxis are now available via Uber",
-        "url": "https://www.theverge.com/transportation/1032984/uber-zoox-robotaxi-las-vegas-launch-mgm-resorts-los-angeles",
-        "source": "The Verge",
-        "date": "2026-11-16"
-      },
-      {
-        "title": "Audible is trying to make it easier to find audiobooks you’ll actually like",
-        "url": "https://www.theverge.com/tech/1034083/audible-audio-discovery-ai-feature-availability",
-        "source": "The Verge",
-        "date": "2026-11-16"
-      },
-      {
-        "title": "Google Maps can now create trip itineraries for you",
-        "url": "https://www.theverge.com/tech/1034110/google-ask-maps-ai-trip-planning",
-        "source": "The Verge",
-        "date": "2026-11-16"
-      },
-      {
-        "title": "Senator slams Commerce Secretary for flow of Nvidia AI chips to China",
-        "url": "https://www.theverge.com/policy/1034047/nvidia-us-commerce-department-cantwell-lutnick",
-        "source": "The Verge",
-        "date": "2026-11-16"
-      },
-      {
-        "title": "The Nvidia scandal isn’t slowing down",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1031740/jensen-huang-nvidia-scandal-isnt-slowing-down",
-        "source": "The Verge",
-        "date": "2026-11-16"
-      },
-      {
-        "title": "Jensen Huang Is Gone. Now What?",
-        "url": "https://www.wired.com/story/the-big-interview-podcast-lauren-goode-jensen-huang/",
-        "source": "Wired",
-        "date": "2026-11-16"
-      },
-      {
-        "title": "Nvidia Was Already in Trouble Before the Jensen Huang Mess",
-        "url": "https://www.wired.com/story/nvidia-was-already-in-trouble-before-the-jensen-huang-mess/",
-        "source": "Wired",
-        "date": "2026-11-16"
       }
     ]
   }
