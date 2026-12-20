@@ -1,7 +1,42 @@
 [
   {
+    "date": "2026-12-20",
+    "articles": [
+      {
+        "title": "I asked an AI bot to make my phone calls. Here's what happened",
+        "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
+        "source": "BBC",
+        "date": "2026-12-20"
+      },
+      {
+        "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+        "source": "The Verge",
+        "date": "2026-12-20"
+      },
+      {
+        "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
+        "url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
+        "source": "Wired",
+        "date": "2026-12-20"
+      },
+      {
+        "title": "This Screen-Free Digital Camera Makes It Painless to Print Photos",
+        "url": "https://www.wired.com/story/await-rolling-square-screen-free-digital-camera-makes-getting-real-prints-painless/",
+        "source": "Wired",
+        "date": "2026-12-20"
+      }
+    ]
+  },
+  {
     "date": "2026-12-19",
     "articles": [
+      {
+        "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+        "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
+        "source": "BBC",
+        "date": "2026-12-19"
+      },
       {
         "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
         "url": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
@@ -18,6 +53,36 @@
         "title": "Cybersecurity leaders are not alright",
         "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
         "source": "TechCrunch",
+        "date": "2026-12-19"
+      },
+      {
+        "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+        "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+        "source": "TechCrunch",
+        "date": "2026-12-19"
+      },
+      {
+        "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+        "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+        "source": "TechCrunch",
+        "date": "2026-12-19"
+      },
+      {
+        "title": "Of course AI can’t make GTA VI",
+        "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+        "source": "The Verge",
+        "date": "2026-12-19"
+      },
+      {
+        "title": "Our favorite Installer things of 2026",
+        "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+        "source": "The Verge",
+        "date": "2026-12-19"
+      },
+      {
+        "title": "The year AI got better, and the backlash got worse",
+        "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+        "source": "The Verge",
         "date": "2026-12-19"
       },
       {
@@ -769,6 +834,12 @@
       {
         "title": "Tech Life",
         "url": "https://www.bbc.co.uk/sounds/play/w3ct8jz0?at_medium=RSS&at_campaign=rss",
+        "source": "BBC",
+        "date": "2026-12-15"
+      },
+      {
+        "title": "Tech Life",
+        "url": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service_south_asia?at_medium=RSS&at_campaign=rss",
         "source": "BBC",
         "date": "2026-12-15"
       },
@@ -4490,263 +4561,6 @@
         "url": "https://www.wired.com/story/henrijs-dandzbergs-polemos-missiles-ai-warfare/",
         "source": "Wired",
         "date": "2026-11-20"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-19",
-    "articles": [
-      {
-        "title": "Traumatized teens sue school, cops after Doritos bag triggers AI gun alert",
-        "url": "https://arstechnica.com/tech-policy/2026/11/traumatized-teens-sue-school-cops-after-doritos-bag-triggers-ai-gun-alert/",
-        "source": "Ars Technica",
-        "date": "2026-11-19"
-      },
-      {
-        "title": "Anthropic becomes one of world's most valuable public companies in stock market debut",
-        "url": "https://www.bbc.co.uk/news/articles/c3x29ggenz12o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC",
-        "date": "2026-11-19"
-      },
-      {
-        "title": "Anthropic raises $81bn in record-breaking stock market debut",
-        "url": "https://www.bbc.co.uk/news/articles/c6742m39xgzxo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC",
-        "date": "2026-11-19"
-      },
-      {
-        "title": "Dutch watchdog tells people not to buy AI smart glasses",
-        "url": "https://www.bbc.co.uk/news/articles/ckq6eyrzrzy5o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC",
-        "date": "2026-11-19"
-      },
-      {
-        "title": "My wife thinks AI is a person",
-        "url": "https://www.bensbites.com/p/my-wife-thinks-ai-is-a-person",
-        "source": "Ben's Bites",
-        "date": "2026-11-19"
-      },
-      {
-        "title": "Anthropic set to start trading after completing largest-ever IPO",
-        "url": "https://www.cbsnews.com/news/anthropic-ipo-nasdaq-debut-claude-ai/",
-        "source": "CBS News",
-        "date": "2026-11-19"
-      },
-      {
-        "title": "Anthropic's IPO set for blastoff in key test for AI boom",
-        "url": "https://www.cbsnews.com/news/anthropic-ipo-ai-boom-nasdaq-debut/",
-        "source": "CBS News",
-        "date": "2026-11-19"
-      },
-      {
-        "title": "Anthropic IPO raises over $81 billion in largest offering on record, topping SpaceX",
-        "url": "https://www.cnbc.com/2026/11/18/anthropic-ipo-ai-offering-price.html",
-        "source": "CNBC",
-        "date": "2026-11-19"
-      },
-      {
-        "title": "Anthropic indicated at $105 per share and could open this hour, source says: IPO live updates",
-        "url": "https://www.cnbc.com/2026/11/19/anthropic-ipo-ant-live-updates.html",
-        "source": "CNBC",
-        "date": "2026-11-19"
-      },
-      {
-        "title": "Anthropic lifts Nasdaq futures and tech stocks ahead of its record-breaking IPO",
-        "url": "https://www.cnbc.com/2026/11/19/anthropic-lifts-nasdaq-futures-and-tech-stocks-ahead-of-its-record-breaking-ipo.html",
-        "source": "CNBC",
-        "date": "2026-11-19"
-      },
-      {
-        "title": "Cramer says Nvidia’s woes are trumping Anthropic excitement for the rest of the AI trade",
-        "url": "https://www.cnbc.com/2026/11/19/nvidia-anthropic-ipo-ai-trade.html",
-        "source": "CNBC",
-        "date": "2026-11-19"
-      },
-      {
-        "title": "Data center electricity use could double by 2030, IEA says",
-        "url": "https://www.cnbc.com/2026/11/19/data-center-electricity-demand-iea.html",
-        "source": "CNBC",
-        "date": "2026-11-19"
-      },
-      {
-        "title": "Dealbook Summit 2026 recap: Musk says he feels ‘pretty foolish’ for having spent so much on midterms",
-        "url": "https://www.cnbc.com/2026/11/18/dealbook-summit-2026-live-updates.html",
-        "source": "CNBC",
-        "date": "2026-11-19"
-      },
-      {
-        "title": "Here's how big Anthropic’s record-setting IPO is: Visualization",
-        "url": "https://www.cnbc.com/2026/11/19/ant-stock-anthropic-record-setting-ipo.html",
-        "source": "CNBC",
-        "date": "2026-11-19"
-      },
-      {
-        "title": "Jim Cramer says Nvidia has a new problem — and it has nothing to do with earnings",
-        "url": "https://www.cnbc.com/2026/11/18/nvidia-cramer-anthropic-ipo-ceo.html",
-        "source": "CNBC",
-        "date": "2026-11-19"
-      },
-      {
-        "title": "Palo Alto inks $4.5 billion deal for AI startup Applied Compute, shares pop 7% on earnings",
-        "url": "https://www.cnbc.com/2026/11/18/palo-alto-networks-panw-q1-2027-earnings-.html",
-        "source": "CNBC",
-        "date": "2026-11-19"
-      },
-      {
-        "title": "Palo Alto stock jumps on earnings beat and company's big bet on securing open-weight models",
-        "url": "https://www.cnbc.com/2026/11/19/palo-alto-networks-earnings-applied-compute.html",
-        "source": "CNBC",
-        "date": "2026-11-19"
-      },
-      {
-        "title": "Apple Photos AI watermark can tag your real pictures",
-        "url": "https://www.foxnews.com/tech/apple-photos-ai-watermark-tag-real-pictures",
-        "source": "Fox News",
-        "date": "2026-11-19"
-      },
-      {
-        "title": "The Download: a living liver, a billion-dollar battery deal, and AI hype",
-        "url": "https://www.technologyreview.com/2026/11/19/1148979/the-download-liver-kept-alive-sila-battery-deal-ai-hype/",
-        "source": "MIT Technology Review",
-        "date": "2026-11-19"
-      },
-      {
-        "title": "Investors scramble for a piece of AI giant Anthropic in blockbuster IPO",
-        "url": "https://www.npr.org/2026/11/19/nx-s1-6042558/anthropic-ipo-breaks-records-100-billion",
-        "source": "NPR",
-        "date": "2026-11-19"
-      },
-      {
-        "title": "Anthropic hits Nasdaq exchanges at $111, 33% above IPO price",
-        "url": "https://techcrunch.com/2026/11/19/anthropic-hits-nasdaq-exchanges-at-110-27-above-ipo-price/",
-        "source": "TechCrunch",
-        "date": "2026-11-19"
-      },
-      {
-        "title": "Anthropic’s IPO could deliver $156B to charity",
-        "url": "https://techcrunch.com/2026/11/19/anthropics-ipo-could-deliver-156-billion-to-charity/",
-        "source": "TechCrunch",
-        "date": "2026-11-19"
-      },
-      {
-        "title": "Anthropic’s IPO puts AI’s circular financing boom to the test",
-        "url": "https://techcrunch.com/2026/11/19/anthropics-ipo-puts-ais-circular-financing-boom-to-the-test/",
-        "source": "TechCrunch",
-        "date": "2026-11-19"
-      },
-      {
-        "title": "At Nasdaq opening bell, Anthropic CEO recommits to pacing AI development",
-        "url": "https://techcrunch.com/2026/11/19/at-nasdaq-opening-bell-anthropic-ceo-recommits-to-pacing-ai-development/",
-        "source": "TechCrunch",
-        "date": "2026-11-19"
-      },
-      {
-        "title": "Google gives Gemini the ability to use your Mac for you",
-        "url": "https://techcrunch.com/2026/11/19/google-gives-gemini-the-ability-to-use-your-mac-for-you/",
-        "source": "TechCrunch",
-        "date": "2026-11-19"
-      },
-      {
-        "title": "Meta’s AI agent Muse is mixing up conversations and could be exposing private data, report says",
-        "url": "https://techcrunch.com/2026/11/19/metas-ai-agent-muse-is-mixing-up-conversations-and-exposing-private-data-report-says/",
-        "source": "TechCrunch",
-        "date": "2026-11-19"
-      },
-      {
-        "title": "Meta’s new Muse Charm device may cost $300",
-        "url": "https://techcrunch.com/2026/11/19/metas-new-muse-charm-device-may-cost-300/",
-        "source": "TechCrunch",
-        "date": "2026-11-19"
-      },
-      {
-        "title": "Microsoft CEO Satya Nadella explains why he asked 60K employees to quit",
-        "url": "https://techcrunch.com/2026/11/18/microsoft-ceo-satya-nadella-explains-why-he-asked-60k-employees-to-quit/",
-        "source": "TechCrunch",
-        "date": "2026-11-19"
-      },
-      {
-        "title": "The unfolding Jensen Huang scandal: a timeline",
-        "url": "https://techcrunch.com/2026/11/19/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-        "source": "TechCrunch",
-        "date": "2026-11-19"
-      },
-      {
-        "title": "These tech outages are giving Y2K, AI agent style",
-        "url": "https://techcrunch.com/2026/11/19/these-tech-outages-are-giving-y2k-ai-agent-style/",
-        "source": "TechCrunch",
-        "date": "2026-11-19"
-      },
-      {
-        "title": "Want to see your live AI usage on your Mac’s icons? This clever new app lets you",
-        "url": "https://techcrunch.com/2026/11/19/want-to-see-your-live-ai-usage-on-your-macs-icons-this-clever-new-app-lets-you/",
-        "source": "TechCrunch",
-        "date": "2026-11-19"
-      },
-      {
-        "title": "Apple is hiring engineers to build its own AI agent",
-        "url": "https://www.theverge.com/tech/1038227/apple-ai-agent-engineer-job-listing",
-        "source": "The Verge",
-        "date": "2026-11-19"
-      },
-      {
-        "title": "Blue Origin will launch Google&#8217;s AI server satellites in 2029",
-        "url": "https://www.theverge.com/tech/1037535/google-blue-origin-project-suncatcher-2029",
-        "source": "The Verge",
-        "date": "2026-11-19"
-      },
-      {
-        "title": "Canva adds an AI ‘off’ button",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1037126/canva-ai-features-off-button",
-        "source": "The Verge",
-        "date": "2026-11-19"
-      },
-      {
-        "title": "ChatGPT can transcribe as you speak now with Live Dictation",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1037634/openai-chatgpt-live-dictation",
-        "source": "The Verge",
-        "date": "2026-11-19"
-      },
-      {
-        "title": "Google is putting AI chats right on the homepage",
-        "url": "https://www.theverge.com/tech/1038059/google-search-homepage-ai-chats",
-        "source": "The Verge",
-        "date": "2026-11-19"
-      },
-      {
-        "title": "I let Apple’s always-listening AI summarize my life for two weeks",
-        "url": "https://www.theverge.com/tech/1037100/apple-siri-recap-audio-intelligence-hands-on",
-        "source": "The Verge",
-        "date": "2026-11-19"
-      },
-      {
-        "title": "Meta’s Muse Charm might cost $300",
-        "url": "https://www.theverge.com/tech/1038087/meta-muse-charm-ai-price",
-        "source": "The Verge",
-        "date": "2026-11-19"
-      },
-      {
-        "title": "With the biggest IPO of all time, Anthropic’s ‘good guy’ reputation is on the line",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1037459/anthropic-ipo-safe-ai-reputation-power-structure",
-        "source": "The Verge",
-        "date": "2026-11-19"
-      },
-      {
-        "title": "Anthropic’s Record-Breaking IPO Highlights the AI Giant’s Worst Enemy—Itself",
-        "url": "https://www.wired.com/story/anthropics-record-breaking-ipo-highlights-the-ai-giants-worst-enemy-itself/",
-        "source": "Wired",
-        "date": "2026-11-19"
-      },
-      {
-        "title": "Google Built a Giant ‘Mirror Dimension’ Internet to Test Its Chrome AI Agents",
-        "url": "https://www.wired.com/story/google-built-a-giant-mirror-dimension-internet-to-test-its-chrome-ai-agents/",
-        "source": "Wired",
-        "date": "2026-11-19"
-      },
-      {
-        "title": "What’s With All These Outages?",
-        "url": "https://www.wired.com/story/uncanny-valley-podcast-whats-with-all-these-outages/",
-        "source": "Wired",
-        "date": "2026-11-19"
       }
     ]
   }
