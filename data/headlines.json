@@ -1,11 +1,196 @@
 [
   {
+    "date": "2026-12-21",
+    "articles": [
+      {
+        "title": "“The answer is no”: What comes next after Americans voted against data centers?",
+        "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
+        "source": "Ars Technica",
+        "date": "2026-12-21"
+      },
+      {
+        "title": "China vows measures against US laws to restrict AI chip exports",
+        "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC",
+        "date": "2026-12-21"
+      },
+      {
+        "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+        "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC",
+        "date": "2026-12-21"
+      },
+      {
+        "title": "Family uses AI-powered Christmas decorations to \"tech the halls\"",
+        "url": "https://www.cbsnews.com/video/family-uses-ai-powered-christmas-decorations-tech-halls/",
+        "source": "CBS News",
+        "date": "2026-12-21"
+      },
+      {
+        "title": "OpenAI pauses experimental model after agents pursue own goals",
+        "url": "https://www.cbsnews.com/news/openai-artificial-intelligence-model-experimental-wedding/",
+        "source": "CBS News",
+        "date": "2026-12-21"
+      },
+      {
+        "title": "OpenAI suspends experimental AI model after rogue agents began prioritizing own goals",
+        "url": "https://www.cbsnews.com/video/openai-suspends-experimental-ai-model-after-rogue-agents-began-prioritizing-own-goals/",
+        "source": "CBS News",
+        "date": "2026-12-21"
+      },
+      {
+        "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
+        "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
+        "source": "CNBC",
+        "date": "2026-12-21"
+      },
+      {
+        "title": "Anthropic is joining the Nasdaq-100. What it means for index fund investors",
+        "url": "https://www.cnbc.com/2026/12/21/anthropic-nasdaq-100-index-funds.html",
+        "source": "CNBC",
+        "date": "2026-12-21"
+      },
+      {
+        "title": "Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks",
+        "url": "https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html",
+        "source": "CNBC",
+        "date": "2026-12-21"
+      },
+      {
+        "title": "OpenAI launches Voyager, bringing advanced models and capabilities to select companies",
+        "url": "https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html",
+        "source": "CNBC",
+        "date": "2026-12-21"
+      },
+      {
+        "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
+        "url": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
+        "source": "CNBC",
+        "date": "2026-12-21"
+      },
+      {
+        "title": "The Download: AI’s hidden methane problem and our hunt for young innovators",
+        "url": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/",
+        "source": "MIT Technology Review",
+        "date": "2026-12-21"
+      },
+      {
+        "title": "Doomsday prepping is having a mainstream moment. Here's why",
+        "url": "https://www.npr.org/2026/12/21/nx-s1-6080228/prepper-kits-doomsday-prepping-ai-threats",
+        "source": "NPR",
+        "date": "2026-12-21"
+      },
+      {
+        "title": "Many Americans balk at AI in a new poll; Timothée Chalamet is right there with them",
+        "url": "https://www.npr.org/2026/12/20/nx-s1-6087209/timothee-chalamet-snl-ai",
+        "source": "NPR",
+        "date": "2026-12-21"
+      },
+      {
+        "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+        "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+        "source": "TechCrunch",
+        "date": "2026-12-21"
+      },
+      {
+        "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+        "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+        "source": "TechCrunch",
+        "date": "2026-12-21"
+      },
+      {
+        "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
+        "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+        "source": "TechCrunch",
+        "date": "2026-12-21"
+      },
+      {
+        "title": "Instinct is the first AI agent given access to Amazon listings",
+        "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+        "source": "The Verge",
+        "date": "2026-12-21"
+      },
+      {
+        "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+        "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+        "source": "The Verge",
+        "date": "2026-12-21"
+      },
+      {
+        "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+        "source": "The Verge",
+        "date": "2026-12-21"
+      },
+      {
+        "title": "When we look at AI all we see is ourselves",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+        "source": "The Verge",
+        "date": "2026-12-21"
+      },
+      {
+        "title": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
+        "url": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
+        "source": "Wired",
+        "date": "2026-12-21"
+      },
+      {
+        "title": "Why People Hate Data Centers This Time Around",
+        "url": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
+        "source": "Wired",
+        "date": "2026-12-21"
+      },
+      {
+        "title": "‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers",
+        "url": "https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/",
+        "source": "Wired",
+        "date": "2026-12-21"
+      }
+    ]
+  },
+  {
     "date": "2026-12-20",
     "articles": [
       {
         "title": "I asked an AI bot to make my phone calls. Here's what happened",
         "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
         "source": "BBC",
+        "date": "2026-12-20"
+      },
+      {
+        "title": "Anthropic to block Claude from being used to pretrain new AI models",
+        "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+        "source": "CNBC",
+        "date": "2026-12-20"
+      },
+      {
+        "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+        "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+        "source": "CNBC",
+        "date": "2026-12-20"
+      },
+      {
+        "title": "TechCrunch Mobility: From a beer run to a driverless truck business",
+        "url": "https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/",
+        "source": "TechCrunch",
+        "date": "2026-12-20"
+      },
+      {
+        "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+        "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+        "source": "TechCrunch",
+        "date": "2026-12-20"
+      },
+      {
+        "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+        "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+        "source": "TechCrunch",
+        "date": "2026-12-20"
+      },
+      {
+        "title": "‘Dune’ director says ‘there’s no AI in the film’",
+        "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+        "source": "TechCrunch",
         "date": "2026-12-20"
       },
       {
@@ -4310,257 +4495,6 @@
         "url": "https://www.wired.com/story/brace-yourself-for-years-of-outage-chaos/",
         "source": "Wired",
         "date": "2026-11-21"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-20",
-    "articles": [
-      {
-        "title": "Google rolls out new search homepage with AI chat history and no search button",
-        "url": "https://arstechnica.com/ai/2026/11/googles-latest-search-page-redesign-drops-the-search-button-adds-ai-sidebar/",
-        "source": "Ars Technica",
-        "date": "2026-11-20"
-      },
-      {
-        "title": "Meta reconsiders 2030 net-zero goal amid record emissions from AI data centers",
-        "url": "https://arstechnica.com/ai/2026/11/meta-reconsiders-2030-net-zero-goal-amid-record-emissions-from-ai-data-centers/",
-        "source": "Ars Technica",
-        "date": "2026-11-20"
-      },
-      {
-        "title": "Researcher plants 2m canaries into the AI supply chain. A privacy disaster surfaced.",
-        "url": "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/",
-        "source": "Ars Technica",
-        "date": "2026-11-20"
-      },
-      {
-        "title": "Anthropic shares fall a day after blockbuster opening",
-        "url": "https://www.bbc.co.uk/news/articles/c6808ym10vzgo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC",
-        "date": "2026-11-20"
-      },
-      {
-        "title": "In a year of AI solving maths problems, an Anthropic worker says he may have cracked the biggest",
-        "url": "https://www.bbc.co.uk/news/articles/c6pqr2g7w059o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC",
-        "date": "2026-11-20"
-      },
-      {
-        "title": "Should AI be judging our credit worthiness?",
-        "url": "https://www.bbc.co.uk/news/articles/c6d94pzk9vleo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC",
-        "date": "2026-11-20"
-      },
-      {
-        "title": "Trump threatens ban on US firms building AI data centres overseas",
-        "url": "https://www.bbc.co.uk/news/articles/cmde1lw9y54ko?at_medium=RSS&at_campaign=rss",
-        "source": "BBC",
-        "date": "2026-11-20"
-      },
-      {
-        "title": "Can Anthropic win hearts and minds by curing hearts and minds?",
-        "url": "https://www.cbsnews.com/news/anthropic-drug-discovery-claude-science-ipo/",
-        "source": "CBS News",
-        "date": "2026-11-20"
-      },
-      {
-        "title": "AI is changing software engineering — and some developers miss the struggle",
-        "url": "https://www.cnbc.com/2026/11/20/ai-coding-tools-software-engineers.html",
-        "source": "CNBC",
-        "date": "2026-11-20"
-      },
-      {
-        "title": "Anthropic IPO 'exactly what the markets need,' but analysts warn of volatility",
-        "url": "https://www.cnbc.com/2026/11/20/anthropic-ipo-stocks-market.html",
-        "source": "CNBC",
-        "date": "2026-11-20"
-      },
-      {
-        "title": "Anthropic IPO takeaways: ANT debuts with $1.8 trillion market cap in landmark moment for AI",
-        "url": "https://www.cnbc.com/2026/11/19/anthropic-ipo-ant-live-updates.html",
-        "source": "CNBC",
-        "date": "2026-11-20"
-      },
-      {
-        "title": "Anthropic defies the odds, holding record IPO despite ‘massively disruptive’ market",
-        "url": "https://www.cnbc.com/2026/11/20/anthropic-defies-odds-holding-ipo-despite-massively-disruptive-market.html",
-        "source": "CNBC",
-        "date": "2026-11-20"
-      },
-      {
-        "title": "Anthropic raises $93.5 billion total as underwriters scoop up ‘greenshoe’ overallotment",
-        "url": "https://www.cnbc.com/2026/11/20/anthropic-ipo-greenshoe.html",
-        "source": "CNBC",
-        "date": "2026-11-20"
-      },
-      {
-        "title": "Anthropic stock falls 9% to open first full day of trading amid AI sell-off",
-        "url": "https://www.cnbc.com/2026/11/20/anthropic-stock-ai-amd-nvidia.html",
-        "source": "CNBC",
-        "date": "2026-11-20"
-      },
-      {
-        "title": "Bitcoin suffered identical sell-off pattern ahead of Anthropic, SpaceX IPOs — what happens next?",
-        "url": "https://www.cnbc.com/2026/11/20/bitcoin-pre-ipo-selloff-pattern-anthropic-spacex.html",
-        "source": "CNBC",
-        "date": "2026-11-20"
-      },
-      {
-        "title": "Commerce approved sales of more than 879,000 AI chips to Chinese companies, Rep. Mast says",
-        "url": "https://www.cnbc.com/2026/11/19/nvidia-amd-china-chip-sales-congress.html",
-        "source": "CNBC",
-        "date": "2026-11-20"
-      },
-      {
-        "title": "Data center electricity use could double by 2030, IEA says",
-        "url": "https://www.cnbc.com/2026/11/19/data-center-electricity-demand-iea.html",
-        "source": "CNBC",
-        "date": "2026-11-20"
-      },
-      {
-        "title": "Senate passes BAAJA permitting reform bill backed by AI, energy sectors",
-        "url": "https://www.cnbc.com/2026/11/20/baaja-bill-senate-passes-permitting-reform.html",
-        "source": "CNBC",
-        "date": "2026-11-20"
-      },
-      {
-        "title": "SoftBank suffers worst day in over two years as AI sell-off hits Asian tech stocks",
-        "url": "https://www.cnbc.com/2026/11/20/softbank-ai-tech-stocks-slide-anthropic-debut.html",
-        "source": "CNBC",
-        "date": "2026-11-20"
-      },
-      {
-        "title": "SpaceX’s subsidiary Cursor tells lawmakers it's considering phasing out Chinese AI models",
-        "url": "https://www.cnbc.com/2026/11/20/cursor-chinese-ai-models-geopolitical-risk.html",
-        "source": "CNBC",
-        "date": "2026-11-20"
-      },
-      {
-        "title": "Tech wreck drags Anthropic into the red on its second day of trading",
-        "url": "https://www.cnbc.com/2026/11/20/tech-wreck-drags-anthropic-into-the-red-on-its-second-day-of-trading.html",
-        "source": "CNBC",
-        "date": "2026-11-20"
-      },
-      {
-        "title": "The Tech Download: Anthropic charmed Wall Street. But one big uncertainty hangs over the business",
-        "url": "https://www.cnbc.com/2026/11/20/tech-download-anthropic-compute-access.html",
-        "source": "CNBC",
-        "date": "2026-11-20"
-      },
-      {
-        "title": "Zscaler stock jumps 18% on report that CrowdStrike in talks to buy security vendor",
-        "url": "https://www.cnbc.com/2026/11/20/zscaler-crowdstrike-deal.html",
-        "source": "CNBC",
-        "date": "2026-11-20"
-      },
-      {
-        "title": "Former Secret Service investigator sounds alarm over AI scams as Americans grow increasingly anxious",
-        "url": "https://www.foxnews.com/tech/former-secret-service-investigator-sounds-alarm-ai-scams-americans-grow-increasingly-anxious",
-        "source": "Fox News",
-        "date": "2026-11-20"
-      },
-      {
-        "title": "Fox News AI Newsletter: AI platforms generated terror plans, feds find",
-        "url": "https://www.foxnews.com/tech/ai-newsletter-platforms-generated-terror-plans-feds-find",
-        "source": "Fox News",
-        "date": "2026-11-20"
-      },
-      {
-        "title": "The most misunderstood graph in AI just got a major update",
-        "url": "https://www.technologyreview.com/2026/11/20/1149399/the-most-misunderstood-graph-in-ai-just-got-a-major-update/",
-        "source": "MIT Technology Review",
-        "date": "2026-11-20"
-      },
-      {
-        "title": "AI models are propelling rapid growth and revealing vulnerabilities",
-        "url": "https://www.npr.org/2026/11/20/nx-s1-6047374/ai-models-are-propelling-rapid-growth-and-revealing-vulnerabilities",
-        "source": "NPR",
-        "date": "2026-11-20"
-      },
-      {
-        "title": "Machine Gods: Anthropic's early days",
-        "url": "https://www.npr.org/2026/11/20/nx-s1-6047503/machine-gods-anthropics-early-days",
-        "source": "NPR",
-        "date": "2026-11-20"
-      },
-      {
-        "title": "S&P 500 sinks 3.7% and the Nasdaq composite goes negative for the year",
-        "url": "https://www.npr.org/2026/11/20/g-s1-154797/nasdaq-sp500-stock-market-ai-sink-negative",
-        "source": "NPR",
-        "date": "2026-11-20"
-      },
-      {
-        "title": "Tech stocks end the week on a down note, despite Anthropic's mega-IPO",
-        "url": "https://www.npr.org/2026/11/20/nx-s1-6048645/tech-stocks-end-the-week-on-a-down-note-despite-anthropics-mega-ipo",
-        "source": "NPR",
-        "date": "2026-11-20"
-      },
-      {
-        "title": "AI claimed a solution to the 167-year-old Riemann hypothesis — and a human did, too",
-        "url": "https://techcrunch.com/2026/11/20/ai-claimed-a-solution-to-the-167-year-old-riemann-hypothesis-and-a-human-did-too/",
-        "source": "TechCrunch",
-        "date": "2026-11-20"
-      },
-      {
-        "title": "Anthropic rival says companies can (mostly) skip the pricey models",
-        "url": "https://techcrunch.com/2026/11/19/anthropic-rival-says-companies-can-mostly-skip-the-pricey-models/",
-        "source": "TechCrunch",
-        "date": "2026-11-20"
-      },
-      {
-        "title": "Anthropic’s 7 founders cashed out nearly $2B in record-breaking IPO",
-        "url": "https://techcrunch.com/2026/11/19/anthropics-7-founders-cashed-out-nearly-2b-in-record-breaking-ipo/",
-        "source": "TechCrunch",
-        "date": "2026-11-20"
-      },
-      {
-        "title": "Apple may be developing its own AI agent that runs your Mac",
-        "url": "https://techcrunch.com/2026/11/19/apple-may-be-developing-its-own-ai-agent-that-runs-your-mac/",
-        "source": "TechCrunch",
-        "date": "2026-11-20"
-      },
-      {
-        "title": "Daniel Ek backs AI researcher’s fusion power startup. Here’s what they’re building.",
-        "url": "https://techcrunch.com/2026/11/20/daniel-ek-backs-ai-researchers-fusion-power-startup-heres-what-theyre-building/",
-        "source": "TechCrunch",
-        "date": "2026-11-20"
-      },
-      {
-        "title": "Experts warn: Nearly everyone in AI is susceptible to a honey-trap scheme right now",
-        "url": "https://techcrunch.com/2026/11/20/experts-warn-nearly-everyone-in-ai-is-susceptible-to-a-honey-trap-scheme-right-now/",
-        "source": "TechCrunch",
-        "date": "2026-11-20"
-      },
-      {
-        "title": "Six AI-powered gadgets that could make your home office smarter",
-        "url": "https://techcrunch.com/2026/11/20/6-ai-powered-gadgets-that-could-make-your-home-office-smarter/",
-        "source": "TechCrunch",
-        "date": "2026-11-20"
-      },
-      {
-        "title": "Signal is blocking Gemini and Siri AI from reading your screen",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1038390/signal-blocking-ai-agent-screenshots-mobile-app",
-        "source": "The Verge",
-        "date": "2026-11-20"
-      },
-      {
-        "title": "Trump threatens ‘tremendous tax’ for moving AI data centers outside the US",
-        "url": "https://www.theverge.com/policy/1038892/trump-foreign-data-centers-tax",
-        "source": "The Verge",
-        "date": "2026-11-20"
-      },
-      {
-        "title": "Muse Is Unleashing a World of Pettiness on Instagram",
-        "url": "https://www.wired.com/story/muse-is-unleashing-a-world-of-pettiness-on-instagram/",
-        "source": "Wired",
-        "date": "2026-11-20"
-      },
-      {
-        "title": "This 16-Year-Old Founded an AI Missile Startup. He’s Targeting ‘Cost per Kill’",
-        "url": "https://www.wired.com/story/henrijs-dandzbergs-polemos-missiles-ai-warfare/",
-        "source": "Wired",
-        "date": "2026-11-20"
       }
     ]
   }
