@@ -1,7 +1,132 @@
 [
   {
+    "date": "2026-12-22",
+    "articles": [
+      {
+        "title": "Congress passes package aimed at tightening AI chip exports",
+        "url": "https://www.cbsnews.com/news/ai-export-controls-nvidia-congress/",
+        "source": "CBS News",
+        "date": "2026-12-22"
+      },
+      {
+        "title": "Congress passes sweeping measures to keep AI chips out of China",
+        "url": "https://www.cbsnews.com/video/congress-passes-sweeping-measures-to-keep-ai-chips-out-of-china/",
+        "source": "CBS News",
+        "date": "2026-12-22"
+      },
+      {
+        "title": "Timothée Chalamet makes AI plea hours before OpenAI announces model shutdown",
+        "url": "https://www.cbsnews.com/video/timothe-chalamet-makes-ai-plea-hours-before-openai-announces-model-shutdown/",
+        "source": "CBS News",
+        "date": "2026-12-22"
+      },
+      {
+        "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
+        "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
+        "source": "CNBC",
+        "date": "2026-12-22"
+      },
+      {
+        "title": "Chip stocks fall after House passes bill tightening AI export controls",
+        "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+        "source": "CNBC",
+        "date": "2026-12-22"
+      },
+      {
+        "title": "OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027",
+        "url": "https://www.cnbc.com/2026/12/22/openai-anthropic-prep-for-chaotic-2027-with-numerous-model-rollouts.html",
+        "source": "CNBC",
+        "date": "2026-12-22"
+      },
+      {
+        "title": "SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion",
+        "url": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html",
+        "source": "CNBC",
+        "date": "2026-12-22"
+      },
+      {
+        "title": "Timothée Chalamet draws praise from Democrats after his 'SNL' call for AI guardrails",
+        "url": "https://www.cnbc.com/2026/12/21/timothee-chalamet-snl-ai-guardrails-schumer-warren.html",
+        "source": "CNBC",
+        "date": "2026-12-22"
+      },
+      {
+        "title": "Lost your wallet? A $20,000 robot could help with that",
+        "url": "https://www.foxnews.com/tech/lost-wallet-20000-robot-could-help",
+        "source": "Fox News",
+        "date": "2026-12-22"
+      },
+      {
+        "title": "AI in science: 5 existential questions, answered",
+        "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+        "source": "MIT Technology Review",
+        "date": "2026-12-22"
+      },
+      {
+        "title": "The Download: The year’s worst tech and biology’s AI reckoning",
+        "url": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
+        "source": "MIT Technology Review",
+        "date": "2026-12-22"
+      },
+      {
+        "title": "AI agents organize 'wedding,' write poetry in the latest instance of misbehavior",
+        "url": "https://www.npr.org/2026/12/22/nx-s1-6087984/ai-agents-organize-wedding-write-poetry",
+        "source": "NPR",
+        "date": "2026-12-22"
+      },
+      {
+        "title": "AI made 2026 stranger than science fiction. Here's why 2027 could be even weirder",
+        "url": "https://www.npr.org/sections/planet-money/2026/12/22/g-s1-160433/ai-made-2026-stranger-than-science-fiction-heres-why-2027-could-be-even-weirder",
+        "source": "NPR",
+        "date": "2026-12-22"
+      },
+      {
+        "title": "Stalled rule at secretive export control office highlights U.S. AI chips dysfunction",
+        "url": "https://www.npr.org/2026/12/22/g-s1-160673/commerce-export-controls-stalled-rule",
+        "source": "NPR",
+        "date": "2026-12-22"
+      },
+      {
+        "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+        "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+        "source": "TechCrunch",
+        "date": "2026-12-22"
+      },
+      {
+        "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+        "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+        "source": "The Verge",
+        "date": "2026-12-22"
+      },
+      {
+        "title": "The smart home in 2026 was all talk",
+        "url": "https://www.theverge.com/tech/1059427/the-smart-home-in-2026-was-all-talk",
+        "source": "The Verge",
+        "date": "2026-12-22"
+      },
+      {
+        "title": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
+        "url": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
+        "source": "Wired",
+        "date": "2026-12-22"
+      }
+    ]
+  },
+  {
     "date": "2026-12-21",
     "articles": [
+      {
+        "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
+        "url": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/",
+        "source": "Ars Technica",
+        "date": "2026-12-21"
+      },
+      {
+        "title": "When AI can outthink us, what still makes humans special?",
+        "url": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
+        "source": "Ars Technica",
+        "date": "2026-12-21"
+      },
       {
         "title": "“The answer is no”: What comes next after Americans voted against data centers?",
         "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
@@ -11,6 +136,12 @@
       {
         "title": "China vows measures against US laws to restrict AI chip exports",
         "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC",
+        "date": "2026-12-21"
+      },
+      {
+        "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+        "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
         "source": "BBC",
         "date": "2026-12-21"
       },
@@ -39,14 +170,32 @@
         "date": "2026-12-21"
       },
       {
+        "title": "Sniffing out your secrets with AI isn't hard. It costs about $100.",
+        "url": "https://www.cbsnews.com/news/ai-dossier-personal-information-study/",
+        "source": "CBS News",
+        "date": "2026-12-21"
+      },
+      {
         "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
         "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
         "source": "CNBC",
         "date": "2026-12-21"
       },
       {
+        "title": "Anthropic and OpenAI announce new models as safety debate intensifies",
+        "url": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html",
+        "source": "CNBC",
+        "date": "2026-12-21"
+      },
+      {
         "title": "Anthropic is joining the Nasdaq-100. What it means for index fund investors",
         "url": "https://www.cnbc.com/2026/12/21/anthropic-nasdaq-100-index-funds.html",
+        "source": "CNBC",
+        "date": "2026-12-21"
+      },
+      {
+        "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
+        "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
         "source": "CNBC",
         "date": "2026-12-21"
       },
@@ -75,6 +224,12 @@
         "date": "2026-12-21"
       },
       {
+        "title": "Why biologists sense an AI reckoning ahead",
+        "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+        "source": "MIT Technology Review",
+        "date": "2026-12-21"
+      },
+      {
         "title": "Doomsday prepping is having a mainstream moment. Here's why",
         "url": "https://www.npr.org/2026/12/21/nx-s1-6080228/prepper-kits-doomsday-prepping-ai-threats",
         "source": "NPR",
@@ -93,14 +248,62 @@
         "date": "2026-12-21"
       },
       {
+        "title": "Another AI employee leaves Google over frontier pacing concerns",
+        "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+        "source": "TechCrunch",
+        "date": "2026-12-21"
+      },
+      {
+        "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+        "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+        "source": "TechCrunch",
+        "date": "2026-12-21"
+      },
+      {
+        "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+        "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+        "source": "TechCrunch",
+        "date": "2026-12-21"
+      },
+      {
         "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
         "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
         "source": "TechCrunch",
         "date": "2026-12-21"
       },
       {
+        "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+        "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+        "source": "TechCrunch",
+        "date": "2026-12-21"
+      },
+      {
+        "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+        "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+        "source": "TechCrunch",
+        "date": "2026-12-21"
+      },
+      {
         "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
         "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+        "source": "TechCrunch",
+        "date": "2026-12-21"
+      },
+      {
+        "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+        "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+        "source": "TechCrunch",
+        "date": "2026-12-21"
+      },
+      {
+        "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+        "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+        "source": "TechCrunch",
+        "date": "2026-12-21"
+      },
+      {
+        "title": "Proton takes on Google Translate with a privacy-focused translation service",
+        "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
         "source": "TechCrunch",
         "date": "2026-12-21"
       },
@@ -117,6 +320,12 @@
         "date": "2026-12-21"
       },
       {
+        "title": "Nvidia scandal propels Congress to crack down on chip exports",
+        "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+        "source": "The Verge",
+        "date": "2026-12-21"
+      },
+      {
         "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
         "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
         "source": "The Verge",
@@ -126,6 +335,12 @@
         "title": "When we look at AI all we see is ourselves",
         "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
         "source": "The Verge",
+        "date": "2026-12-21"
+      },
+      {
+        "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+        "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+        "source": "Wired",
         "date": "2026-12-21"
       },
       {
@@ -4412,89 +4627,6 @@
         "url": "https://www.wired.com/story/banks-are-cracking-down-on-ai-agents/",
         "source": "Wired",
         "date": "2026-11-22"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-21",
-    "articles": [
-      {
-        "title": "Can AI really help spot Black Friday deals? We put it to the test",
-        "url": "https://www.bbc.co.uk/news/articles/cw8dv4jmnle2o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC",
-        "date": "2026-11-21"
-      },
-      {
-        "title": "How China gets access to American AI chips",
-        "url": "https://www.cbsnews.com/video/how-china-gets-access-to-american-ai-chips/",
-        "source": "CBS News",
-        "date": "2026-11-21"
-      },
-      {
-        "title": "Market tumbles after tech stock sell-off",
-        "url": "https://www.cbsnews.com/video/market-tumbles-after-tech-stock-sell-off/",
-        "source": "CBS News",
-        "date": "2026-11-21"
-      },
-      {
-        "title": "Anthropic’s record IPO collides with tech’s worst week on Wall Street since 2020",
-        "url": "https://www.cnbc.com/2026/11/21/anthropic-ipo-tech-selloff.html",
-        "source": "CNBC",
-        "date": "2026-11-21"
-      },
-      {
-        "title": "$500M investment could bring AI robots to your workplace",
-        "url": "https://www.foxnews.com/tech/500m-investment-bring-ai-robots-workplace",
-        "source": "Fox News",
-        "date": "2026-11-21"
-      },
-      {
-        "title": "Anthropic says it will put humanity first. Will its IPO change that?",
-        "url": "https://www.npr.org/2026/11/21/nx-s1-6048678/anthropic-ipo-mission-ai-safety",
-        "source": "NPR",
-        "date": "2026-11-21"
-      },
-      {
-        "title": "Google employees protest AI in schools policy",
-        "url": "https://www.npr.org/2026/11/21/nx-s1-6048599/google-employees-protest-ai-in-schools-policy",
-        "source": "NPR",
-        "date": "2026-11-21"
-      },
-      {
-        "title": "Killer robots: U.N. talks fall short of hopes for legally binding rules",
-        "url": "https://www.npr.org/2026/11/21/nx-s1-6047916/killer-robots-un-drones",
-        "source": "NPR",
-        "date": "2026-11-21"
-      },
-      {
-        "title": "The AI boom had a really bad week — and it's raising loud alarms",
-        "url": "https://www.npr.org/2026/11/21/nx-s1-6048729/ai-stock-markets-anthropic-nvidia",
-        "source": "NPR",
-        "date": "2026-11-21"
-      },
-      {
-        "title": "Here are the top AI agents that can live in your text messages",
-        "url": "https://techcrunch.com/2026/11/21/all-the-ai-agents-that-can-live-in-your-text-messages/",
-        "source": "TechCrunch",
-        "date": "2026-11-21"
-      },
-      {
-        "title": "Is selling an AI version of your face to this microdrama startup the future of Hollywood?",
-        "url": "https://techcrunch.com/2026/11/21/is-selling-an-ai-version-of-your-face-to-this-microdrama-startup-the-future-of-hollywood/",
-        "source": "TechCrunch",
-        "date": "2026-11-21"
-      },
-      {
-        "title": "Signal restricts mobile screenshots as it confronts ‘existential threat’ of AI surveillance",
-        "url": "https://techcrunch.com/2026/11/21/signal-restricts-mobile-screenshots-as-it-confronts-existential-threat-of-ai-surveillance/",
-        "source": "TechCrunch",
-        "date": "2026-11-21"
-      },
-      {
-        "title": "The Outages Are Just Getting Started",
-        "url": "https://www.wired.com/story/brace-yourself-for-years-of-outage-chaos/",
-        "source": "Wired",
-        "date": "2026-11-21"
       }
     ]
   }
