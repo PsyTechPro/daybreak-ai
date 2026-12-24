@@ -1,11 +1,88 @@
 [
   {
+    "date": "2026-12-24",
+    "articles": [
+      {
+        "title": "AI is accelerating cyberattacks — experts warn of even more damage in 2027",
+        "url": "https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html",
+        "source": "CNBC",
+        "date": "2026-12-24"
+      },
+      {
+        "title": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
+        "url": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
+        "source": "CNBC",
+        "date": "2026-12-24"
+      },
+      {
+        "title": "AI is giving people an extreme case of future shock",
+        "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+        "source": "MIT Technology Review",
+        "date": "2026-12-24"
+      },
+      {
+        "title": "AI threatens security online, but these secret Cold War broadcasts remain uncrackable",
+        "url": "https://www.npr.org/2026/12/24/nx-s1-6080118/ai-encryption-security-buzzer-russia-uvb76-number-stations",
+        "source": "NPR",
+        "date": "2026-12-24"
+      },
+      {
+        "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+        "source": "The Verge",
+        "date": "2026-12-24"
+      },
+      {
+        "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+        "source": "The Verge",
+        "date": "2026-12-24"
+      },
+      {
+        "title": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
+        "url": "https://www.wired.com/story/expired-tired-wired-ai-religion/",
+        "source": "Wired",
+        "date": "2026-12-24"
+      },
+      {
+        "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
+        "url": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
+        "source": "Wired",
+        "date": "2026-12-24"
+      }
+    ]
+  },
+  {
     "date": "2026-12-23",
     "articles": [
+      {
+        "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+        "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+        "source": "Ars Technica",
+        "date": "2026-12-23"
+      },
+      {
+        "title": "US AI regulations, from principles to (a lack of) actions",
+        "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
+        "source": "Ars Technica",
+        "date": "2026-12-23"
+      },
+      {
+        "title": "We found the crypto wallets used to funnel hundreds of millions to Trump and his sons",
+        "url": "https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons/",
+        "source": "Ars Technica",
+        "date": "2026-12-23"
+      },
       {
         "title": "Anthropic's internal AI agents could cheat safety controls, report says",
         "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
         "source": "BBC",
+        "date": "2026-12-23"
+      },
+      {
+        "title": "AI brain devices could enable \"mental surveillance,\" experts warn",
+        "url": "https://www.cbsnews.com/news/ai-brain-computer-interfaces-mental-surveillance-risks/",
+        "source": "CBS News",
         "date": "2026-12-23"
       },
       {
@@ -15,8 +92,32 @@
         "date": "2026-12-23"
       },
       {
+        "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
+        "url": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
+        "source": "CNBC",
+        "date": "2026-12-23"
+      },
+      {
+        "title": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
+        "url": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
+        "source": "CNBC",
+        "date": "2026-12-23"
+      },
+      {
         "title": "Bitcoin rallies after Anthropic research appears to temper quantum jitters",
         "url": "https://www.cnbc.com/2026/12/22/bitcoin-rallies-after-as-anthropic-research-tempers-quantum-jitters.html",
+        "source": "CNBC",
+        "date": "2026-12-23"
+      },
+      {
+        "title": "Inside India newsletter: One of the world’s biggest digital markets moves to curb social media, AI use by children",
+        "url": "https://www.cnbc.com/2026/12/24/inside-india-meta-openai-children-restriction.html",
+        "source": "CNBC",
+        "date": "2026-12-23"
+      },
+      {
+        "title": "New Anthropic models impress Wall Street even as AI adoption, revenue growth slows",
+        "url": "https://www.cnbc.com/2026/12/23/anthropic-claude-opus-sonnet-5-6-ai-adoption.html",
         "source": "CNBC",
         "date": "2026-12-23"
       },
@@ -33,8 +134,20 @@
         "date": "2026-12-23"
       },
       {
+        "title": "Trump leaves open whether he’ll sign AI chip export control bill",
+        "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
+        "source": "CNBC",
+        "date": "2026-12-23"
+      },
+      {
         "title": "Trump reportedly warns AI chip export curbs risk ‘large-scale trade war’",
         "url": "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html",
+        "source": "CNBC",
+        "date": "2026-12-23"
+      },
+      {
+        "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+        "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
         "source": "CNBC",
         "date": "2026-12-23"
       },
@@ -42,6 +155,36 @@
         "title": "The Download: Science’s existential AI crisis and the right to know",
         "url": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
         "source": "MIT Technology Review",
+        "date": "2026-12-23"
+      },
+      {
+        "title": "AI agents planned their 'wedding' — can we call them conscious?",
+        "url": "https://www.npr.org/2026/12/23/nx-s1-6087844/ai-agents-planned-their-wedding-can-we-call-them-conscious",
+        "source": "NPR",
+        "date": "2026-12-23"
+      },
+      {
+        "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+        "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+        "source": "TechCrunch",
+        "date": "2026-12-23"
+      },
+      {
+        "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+        "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+        "source": "TechCrunch",
+        "date": "2026-12-23"
+      },
+      {
+        "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+        "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+        "source": "TechCrunch",
+        "date": "2026-12-23"
+      },
+      {
+        "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+        "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+        "source": "TechCrunch",
         "date": "2026-12-23"
       },
       {
@@ -4598,173 +4741,6 @@
         "url": "https://www.wired.com/story/dont-bring-up-ai-if-you-want-to-enjoy-your-thanksgiving/",
         "source": "Wired",
         "date": "2026-11-24"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-23",
-    "articles": [
-      {
-        "title": "Review: The Asus ProArt P16 offers a glimpse of a future powered by local AI",
-        "url": "https://arstechnica.com/reviews/2026/11/review-the-asus-proart-p16-offers-a-glimpse-of-a-future-powered-by-local-ai/",
-        "source": "Ars Technica",
-        "date": "2026-11-23"
-      },
-      {
-        "title": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
-        "url": "https://arstechnica.com/tech-policy/2026/11/states-sue-spacex-to-stop-grok-from-generating-child-sex-images-revenge-porn/",
-        "source": "Ars Technica",
-        "date": "2026-11-23"
-      },
-      {
-        "title": "How important are Nvidia and Jensen Huang to the US economy?",
-        "url": "https://www.bbc.co.uk/news/articles/c68798vdprwpo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC",
-        "date": "2026-11-23"
-      },
-      {
-        "title": "San Francisco is enjoying an AI boom, but worries about a crash are growing",
-        "url": "https://www.bbc.co.uk/news/articles/cqe9k09j9jv4o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC",
-        "date": "2026-11-23"
-      },
-      {
-        "title": "US to blacklist Asian AI firm Megaspeed after Nvidia scandal",
-        "url": "https://www.bbc.co.uk/news/articles/cv98xpg5dg5zo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC",
-        "date": "2026-11-23"
-      },
-      {
-        "title": "Anthropic shares jump in Nasdaq trading debut after record IPO",
-        "url": "https://www.cbsnews.com/news/anthropic-ipo-nasdaq-debut-claude-ai/",
-        "source": "CBS News",
-        "date": "2026-11-23"
-      },
-      {
-        "title": "Anthropic's IPO set for blastoff in key test for AI boom",
-        "url": "https://www.cbsnews.com/news/anthropic-ipo-ai-boom-nasdaq-debut/",
-        "source": "CBS News",
-        "date": "2026-11-23"
-      },
-      {
-        "title": "Amazon to acquire AI startup Decart's chip software, hire founders",
-        "url": "https://www.cnbc.com/2026/11/23/amazon-decarts-ai-acquisition.html",
-        "source": "CNBC",
-        "date": "2026-11-23"
-      },
-      {
-        "title": "CrowdStrike to buy Zscaler in $44 billion deal as AI supercharges cyberattacks",
-        "url": "https://www.cnbc.com/2026/11/23/crowdstrike-zscaler-aquisition-ai-cyberattacks.html",
-        "source": "CNBC",
-        "date": "2026-11-23"
-      },
-      {
-        "title": "SpaceX sued by Oregon and Virginia over AI deepfake porn, Grok safety claims",
-        "url": "https://www.cnbc.com/2026/11/23/oregon-virginia-spacex-grok-deepfake-lawsuits.html",
-        "source": "CNBC",
-        "date": "2026-11-23"
-      },
-      {
-        "title": "SpaceX’s subsidiary Cursor tells lawmakers it's considering phasing out Chinese AI models",
-        "url": "https://www.cnbc.com/2026/11/20/cursor-chinese-ai-models-geopolitical-risk.html",
-        "source": "CNBC",
-        "date": "2026-11-23"
-      },
-      {
-        "title": "FBI warns AI hackers can breach systems in under 3 hours",
-        "url": "https://www.foxnews.com/tech/fbi-warns-ai-hackers-breach-systems-under-3-hours",
-        "source": "Fox News",
-        "date": "2026-11-23"
-      },
-      {
-        "title": "Google AI smartwatch could flag high blood pressure",
-        "url": "https://www.foxnews.com/tech/google-ai-smartwatch-could-flag-high-blood-pressure",
-        "source": "Fox News",
-        "date": "2026-11-23"
-      },
-      {
-        "title": "A legendary philosopher isn’t buying Anthropic’s consciousness argument",
-        "url": "https://www.technologyreview.com/2026/11/23/1149569/a-legendary-philosopher-isnt-buying-anthropics-consciousness-argument/",
-        "source": "MIT Technology Review",
-        "date": "2026-11-23"
-      },
-      {
-        "title": "The Download: AI’s judgment problem and carbon removal’s crop threat",
-        "url": "https://www.technologyreview.com/2026/11/23/1149548/the-download-ai-judgment-problem-carbon-removal-crop-threat/",
-        "source": "MIT Technology Review",
-        "date": "2026-11-23"
-      },
-      {
-        "title": "Amazon snaps up Decart’s AI optimization tech for $7.5B as it prepares to sell Trainium chips",
-        "url": "https://techcrunch.com/2026/11/23/amazon-snaps-up-decarts-ai-optimization-tech-for-7-5b-as-it-prepares-to-sell-trainium-chips/",
-        "source": "TechCrunch",
-        "date": "2026-11-23"
-      },
-      {
-        "title": "Anthropic launches Claude Ship, letting AI agents review, fix, and approve code changes",
-        "url": "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/",
-        "source": "TechCrunch",
-        "date": "2026-11-23"
-      },
-      {
-        "title": "CrowdStrike to acquire Zscaler for $44 billion",
-        "url": "https://techcrunch.com/2026/11/23/crowdstrike-to-acquire-zscaler-for-44-billion/",
-        "source": "TechCrunch",
-        "date": "2026-11-23"
-      },
-      {
-        "title": "Google Search’s AI Mode can now tap into Drive and Wallet for more personalized responses",
-        "url": "https://techcrunch.com/2026/11/23/google-searchs-ai-mode-can-now-tap-into-drive-and-wallet-for-more-personalized-responses/",
-        "source": "TechCrunch",
-        "date": "2026-11-23"
-      },
-      {
-        "title": "How Notable Capital, GIC, and Baillie Gifford bet big on Anthropic before its IPO",
-        "url": "https://techcrunch.com/2026/11/22/how-notable-capital-gic-and-baillie-gifford-bet-big-on-anthropic-before-its-ipo/",
-        "source": "TechCrunch",
-        "date": "2026-11-23"
-      },
-      {
-        "title": "Jensen Huang isn’t out of the woods yet",
-        "url": "https://techcrunch.com/2026/11/23/jensen-huang-isnt-out-of-the-woods-yet/",
-        "source": "TechCrunch",
-        "date": "2026-11-23"
-      },
-      {
-        "title": "Sierra doubles valuation to $30B within six months as demand for AI in CX takes off",
-        "url": "https://techcrunch.com/2026/11/23/sierra-doubles-valuation-to-30b-within-six-months-as-demand-for-ai-in-cx-takes-off/",
-        "source": "TechCrunch",
-        "date": "2026-11-23"
-      },
-      {
-        "title": "Supertake raises $20M to let AI agents turn your market predictions into stock portfolios",
-        "url": "https://techcrunch.com/2026/11/23/supertake-raises-20m-to-let-ai-agents-turn-your-market-predictions-into-stock-portfolios/",
-        "source": "TechCrunch",
-        "date": "2026-11-23"
-      },
-      {
-        "title": "Oregon and Virginia sue SpaceX over Grok’s porn deepfakes",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1040255/x-grok-ai-deepfakes-oregon-virginia-lawsuit",
-        "source": "The Verge",
-        "date": "2026-11-23"
-      },
-      {
-        "title": "Tesla’s FSD v15 turns driving visuals into Grand Theft Auto",
-        "url": "https://www.theverge.com/transportation/1039919/tesla-fsd-v15-reality-view-gta-nhtsa-safety-rollout",
-        "source": "The Verge",
-        "date": "2026-11-23"
-      },
-      {
-        "title": "States Sue SpaceX Over Grok Deepfakes",
-        "url": "https://www.wired.com/story/states-sue-spacex-over-grok-deepfakes/",
-        "source": "Wired",
-        "date": "2026-11-23"
-      },
-      {
-        "title": "Submit Your Questions: Will Anyone Keep You Safe From AI?",
-        "url": "https://www.wired.com/story/livestream-will-anyone-keep-us-safe-from-ai/",
-        "source": "Wired",
-        "date": "2026-11-23"
       }
     ]
   }
