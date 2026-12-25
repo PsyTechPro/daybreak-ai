@@ -1,5 +1,22 @@
 [
   {
+    "date": "2026-12-25",
+    "articles": [
+      {
+        "title": "AI is accelerating cyberattacks. The playbook looks familiar",
+        "url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+        "source": "CNBC",
+        "date": "2026-12-25"
+      },
+      {
+        "title": "Tech CEO’s top interview tip: Be ready to explain how you caught AI mistakes",
+        "url": "https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html",
+        "source": "CNBC",
+        "date": "2026-12-25"
+      }
+    ]
+  },
+  {
     "date": "2026-12-24",
     "articles": [
       {
@@ -15,15 +32,69 @@
         "date": "2026-12-24"
       },
       {
+        "title": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
+        "url": "https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html",
+        "source": "CNBC",
+        "date": "2026-12-24"
+      },
+      {
+        "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
+        "url": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
+        "source": "CNBC",
+        "date": "2026-12-24"
+      },
+      {
+        "title": "Fox News AI Newsletter: Tech leaders' doomsday retreats",
+        "url": "https://www.foxnews.com/tech/ai-newsletter-tech-leaders-doomsday-retreats",
+        "source": "Fox News",
+        "date": "2026-12-24"
+      },
+      {
         "title": "AI is giving people an extreme case of future shock",
         "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
         "source": "MIT Technology Review",
         "date": "2026-12-24"
       },
       {
+        "title": "AI chatbots quickly abandon safe medical advice when pushed, study finds",
+        "url": "https://www.npr.org/2026/12/24/nx-s1-6089081/ai-chatbots-quickly-abandon-safe-medical-advice-when-pushed-study-finds",
+        "source": "NPR",
+        "date": "2026-12-24"
+      },
+      {
         "title": "AI threatens security online, but these secret Cold War broadcasts remain uncrackable",
         "url": "https://www.npr.org/2026/12/24/nx-s1-6080118/ai-encryption-security-buzzer-russia-uvb76-number-stations",
         "source": "NPR",
+        "date": "2026-12-24"
+      },
+      {
+        "title": "Reports reveal how Anthropic could be vulnerable to internal agents gone rogue",
+        "url": "https://www.npr.org/2026/12/24/nx-s1-6090381/reports-reveal-how-anthropic-could-be-vulnerable-to-internal-agents-gone-rogue",
+        "source": "NPR",
+        "date": "2026-12-24"
+      },
+      {
+        "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+        "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+        "source": "TechCrunch",
+        "date": "2026-12-24"
+      },
+      {
+        "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
+        "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
+        "source": "TechCrunch",
+        "date": "2026-12-24"
+      },
+      {
+        "title": "Popular to-do app Things now works with ChatGPT and Claude",
+        "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+        "source": "TechCrunch",
+        "date": "2026-12-24"
+      },
+      {
+        "title": "Why tech made us feel insane this year",
+        "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+        "source": "TechCrunch",
         "date": "2026-12-24"
       },
       {
@@ -35,6 +106,12 @@
       {
         "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
         "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+        "source": "The Verge",
+        "date": "2026-12-24"
+      },
+      {
+        "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
         "source": "The Verge",
         "date": "2026-12-24"
       },
@@ -4502,245 +4579,6 @@
         "url": "https://www.wired.com/story/the-true-crime-community-is-inspiring-violent-attacks-through-tiktok/",
         "source": "Wired",
         "date": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-24",
-    "articles": [
-      {
-        "title": "Amazon says hackers' AI agents found and exploited 0-day with little human input",
-        "url": "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/",
-        "source": "Ars Technica",
-        "date": "2026-11-24"
-      },
-      {
-        "title": "Tidal announces ban on AI-generated music; 27 million tracks will be deleted",
-        "url": "https://arstechnica.com/ai/2026/11/tidal-will-ban-fully-ai-generated-music-on-december-9/",
-        "source": "Ars Technica",
-        "date": "2026-11-24"
-      },
-      {
-        "title": "What's going on with the Riemann hypothesis?",
-        "url": "https://arstechnica.com/ai/2026/11/whats-going-on-with-the-riemann-hypothesis/",
-        "source": "Ars Technica",
-        "date": "2026-11-24"
-      },
-      {
-        "title": "Faisal Islam: Fears over the AI boom haven't gone away",
-        "url": "https://www.bbc.co.uk/news/articles/c6894evgpel5o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC",
-        "date": "2026-11-24"
-      },
-      {
-        "title": "Helpful but awkward: My week with Meta's Muse ahead of its UK launch",
-        "url": "https://www.bbc.co.uk/news/articles/c9gkld2l38y6o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC",
-        "date": "2026-11-24"
-      },
-      {
-        "title": "Tech Life",
-        "url": "https://www.bbc.co.uk/sounds/play/w3ct8jyx?at_medium=RSS&at_campaign=rss",
-        "source": "BBC",
-        "date": "2026-11-24"
-      },
-      {
-        "title": "AI is making its way into toys. What should parents do?",
-        "url": "https://www.cbsnews.com/video/ai-is-making-its-way-into-toys-what-should-parents-do/",
-        "source": "CBS News",
-        "date": "2026-11-24"
-      },
-      {
-        "title": "Can Anthropic win hearts and minds by curing hearts and minds?",
-        "url": "https://www.cbsnews.com/news/anthropic-drug-discovery-claude-science-ipo/",
-        "source": "CBS News",
-        "date": "2026-11-24"
-      },
-      {
-        "title": "Here's how one robotaxi company is working to avoid accidents",
-        "url": "https://www.cbsnews.com/video/heres-how-one-robotaxi-company-is-working-to-avoid-accidents/",
-        "source": "CBS News",
-        "date": "2026-11-24"
-      },
-      {
-        "title": "Is America's Future Dependent On One CEO?",
-        "url": "https://www.cbsnews.com/video/is-americas-future-dependent-on-one-ceo-great-question/",
-        "source": "CBS News",
-        "date": "2026-11-24"
-      },
-      {
-        "title": "Jensen Huang's announced return sends shares skyrocketing",
-        "url": "https://www.cbsnews.com/video/jensen-huangs-announced-return-sends-shares-skyrocketing/",
-        "source": "CBS News",
-        "date": "2026-11-24"
-      },
-      {
-        "title": "AI adoption grows in Asia, but measuring the gains remains tricky",
-        "url": "https://www.cnbc.com/2026/11/24/aws-asia-gains-roi.html",
-        "source": "CNBC",
-        "date": "2026-11-24"
-      },
-      {
-        "title": "AI debt markets shudder as Nvidia's top 'banker' returns",
-        "url": "https://www.cnbc.com/2026/11/24/nvidia-jensen-huang-ai-credit-markets.html",
-        "source": "CNBC",
-        "date": "2026-11-24"
-      },
-      {
-        "title": "Anthropic sinks 8%, falling below $83 IPO price, but analysts are still largely positive",
-        "url": "https://www.cnbc.com/2026/11/24/anthropic-stock-ipo-price.html",
-        "source": "CNBC",
-        "date": "2026-11-24"
-      },
-      {
-        "title": "Dell earnings beat on AI strength, company authorizes $25 billion buyback",
-        "url": "https://www.cnbc.com/2026/11/24/dell-earnings-report-q3-2027.html",
-        "source": "CNBC",
-        "date": "2026-11-24"
-      },
-      {
-        "title": "How Meta is using Instagram to get an ad boost from its Muse personal AI agent",
-        "url": "https://www.cnbc.com/2026/11/24/meta-instagram-muse-ad-revenue.html",
-        "source": "CNBC",
-        "date": "2026-11-24"
-      },
-      {
-        "title": "Signal joins United Airlines, banks in limiting AI agents over customer risks",
-        "url": "https://www.cnbc.com/2026/11/24/signal-airlines-banks-ai-limit.html",
-        "source": "CNBC",
-        "date": "2026-11-24"
-      },
-      {
-        "title": "What Jensen Huang’s return means for Nvidia’s Colette Kress",
-        "url": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-returns-colette-kress-cfo.html",
-        "source": "CNBC",
-        "date": "2026-11-24"
-      },
-      {
-        "title": "Apple tightens Mac security as AI agents seek your files",
-        "url": "https://www.foxnews.com/tech/apple-tightens-mac-security-ai-agents-seek-your-files",
-        "source": "Fox News",
-        "date": "2026-11-24"
-      },
-      {
-        "title": "What United Airlines banning AI agents from booking flights means for your travel plans",
-        "url": "https://www.foxnews.com/tech/united-airlines-banning-ai-agents-booking-flights-means-travel-plans",
-        "source": "Fox News",
-        "date": "2026-11-24"
-      },
-      {
-        "title": "Data centers are getting their own natural gas power plants",
-        "url": "https://www.technologyreview.com/2026/11/24/1149622/data-centers-natural-gas/",
-        "source": "MIT Technology Review",
-        "date": "2026-11-24"
-      },
-      {
-        "title": "Raising the stakes for enterprise networks with AI modernization",
-        "url": "https://www.technologyreview.com/2026/11/24/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
-        "source": "MIT Technology Review",
-        "date": "2026-11-24"
-      },
-      {
-        "title": "The Download: AI’s gas power boom and a consciousness reality check",
-        "url": "https://www.technologyreview.com/2026/11/24/1149669/the-download-data-centers-gas-ai-consciousness/",
-        "source": "MIT Technology Review",
-        "date": "2026-11-24"
-      },
-      {
-        "title": "Anthropic shares fall below IPO price, a worrying sign for AI startups",
-        "url": "https://techcrunch.com/2026/11/24/anthropic-shares-fall-below-ipo-price-a-worrying-sign-for-ai-startups/",
-        "source": "TechCrunch",
-        "date": "2026-11-24"
-      },
-      {
-        "title": "Even the best AI agents struggle with everyday life",
-        "url": "https://techcrunch.com/2026/11/24/even-the-best-ai-agents-struggle-with-everyday-life/",
-        "source": "TechCrunch",
-        "date": "2026-11-24"
-      },
-      {
-        "title": "Maple raises $5.3M to build AI products that protect your data, even from itself",
-        "url": "https://techcrunch.com/2026/11/24/maple-raises-5-3m-to-build-ai-products-that-protect-your-data-even-from-itself/",
-        "source": "TechCrunch",
-        "date": "2026-11-24"
-      },
-      {
-        "title": "Meta brings its Muse AI assistant directly into Instagram DMs",
-        "url": "https://techcrunch.com/2026/11/24/meta-brings-its-muse-ai-assistant-directly-into-instagram-dms/",
-        "source": "TechCrunch",
-        "date": "2026-11-24"
-      },
-      {
-        "title": "Pinterest will now let parents limit the AI-generated content their teens see",
-        "url": "https://techcrunch.com/2026/11/24/pinterest-will-now-let-parents-limit-the-ai-generated-content-their-teens-see/",
-        "source": "TechCrunch",
-        "date": "2026-11-24"
-      },
-      {
-        "title": "Tidal to ban and remove millions of AI-generated tracks as AI slop inundates music streaming",
-        "url": "https://techcrunch.com/2026/11/24/tidal-to-ban-and-remove-millions-of-ai-generated-tracks-as-ai-slop-inundates-music-streaming/",
-        "source": "TechCrunch",
-        "date": "2026-11-24"
-      },
-      {
-        "title": "UK warns AI-driven cyberattacks are exposing years of weak security",
-        "url": "https://techcrunch.com/2026/11/24/uk-warns-ai-driven-cyberattacks-are-exposing-years-of-weak-security/",
-        "source": "TechCrunch",
-        "date": "2026-11-24"
-      },
-      {
-        "title": "Walmart teams up with Meta to bring Black Friday deals to AI agent Muse",
-        "url": "https://techcrunch.com/2026/11/24/walmart-teams-up-with-meta-to-bring-black-friday-deals-to-ai-agent-muse/",
-        "source": "TechCrunch",
-        "date": "2026-11-24"
-      },
-      {
-        "title": "Why a Crusoe investor is betting on solar and batteries to power future AI data centers",
-        "url": "https://techcrunch.com/2026/11/24/why-a-crusoe-investor-is-betting-on-solar-and-batteries-to-power-future-ai-data-centers/",
-        "source": "TechCrunch",
-        "date": "2026-11-24"
-      },
-      {
-        "title": "David Fincher is being dragged for suspected use of AI in his latest film",
-        "url": "https://www.theverge.com/entertainment/1041417/david-fincher-netflix-cliff-booth-ai-interpositive",
-        "source": "The Verge",
-        "date": "2026-11-24"
-      },
-      {
-        "title": "Jensen Huang deepfakes are the hot new AI slop",
-        "url": "https://www.theverge.com/tech/1041222/jensen-huang-nvidia-scandal-deepfakes",
-        "source": "The Verge",
-        "date": "2026-11-24"
-      },
-      {
-        "title": "The New York Times warns photographers not to update Photoshop over AI features",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features",
-        "source": "The Verge",
-        "date": "2026-11-24"
-      },
-      {
-        "title": "Tidal will start banning AI-generated music next month",
-        "url": "https://www.theverge.com/entertainment/1041362/tidal-ai-music-ban",
-        "source": "The Verge",
-        "date": "2026-11-24"
-      },
-      {
-        "title": "AI Solved Math’s Most Famous Problem. Now Humans Are Struggling to Understand It",
-        "url": "https://www.wired.com/story/ai-solved-maths-most-famous-problem/",
-        "source": "Wired",
-        "date": "2026-11-24"
-      },
-      {
-        "title": "Anthropic Created a Honeypot to Lure AI Agents Into Misbehaving",
-        "url": "https://www.wired.com/story/ai-agents-can-get-honeypotted-too-aw/",
-        "source": "Wired",
-        "date": "2026-11-24"
-      },
-      {
-        "title": "Don’t Bring Up AI if You Want to Enjoy Your Thanksgiving",
-        "url": "https://www.wired.com/story/dont-bring-up-ai-if-you-want-to-enjoy-your-thanksgiving/",
-        "source": "Wired",
-        "date": "2026-11-24"
       }
     ]
   }
