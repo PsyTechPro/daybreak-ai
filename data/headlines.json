@@ -1,5 +1,70 @@
 [
   {
+    "date": "2026-12-29",
+    "articles": [
+      {
+        "title": "Anthropic ends Claude data collection test from desktops after privacy backlash",
+        "url": "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html",
+        "source": "CNBC",
+        "date": "2026-12-29"
+      },
+      {
+        "title": "GM wants cars to drive carjackers straight to the police",
+        "url": "https://www.foxnews.com/tech/gm-wants-cars-drive-carjackers-straight-police",
+        "source": "Fox News",
+        "date": "2026-12-29"
+      },
+      {
+        "title": "Hackers hide website text to trick AI assistants",
+        "url": "https://www.foxnews.com/tech/hackers-hide-website-text-trick-ai-assistants",
+        "source": "Fox News",
+        "date": "2026-12-29"
+      },
+      {
+        "title": "Four predictions for cybersecurity in 2027",
+        "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+        "source": "MIT Technology Review",
+        "date": "2026-12-29"
+      },
+      {
+        "title": "A guide to Congress’ big plans for Big Tech",
+        "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+        "source": "The Verge",
+        "date": "2026-12-29"
+      },
+      {
+        "title": "Anthropic removes Claude feature that silently scanned your devices",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+        "source": "The Verge",
+        "date": "2026-12-29"
+      },
+      {
+        "title": "Claude’s office suite is a logical step toward workplace slopification",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+        "source": "The Verge",
+        "date": "2026-12-29"
+      },
+      {
+        "title": "PlayStation has been training AI on your personal data for months",
+        "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+        "source": "The Verge",
+        "date": "2026-12-29"
+      },
+      {
+        "title": "Get Ready for AI in Your Brain",
+        "url": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
+        "source": "Wired",
+        "date": "2026-12-29"
+      },
+      {
+        "title": "The Worst Hacks of 2026",
+        "url": "https://www.wired.com/story/the-worst-hacks-of-2026/",
+        "source": "Wired",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
     "date": "2026-12-28",
     "articles": [
       {
@@ -21,6 +86,12 @@
         "date": "2026-12-28"
       },
       {
+        "title": "Stocks are hit with a double-whammy — plus, our Anthropic investment case",
+        "url": "https://www.cnbc.com/investingclub/2026/12/28/stocks-are-hit-with-a-double-whammy-plus-our-anthropic-investment-case.html",
+        "source": "CNBC",
+        "date": "2026-12-28"
+      },
+      {
         "title": "Self-driving car with disappearing steering wheel enters production",
         "url": "https://www.foxnews.com/tech/self-driving-car-disappearing-steering-wheel-enters-production",
         "source": "Fox News",
@@ -30,6 +101,30 @@
         "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
         "url": "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips",
         "source": "NPR",
+        "date": "2026-12-28"
+      },
+      {
+        "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+        "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+        "source": "TechCrunch",
+        "date": "2026-12-28"
+      },
+      {
+        "title": "Can a word-guessing game keep AI under control?",
+        "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+        "source": "TechCrunch",
+        "date": "2026-12-28"
+      },
+      {
+        "title": "How Hinge is courting an AI-wary Gen Z",
+        "url": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/",
+        "source": "TechCrunch",
+        "date": "2026-12-28"
+      },
+      {
+        "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+        "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+        "source": "TechCrunch",
         "date": "2026-12-28"
       },
       {
@@ -4370,59 +4465,6 @@
         "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
         "source": "TechCrunch",
         "date": "2026-11-29"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-28",
-    "articles": [
-      {
-        "title": "How gamers are using AI and leaked files to clone Grand Theft Auto 6",
-        "url": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC",
-        "date": "2026-11-28"
-      },
-      {
-        "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
-        "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC",
-        "date": "2026-11-28"
-      },
-      {
-        "title": "Tech Now",
-        "url": "https://www.bbc.co.uk/iplayer/episode/m00353dd?at_medium=RSS&at_campaign=rss",
-        "source": "BBC",
-        "date": "2026-11-28"
-      },
-      {
-        "title": "AI data center boom strains construction labor across the U.S.",
-        "url": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
-        "source": "CNBC",
-        "date": "2026-11-28"
-      },
-      {
-        "title": "Did AI just solve a century-old math problem? Mathematicians are trying to find out",
-        "url": "https://www.npr.org/2026/11/28/nx-s1-6053019/did-ai-just-solve-a-century-old-math-problem-mathematicians-are-trying-to-find-out",
-        "source": "NPR",
-        "date": "2026-11-28"
-      },
-      {
-        "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-        "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-        "source": "TechCrunch",
-        "date": "2026-11-28"
-      },
-      {
-        "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-        "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-        "source": "TechCrunch",
-        "date": "2026-11-28"
-      },
-      {
-        "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-        "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-        "source": "TechCrunch",
-        "date": "2026-11-28"
       }
     ]
   }
