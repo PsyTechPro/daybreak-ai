@@ -1,10 +1,105 @@
 [
   {
+    "date": "2026-12-30",
+    "articles": [
+      {
+        "title": "Google says cutting-edge AI code stolen in Christmas hack",
+        "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC",
+        "date": "2026-12-30"
+      },
+      {
+        "title": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
+        "url": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
+        "source": "CNBC",
+        "date": "2026-12-30"
+      },
+      {
+        "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+        "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+        "source": "CNBC",
+        "date": "2026-12-30"
+      },
+      {
+        "title": "In 2026, filmmaking turned to the artifice of storytelling",
+        "url": "https://www.npr.org/2026/12/30/nx-s1-6095111/2026-in-review-you-can-see-everything-reality-tv-movies-digger",
+        "source": "NPR",
+        "date": "2026-12-30"
+      },
+      {
+        "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+        "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+        "source": "TechCrunch",
+        "date": "2026-12-30"
+      },
+      {
+        "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+        "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+        "source": "The Verge",
+        "date": "2026-12-30"
+      },
+      {
+        "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+        "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+        "source": "The Verge",
+        "date": "2026-12-30"
+      },
+      {
+        "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+        "source": "The Verge",
+        "date": "2026-12-30"
+      },
+      {
+        "title": "SwitchBot’s new AI Art Frame made me rethink color E Ink",
+        "url": "https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on",
+        "source": "The Verge",
+        "date": "2026-12-30"
+      },
+      {
+        "title": "The year AI hacked it all",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+        "source": "The Verge",
+        "date": "2026-12-30"
+      },
+      {
+        "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
+        "url": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
+        "source": "Wired",
+        "date": "2026-12-30"
+      }
+    ]
+  },
+  {
     "date": "2026-12-29",
     "articles": [
       {
+        "title": "Hacker stole code from 2 of Google's Gemini AI models",
+        "url": "https://www.cbsnews.com/news/alphabet-gemini-code-stolen-cloud-breach/",
+        "source": "CBS News",
+        "date": "2026-12-29"
+      },
+      {
         "title": "Anthropic ends Claude data collection test from desktops after privacy backlash",
         "url": "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html",
+        "source": "CNBC",
+        "date": "2026-12-29"
+      },
+      {
+        "title": "Cyber stocks are up on Alphabet's AI breach — plus, our next moves on Anthropic, SpaceX",
+        "url": "https://www.cnbc.com/investingclub/2026/12/29/cyber-stocks-up-on-alphabet-ai-breach-next-moves-on-anthropic-spacex.html",
+        "source": "CNBC",
+        "date": "2026-12-29"
+      },
+      {
+        "title": "Google says attacker stole code of Gemini AI models in cyber breach",
+        "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+        "source": "CNBC",
+        "date": "2026-12-29"
+      },
+      {
+        "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
+        "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
         "source": "CNBC",
         "date": "2026-12-29"
       },
@@ -27,6 +122,30 @@
         "date": "2026-12-29"
       },
       {
+        "title": "AI will get cheaper to use, and pricier to build, in 2027",
+        "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+        "source": "TechCrunch",
+        "date": "2026-12-29"
+      },
+      {
+        "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+        "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+        "source": "TechCrunch",
+        "date": "2026-12-29"
+      },
+      {
+        "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+        "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+        "source": "TechCrunch",
+        "date": "2026-12-29"
+      },
+      {
+        "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+        "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+        "source": "TechCrunch",
+        "date": "2026-12-29"
+      },
+      {
         "title": "A guide to Congress’ big plans for Big Tech",
         "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
         "source": "The Verge",
@@ -41,6 +160,12 @@
       {
         "title": "Claude’s office suite is a logical step toward workplace slopification",
         "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+        "source": "The Verge",
+        "date": "2026-12-29"
+      },
+      {
+        "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
         "source": "The Verge",
         "date": "2026-12-29"
       },
@@ -4436,35 +4561,6 @@
         "url": "https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/",
         "source": "Wired",
         "date": "2026-11-30"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-29",
-    "articles": [
-      {
-        "title": "AI is tackling one of healthcare’s least glamorous problems: The staff rota",
-        "url": "https://www.cnbc.com/2026/11/29/ai-hospital-staff-scheduling-paperwork.html",
-        "source": "CNBC",
-        "date": "2026-11-29"
-      },
-      {
-        "title": "Banks warn AI agents could leave you paying for mistakes",
-        "url": "https://www.foxnews.com/tech/banks-warn-ai-agents-could-leave-you-paying-mistakes",
-        "source": "Fox News",
-        "date": "2026-11-29"
-      },
-      {
-        "title": "Is the newsletter business slowing down?",
-        "url": "https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down/",
-        "source": "TechCrunch",
-        "date": "2026-11-29"
-      },
-      {
-        "title": "Whatever you do with AI, don’t use it to secretly record your dates",
-        "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
-        "source": "TechCrunch",
-        "date": "2026-11-29"
       }
     ]
   }
