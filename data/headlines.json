@@ -1,5 +1,34 @@
 [
   {
+    "date": "2026-12-31",
+    "articles": [
+      {
+        "title": "NSA urges some companies to upgrade encryption due to AI attacks",
+        "url": "https://www.cbsnews.com/news/nsa-upgraded-encryption-ai-attacks/",
+        "source": "CBS News",
+        "date": "2026-12-31"
+      },
+      {
+        "title": "2026: a year in art on The Verge",
+        "url": "https://www.theverge.com/tech/1063368/art-2026-best",
+        "source": "The Verge",
+        "date": "2026-12-31"
+      },
+      {
+        "title": "2026’s biggest power play",
+        "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+        "source": "The Verge",
+        "date": "2026-12-31"
+      },
+      {
+        "title": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
+        "url": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/",
+        "source": "Wired",
+        "date": "2026-12-31"
+      }
+    ]
+  },
+  {
     "date": "2026-12-30",
     "articles": [
       {
@@ -9,8 +38,20 @@
         "date": "2026-12-30"
       },
       {
+        "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+        "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC",
+        "date": "2026-12-30"
+      },
+      {
         "title": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
         "url": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
+        "source": "CNBC",
+        "date": "2026-12-30"
+      },
+      {
+        "title": "Google says the Gemini hack was material. It hasn’t said why",
+        "url": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
         "source": "CNBC",
         "date": "2026-12-30"
       },
@@ -24,6 +65,12 @@
         "title": "In 2026, filmmaking turned to the artifice of storytelling",
         "url": "https://www.npr.org/2026/12/30/nx-s1-6095111/2026-in-review-you-can-see-everything-reality-tv-movies-digger",
         "source": "NPR",
+        "date": "2026-12-30"
+      },
+      {
+        "title": "How to get the AI pop-ups in your Google Docs to go away",
+        "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+        "source": "TechCrunch",
         "date": "2026-12-30"
       },
       {
@@ -4352,215 +4399,6 @@
         "url": "https://www.wired.com/story/major-artists-and-creatives-are-pissing-off-fans-with-ai/",
         "source": "Wired",
         "date": "2026-12-01"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-30",
-    "articles": [
-      {
-        "title": "Amazon takes another shot at productivity software, this time with AI agents",
-        "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
-        "source": "Ars Technica",
-        "date": "2026-11-30"
-      },
-      {
-        "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
-        "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
-        "source": "Ars Technica",
-        "date": "2026-11-30"
-      },
-      {
-        "title": "China’s new export rules may block US access to robotics hardware",
-        "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
-        "source": "Ars Technica",
-        "date": "2026-11-30"
-      },
-      {
-        "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
-        "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
-        "source": "Ars Technica",
-        "date": "2026-11-30"
-      },
-      {
-        "title": "OpenAI says Apple is trying to crush its hardware ambitions",
-        "url": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/",
-        "source": "Ars Technica",
-        "date": "2026-11-30"
-      },
-      {
-        "title": "DWP cyber attack likely carried out using AI, says Burnham",
-        "url": "https://www.bbc.co.uk/news/articles/cm0evxd9x850o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC",
-        "date": "2026-11-30"
-      },
-      {
-        "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
-        "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC",
-        "date": "2026-11-30"
-      },
-      {
-        "title": "Amazon is adding AI-agent docs, sheets and slides tools",
-        "url": "https://www.cbsnews.com/news/aws-quick-docs-sheets-slides-tools/",
-        "source": "CBS News",
-        "date": "2026-11-30"
-      },
-      {
-        "title": "Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft",
-        "url": "https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html",
-        "source": "CNBC",
-        "date": "2026-11-30"
-      },
-      {
-        "title": "Anthropic climbs above $100 for first time since debut as Amodei calls for AI curbs",
-        "url": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html",
-        "source": "CNBC",
-        "date": "2026-11-30"
-      },
-      {
-        "title": "Nvidia strengthens AI chip export controls as Jensen Huang heads to Congress",
-        "url": "https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html",
-        "source": "CNBC",
-        "date": "2026-11-30"
-      },
-      {
-        "title": "Nvidia-backed Sakana AI CEO says foundation models are among history’s fastest-depreciating assets",
-        "url": "https://www.cnbc.com/2026/11/30/nvidia-sakana-ai-foundation-models-depreciate.html",
-        "source": "CNBC",
-        "date": "2026-11-30"
-      },
-      {
-        "title": "Tech on a tear but Nvidia CEO testimony looms over the AI trade",
-        "url": "https://www.cnbc.com/2026/11/30/tech-on-a-tear-but-nvidia-ceo-testimony-looms-over-the-ai-trade.html",
-        "source": "CNBC",
-        "date": "2026-11-30"
-      },
-      {
-        "title": "The U.S. shut a chip loophole. Could China’s AI momentum stall?",
-        "url": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html",
-        "source": "CNBC",
-        "date": "2026-11-30"
-      },
-      {
-        "title": "AI can spot hidden changes in the way you walk",
-        "url": "https://www.foxnews.com/tech/ai-spot-hidden-changes-way-you-walk",
-        "source": "Fox News",
-        "date": "2026-11-30"
-      },
-      {
-        "title": "AI has helped crack the No. 1 problem in math. What now?",
-        "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
-        "source": "MIT Technology Review",
-        "date": "2026-11-30"
-      },
-      {
-        "title": "AI learns from us. How can we learn from AI?",
-        "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
-        "source": "MIT Technology Review",
-        "date": "2026-11-30"
-      },
-      {
-        "title": "Greater Zurich: A frontier lab for physical AI",
-        "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
-        "source": "MIT Technology Review",
-        "date": "2026-11-30"
-      },
-      {
-        "title": "Here’s what you need to know about AI’s potential threat to encryption",
-        "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
-        "source": "MIT Technology Review",
-        "date": "2026-11-30"
-      },
-      {
-        "title": "The Download: AI’s prediction revolution and Starlink’s Iran controversy",
-        "url": "https://www.technologyreview.com/2026/11/30/1150009/the-download-ai-prediction-revolution-starlink-iran/",
-        "source": "MIT Technology Review",
-        "date": "2026-11-30"
-      },
-      {
-        "title": "Anthropic has found a theoretical way to crack advanced encryption",
-        "url": "https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption",
-        "source": "NPR",
-        "date": "2026-11-30"
-      },
-      {
-        "title": "Who will clean up when AI data centers become obsolete?",
-        "url": "https://www.npr.org/2026/11/30/nx-s1-6022346/ai-data-centers-bankrupt",
-        "source": "NPR",
-        "date": "2026-11-30"
-      },
-      {
-        "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
-        "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
-        "source": "TechCrunch",
-        "date": "2026-11-30"
-      },
-      {
-        "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
-        "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
-        "source": "TechCrunch",
-        "date": "2026-11-30"
-      },
-      {
-        "title": "Apple strikes deals with news publishers to make Siri AI more useful",
-        "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
-        "source": "TechCrunch",
-        "date": "2026-11-30"
-      },
-      {
-        "title": "Google backtracks on controversial AI training policy",
-        "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
-        "source": "TechCrunch",
-        "date": "2026-11-30"
-      },
-      {
-        "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
-        "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
-        "source": "TechCrunch",
-        "date": "2026-11-30"
-      },
-      {
-        "title": "Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
-        "url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
-        "source": "TechCrunch",
-        "date": "2026-11-30"
-      },
-      {
-        "title": "This startup uses AI to predict building and bridge collapses from space",
-        "url": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
-        "source": "TechCrunch",
-        "date": "2026-11-30"
-      },
-      {
-        "title": "UK says cyberattack on pensions department was ‘AI-enabled’",
-        "url": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/",
-        "source": "TechCrunch",
-        "date": "2026-11-30"
-      },
-      {
-        "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
-        "source": "The Verge",
-        "date": "2026-11-30"
-      },
-      {
-        "title": "An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of",
-        "url": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
-        "source": "Wired",
-        "date": "2026-11-30"
-      },
-      {
-        "title": "Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat",
-        "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
-        "source": "Wired",
-        "date": "2026-11-30"
-      },
-      {
-        "title": "‘Like Being Friends With Your Drug Dealer’:    Inside AA for AI",
-        "url": "https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/",
-        "source": "Wired",
-        "date": "2026-11-30"
       }
     ]
   }
